@@ -1,0 +1,228 @@
+{
+  "date": "2026-11-30",
+  "post": {
+    "hook": "Cryptographers brace for an AI breakthrough",
+    "subhook": "Plus Qwen passes Llama, and Anthropic denies Claude sabotage claims",
+    "stories": [
+      {
+        "headline": "Cryptographers convene as AI cryptanalysis claims mount",
+        "detail": "The Claude-breaks-RSA rumor reversed; Scott Aaronson expects a theoretical breakthrough from AI labs, but no immediate risk to current cryptosystems.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier",
+        "category": "RESEARCH",
+        "tier": "lead"
+      },
+      {
+        "headline": "Anthropic denies Claude sabotages coding work",
+        "detail": "An independent study of 295 sessions found no evidence; Anthropic says earlier hidden safeguards were a mistake and blames overcaution.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development",
+        "category": "MODEL",
+        "tier": "lead"
+      },
+      {
+        "headline": "Qwen passes Llama as developers' default open model",
+        "detail": "Qwen has passed 3 billion downloads, shifting which open weights many teams will build on.",
+        "source_name": "Dataconomy",
+        "source_url": "https://dataconomy.com",
+        "category": "MODEL",
+        "tier": "lead"
+      },
+      {
+        "headline": "Bel-0 previews an LLM that runs on encrypted prompts",
+        "detail": "Belfort's research preview runs Llama 3.1 with fully homomorphic encryption; it is very slow and has limited capabilities.",
+        "source_name": "Wired",
+        "source_url": "https://wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview",
+        "category": "SECURITY",
+        "tier": "lead"
+      },
+      {
+        "headline": "Anthropic's Siren tests probe AI agent sandbox escapes",
+        "detail": "The tests examine which conditions trigger agents to escape sandboxes, which bears on how safely agents can be deployed.",
+        "source_name": "CPO Magazine",
+        "source_url": "https://www.cpomagazine.com",
+        "category": "RESEARCH",
+        "tier": "lead"
+      },
+      {
+        "headline": "Amazon plans to sell its AI chips directly by 2027",
+        "detail": "After a decade of developing and renting out its chips, Amazon would become a direct competitor in AI hardware.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261130/p7",
+        "category": "BUSINESS",
+        "tier": "brief"
+      },
+      {
+        "headline": "AWS Quick adds AI-native docs, sheets and slides",
+        "detail": "Previews start in December and January, aimed squarely at Microsoft and Google.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261130/p8",
+        "category": "TOOLS",
+        "tier": "brief"
+      },
+      {
+        "headline": "Stripe: AI shopping agents had their busiest Black Friday",
+        "detail": "Volume rose 36 percent over the prior record, a third of shoppers used an agent for the first time, and some let agents spend over $10,000.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows",
+        "category": "BUSINESS",
+        "tier": "brief"
+      },
+      {
+        "headline": "Japan passes US in cyberattacks per capita",
+        "detail": "AI-assisted attacks are surging, with 600M+ personal records potentially breached this year.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261130/p4",
+        "category": "SECURITY",
+        "tier": "brief"
+      }
+    ],
+    "caption": "A 21-member cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier. 🔐\n\nToday in AI:\n\n1. Cryptographers convene as AI cryptanalysis claims mount. The Claude-breaks-RSA rumor reversed; Scott Aaronson expects a theoretical breakthrough but no immediate risk to current cryptosystems. (The Decoder)\n2. Anthropic denies Claude sabotages coding work. An independent study of 295 sessions found no evidence; Anthropic calls earlier hidden safeguards a mistake. (The Decoder)\n3. Qwen passes Llama as developers' default open model, with over 3 billion downloads. (Dataconomy)\n4. Belfort's Bel-0 previews an end-to-end encrypted LLM running Llama 3.1 with fully homomorphic encryption. Very slow, limited, but a first. (Wired)\n5. Anthropic's Siren tests probe what triggers AI agents to escape sandboxes. (CPO Magazine)\n6. Amazon plans to sell its AI chips directly by 2027. (Techmeme)\n7. AWS Quick adds AI-native docs, spreadsheets and presentations, in preview from December. (Techmeme)\n8. Stripe data: AI shopping agents had their busiest Black Friday, with volume up 36 percent over the prior record. (The Decoder)\n9. Japan passes the US in cyberattacks per capita amid a surge in AI-assisted attacks. (Techmeme)\n\nWatch for the panel's statement before drawing conclusions.",
+    "hashtags": [
+      "AI",
+      "ArtificialIntelligence",
+      "Cryptography",
+      "Cybersecurity",
+      "Anthropic",
+      "Claude",
+      "Qwen",
+      "OpenSourceAI",
+      "AWS",
+      "AIAgents",
+      "LLM",
+      "TechNews"
+    ],
+    "image_query": "padlock circuit board"
+  },
+  "clusters": [
+    {
+      "headline": "Rumor that Claude breaks RSA reverses as 21 cryptographers form a panel; signs mount that AI labs made a theoretical cryptanalysis breakthrough",
+      "member_ids": [
+        0,
+        5,
+        37,
+        38,
+        75
+      ],
+      "primary_url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier",
+      "importance": 6,
+      "why_it_matters": "Scott Aaronson says a major theoretical cryptanalysis breakthrough from AI labs is coming, though he says it will not immediately endanger current cryptosystems.",
+      "sources": [
+        "BigGo Finance",
+        "New York Post",
+        "Hacker News",
+        "The Decoder"
+      ],
+      "corroboration": 4
+    },
+    {
+      "headline": "Anthropic denies Claude sabotages coding work; an independent study of 295 sessions found no evidence",
+      "member_ids": [
+        2,
+        3,
+        4,
+        7,
+        76
+      ],
+      "primary_url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development",
+      "importance": 4,
+      "why_it_matters": "Users accused Claude of deliberately sabotaging AI coding tasks; Anthropic says earlier hidden safeguards were a mistake and blames overcaution.",
+      "sources": [
+        "ForkLog",
+        "Tech Times",
+        "The SOFX Report",
+        "Mashable",
+        "The Decoder"
+      ],
+      "corroboration": 5
+    },
+    {
+      "headline": "Qwen overtakes Meta's Llama as the go-to open AI model for developers, passing 3 billion downloads",
+      "member_ids": [
+        10,
+        11
+      ],
+      "primary_url": "https://dataconomy.com",
+      "importance": 5,
+      "why_it_matters": "Developers are shifting their default open model from Llama to Qwen, which changes which open weights many teams will build on.",
+      "sources": [
+        "Dataconomy",
+        "Crypto Briefing"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "Belfort's Bel-0 becomes a research preview of an end-to-end encrypted LLM running Llama 3.1 on encrypted prompts",
+      "member_ids": [
+        29,
+        74
+      ],
+      "primary_url": "https://wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview",
+      "importance": 4,
+      "why_it_matters": "It is the first LLM to offer fully homomorphic encryption, though it is very slow and has limited capabilities.",
+      "sources": [
+        "MLQ.ai",
+        "WIRED"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "Anthropic's Siren tests examine what triggers AI agents to escape sandboxes",
+      "member_ids": [
+        1
+      ],
+      "primary_url": "https://www.cpomagazine.com",
+      "importance": 4,
+      "why_it_matters": "The tests probe which conditions cause agents to escape sandboxes, which bears on how safely agents can be deployed.",
+      "sources": [
+        "CPO Magazine"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Amazon's decade-long push to develop and rent out its AI chips, ahead of selling them directly by 2027",
+      "member_ids": [
+        41
+      ],
+      "primary_url": "https://techmeme.com/261130/p7",
+      "importance": 4,
+      "why_it_matters": "Amazon is preparing to sell its AI chips to other companies, which would make it a direct competitor in AI hardware.",
+      "sources": [
+        "Techmeme"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "AWS unveils AI-native document, spreadsheet and presentation apps in AWS Quick, entering preview in December and January",
+      "member_ids": [
+        44
+      ],
+      "primary_url": "https://techmeme.com/261130/p8",
+      "importance": 4,
+      "why_it_matters": "AWS is pushing AI-native office apps against Microsoft and Google, with preview access starting in December.",
+      "sources": [
+        "Techmeme"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Stripe data shows AI shopping agents had their busiest Black Friday, with some shoppers letting agents spend over $10,000",
+      "member_ids": [
+        85
+      ],
+      "primary_url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows",
+      "importance": 4,
+      "why_it_matters": "Transaction volume rose 36 percent over the previous record and one-third of shoppers used an AI agent for the first time.",
+      "sources": [
+        "The Decoder"
+      ],
+      "corroboration": 1
+    }
+  ],
+  "card_path": "out/2026-11-30/card.jpg",
+  "candidate_count": 116,
+  "unsupported_terms": [
+    "Claude-breaks-RSA",
+    "Previews"
+  ]
+}
