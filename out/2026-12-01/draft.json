@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-01",
+  "post": {
+    "hook": "Claude finds a crack in post-quantum math",
+    "subhook": "Theoretical only. Plus Amazon's Ergo and AISI's cyber range test",
+    "stories": [
+      {
+        "headline": "Claude models find theoretical weakness in lattice crypto",
+        "detail": "Anthropic says unreleased models found it. The attack isn't practical today but targets the math behind post-quantum encryption.",
+        "source_name": "MIT Technology Review",
+        "source_url": "https://technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
+        "category": "SECURITY",
+        "tier": "lead"
+      },
+      {
+        "headline": "Amazon releases Ergo, a 1.1T-parameter open-weight MoE",
+        "detail": "Built for coding and agentic work, it gives enterprises a large non-Chinese open-weight option developers can run and test now.",
+        "source_name": "Hugging Face Transformers (GitHub)",
+        "source_url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+        "category": "MODEL",
+        "tier": "lead"
+      },
+      {
+        "headline": "GPT-6 Astra models solve AISI's hardened cyber range",
+        "detail": "GPT-6 Astra and GPT-6.2 Astra autonomously solved Zero Energy, a network range with no planted attack paths.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261201/p37",
+        "category": "SECURITY",
+        "tier": "lead"
+      },
+      {
+        "headline": "Amodei proposes frontier AI rules, including a speed limit",
+        "detail": "OpenAI leaders also called for limits on superintelligence. Both remain proposals, not enacted policy.",
+        "source_name": "The Verge",
+        "source_url": "https://theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+        "category": "POLICY",
+        "tier": "lead"
+      },
+      {
+        "headline": "Claude comes on-premises through AWS for the first time",
+        "detail": "Organizations that can't send data to a hosted API can now run Claude inside their own environment.",
+        "source_name": "TechCrunch",
+        "source_url": "https://techcrunch.com",
+        "category": "BUSINESS",
+        "tier": "lead"
+      },
+      {
+        "headline": "Vera Rubin NVL72 instances now generally available on EC2",
+        "detail": "NVIDIA and AWS open the systems to EC2 customers for training and inference.",
+        "source_name": "NVIDIA",
+        "source_url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+        "category": "TOOLS",
+        "tier": "brief"
+      },
+      {
+        "headline": "Alibaba unveils Qwen-Audio-3.1-Live voice model",
+        "detail": "It listens, speaks and handles tasks at the same time, aimed at real-time voice agents.",
+        "source_name": "AIbase",
+        "source_url": "https://news.aibase.com",
+        "category": "MODEL",
+        "tier": "brief"
+      },
+      {
+        "headline": "OpenAI proposes a starting point for shared safety standards",
+        "detail": "The framework aims to keep people in control. It is a proposal, not a binding standard.",
+        "source_name": "OpenAI",
+        "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "category": "POLICY",
+        "tier": "brief"
+      },
+      {
+        "headline": "AWS plans two million more Nvidia GPUs over two years",
+        "detail": "A large expansion of the AI compute capacity available through AWS.",
+        "source_name": "DatacenterDynamics",
+        "source_url": "https://datacenterdynamics.com/en/news/aws-to-deploy-two-million-additional-nvidia-gpus-in-next-two-years",
+        "category": "BUSINESS",
+        "tier": "brief"
+      }
+    ],
+    "caption": "Anthropic says unreleased Claude models found a theoretical weakness in lattice cryptography. No practical threat today, but it targets the math behind post-quantum encryption. 🔐\n\nToday's AI news:\n\n1. Claude models find a theoretical weakness in lattice crypto, not a practical attack yet (MIT Technology Review)\n2. Amazon releases Ergo, a 1.1T-parameter open-weight MoE for coding and agentic work (Hugging Face Transformers on GitHub)\n3. GPT-6 Astra and GPT-6.2 Astra autonomously solved the AI Security Institute's hardened Zero Energy cyber range (Techmeme)\n4. Dario Amodei proposes frontier AI rules including a speed limit, and OpenAI leaders call for limits on superintelligence (The Verge)\n5. Claude is available on-premises through AWS for the first time (TechCrunch)\n6. Vera Rubin NVL72 instances are generally available on Amazon EC2 (NVIDIA)\n7. Alibaba unveils Qwen-Audio-3.1-Live, a voice model that listens, speaks and handles tasks at once (AIbase)\n8. OpenAI proposes a starting point for shared AI safety standards (OpenAI)\n9. AWS plans to deploy two million additional Nvidia GPUs over the next two years (DatacenterDynamics)\n\nA heavy day for AWS and for AI security.",
+    "hashtags": [
+      "AI",
+      "ArtificialIntelligence",
+      "AINews",
+      "Cryptography",
+      "PostQuantum",
+      "Cybersecurity",
+      "OpenWeights",
+      "LLM",
+      "AWS",
+      "Anthropic",
+      "AISafety"
+    ],
+    "image_query": "padlock circuit board"
+  },
+  "clusters": [
+    {
+      "headline": "Anthropic says its unreleased Claude models found a theoretical weakness in lattice cryptography, with no immediate threat to current encryption",
+      "member_ids": [
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        66,
+        68,
+        99,
+        138,
+        156,
+        158
+      ],
+      "primary_url": "https://technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
+      "importance": 7,
+      "why_it_matters": "The attack is not practical today, but it targets the math behind post-quantum encryption, which matters for future security planning.",
+      "sources": [
+        "Forbes",
+        "CNBC",
+        "BBC",
+        "CBS News",
+        "DW.com",
+        "Fortune",
+        "Hacker News",
+        "The Verge",
+        "MIT Tech Review",
+        "The Decoder",
+        "WIRED"
+      ],
+      "corroboration": 11
+    },
+    {
+      "headline": "Amazon releases Ergo, a 1.1T-parameter open-weight MoE model for coding and agentic work",
+      "member_ids": [
+        20,
+        78,
+        89,
+        98,
+        135
+      ],
+      "primary_url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+      "importance": 7,
+      "why_it_matters": "It is a large open-weight model from a US hyperscaler, which gives enterprises a non-Chinese open option that developers can run and test now.",
+      "sources": [
+        "Anadolu Ajansı",
+        "Techmeme",
+        "Transformers",
+        "TechCrunch",
+        "WIRED"
+      ],
+      "corroboration": 5
+    },
+    {
+      "headline": "AI Security Institute reports GPT-6 Astra and GPT-6.2 Astra autonomously solved its hardened Zero Energy cyber range",
+      "member_ids": [
+        82
+      ],
+      "primary_url": "https://techmeme.com/261201/p37",
+      "importance": 7,
+      "why_it_matters": "Autonomous success on a network with no planted attack paths is a concrete capability signal for AI cyber risk and how it is measured.",
+      "sources": [
+        "Techmeme"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Anthropic CEO Dario Amodei proposes frontier AI rules including a speed limit, and OpenAI leaders call for limits on superintelligence",
+      "member_ids": [
+        37,
+        100,
+        118,
+        137
+      ],
+      "primary_url": "https://theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "importance": 5,
+      "why_it_matters": "Lab leaders are proposing rules on frontier development, though the proposals remain announcements without enacted policy.",
+      "sources": [
+        "Computerworld",
+        "The Verge",
+        "TechCrunch",
+        "SCMP Tech"
+      ],
+      "corroboration": 4
+    },
+    {
+      "headline": "Anthropic's Claude is now available on-premises through AWS for the first time",
+      "member_ids": [
+        6
+      ],
+      "primary_url": "https://techcrunch.com",
+      "importance": 6,
+      "why_it_matters": "Organizations that cannot send data to a hosted API can now run Claude inside their own environment through AWS.",
+      "sources": [
+        "TechCrunch"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "NVIDIA and AWS make Vera Rubin NVL72 instances on Amazon EC2 generally available",
+      "member_ids": [
+        57
+      ],
+      "primary_url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+      "importance": 6,
+      "why_it_matters": "Customers can now rent Vera Rubin systems on EC2 for training and inference, expanding access to new accelerator capacity.",
+      "sources": [
+        "NVIDIA Newsroom"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Alibaba unveils Qwen-Audio-3.1-Live, a voice model that listens, speaks and handles tasks at once",
+      "member_ids": [
+        18,
+        30
+      ],
+      "primary_url": "https://news.aibase.com",
+      "importance": 5,
+      "why_it_matters": "It is a voice assistant that can process audio while performing tasks, which matters for real-time voice agents.",
+      "sources": [
+        "Crypto Briefing",
+        "AIBase"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "OpenAI proposes a starting point for shared AI safety standards to keep people in control",
+      "member_ids": [
+        2
+      ],
+      "primary_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "importance": 5,
+      "why_it_matters": "It is a proposed framework from a major lab, not a binding standard.",
+      "sources": [
+        "OpenAI"
+      ],
+      "corroboration": 1
+    }
+  ],
+  "card_path": "out/2026-12-01/card.jpg",
+  "candidate_count": 193,
+  "unsupported_terms": [
+    "DatacenterDynamics",
+    "Organizations"
+  ]
+}
