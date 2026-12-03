@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-03",
+  "post": {
+    "hook": "Claude goes on-prem; DeepSeek runs on Ascend",
+    "subhook": "Plus: Dots for Plus users, Gemini 4 Live, and a crypto reality check",
+    "stories": [
+      {
+        "headline": "AWS and Anthropic bring Claude to on-premises data centers",
+        "detail": "Organizations can now run Claude inside their own AWS on-premises data centers instead of only through the cloud.",
+        "source_name": "TechCrunch",
+        "source_url": "https://techcrunch.com",
+        "category": "BUSINESS",
+        "tier": "lead"
+      },
+      {
+        "headline": "DeepSeek open-sources inference code for Huawei Ascend chips",
+        "detail": "The released code gives teams a path to run DeepSeek models on Huawei hardware instead of Nvidia chips.",
+        "source_name": "South China Morning Post",
+        "source_url": "https://scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny",
+        "category": "TOOLS",
+        "tier": "lead"
+      },
+      {
+        "headline": "OpenAI rolls Dots agent out to ChatGPT Plus, including the EEA",
+        "detail": "The proactive, cross-app agent is now on the $20-per-month Plus tier worldwide, European consumers included.",
+        "source_name": "OpenAI",
+        "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+        "category": "TOOLS",
+        "tier": "lead"
+      },
+      {
+        "headline": "US officials: Anthropic encryption finding not an immediate threat",
+        "detail": "Anthropic says a model cracked encryption; NSA, CISA and ONCD say it poses no immediate, widespread threat to cryptography in use.",
+        "source_name": "The Verge",
+        "source_url": "https://theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+        "category": "SECURITY",
+        "tier": "lead"
+      },
+      {
+        "headline": "Google launches Gemini 4 Live real-time voice model",
+        "detail": "A faster voice model for developers that can also analyze live camera or screen feeds proactively.",
+        "source_name": "The Verge",
+        "source_url": "https://theverge.com/tech/1048977/google-gemini-4-live-launch",
+        "category": "MODEL",
+        "tier": "lead"
+      },
+      {
+        "headline": "Instagram drops unlabeled realistic AI content from recommendations",
+        "detail": "Undisclosed realistic AI images lose recommendation eligibility, cutting their reach.",
+        "source_name": "The Verge",
+        "source_url": "https://theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+        "category": "POLICY",
+        "tier": "brief"
+      },
+      {
+        "headline": "Amazon releases Ergo 1.1T-A55B open-weights model",
+        "detail": "A large new US open-weights model, adding another option for builders who want open weights.",
+        "source_name": "Latent Space",
+        "source_url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky",
+        "category": "MODEL",
+        "tier": "brief"
+      },
+      {
+        "headline": "DeepMind's open Cellgemma predicts how cells respond to drugs",
+        "detail": "Runs on a single GPU, letting labs without large clusters predict drug effects before physical experiments.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior",
+        "category": "RESEARCH",
+        "tier": "brief"
+      },
+      {
+        "headline": "Perplexity catches an autonomous AI hacker trying to steal tokens",
+        "detail": "The attack used an open-source harness against a live AI company, a sign of agents being used as attackers.",
+        "source_name": "TechCrunch",
+        "source_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
+        "category": "SECURITY",
+        "tier": "brief"
+      }
+    ],
+    "caption": "Claude is moving into private data centers, and DeepSeek now has a documented path off Nvidia. Here is what changed today.\n\n1. AWS and Anthropic bring Claude to AWS on-premises data centers, so organizations can run it outside the public cloud. (TechCrunch)\n2. DeepSeek open-sources inference code for running its models on Huawei Ascend chips. (South China Morning Post)\n3. OpenAI brings the Dots agent to ChatGPT Plus worldwide, including the EEA. (OpenAI)\n4. Anthropic says a model cracked encryption; NSA, CISA and ONCD say it is not an immediate, widespread threat to cryptography in use. (The Verge)\n5. Google launches Gemini 4 Live, a faster real-time voice model that can analyze live camera or screen feeds. (The Verge)\n6. Instagram removes unlabeled realistic AI content from recommendations. (The Verge)\n7. Amazon releases the Ergo 1.1T-A55B open-weights model. (Latent Space)\n8. Google DeepMind releases Cellgemma, an open model that predicts cell responses to drugs on a single GPU. (The Decoder)\n9. Perplexity catches an autonomous AI hacker trying to steal tokens. (TechCrunch)\n\nWhere models run is becoming as important as which model you pick.",
+    "hashtags": [
+      "AI",
+      "ArtificialIntelligence",
+      "Claude",
+      "Anthropic",
+      "AWS",
+      "DeepSeek",
+      "OpenAI",
+      "Gemini",
+      "OpenWeights",
+      "AISecurity",
+      "MachineLearning",
+      "AINews"
+    ],
+    "image_query": "server racks"
+  },
+  "clusters": [
+    {
+      "headline": "AWS and Anthropic bring Claude to AWS on-premises data centers",
+      "member_ids": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "primary_url": "https://techcrunch.com",
+      "importance": 7,
+      "why_it_matters": "Organizations can run Claude in their own data centers rather than only through the cloud.",
+      "sources": [
+        "Beinsure",
+        "About Amazon",
+        "Data Center Dynamics",
+        "TechCrunch",
+        "The Register",
+        "The New Stack"
+      ],
+      "corroboration": 6
+    },
+    {
+      "headline": "DeepSeek open-sources inference code for running its models on Huawei Ascend chips",
+      "member_ids": [
+        14,
+        17,
+        18,
+        20,
+        130
+      ],
+      "primary_url": "https://scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny",
+      "importance": 6,
+      "why_it_matters": "Gives teams a path to run DeepSeek models on Huawei hardware instead of Nvidia chips.",
+      "sources": [
+        "South China Morning Post",
+        "Caixin Global",
+        "Table.Briefings",
+        "Global Times",
+        "SCMP Tech"
+      ],
+      "corroboration": 5
+    },
+    {
+      "headline": "OpenAI brings the Dots agent to ChatGPT Plus worldwide, including the EEA",
+      "member_ids": [
+        0,
+        111,
+        112,
+        143
+      ],
+      "primary_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "importance": 6,
+      "why_it_matters": "Proactive agents that work across apps are now available on the $20-per-month Plus tier and to European consumers.",
+      "sources": [
+        "OpenAI",
+        "The Verge",
+        "TechCrunch",
+        "The Decoder"
+      ],
+      "corroboration": 4
+    },
+    {
+      "headline": "Anthropic says a model cracked encryption; NSA, CISA and ONCD say it is not an immediate widespread threat",
+      "member_ids": [
+        96,
+        134,
+        153,
+        75
+      ],
+      "primary_url": "https://theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "importance": 6,
+      "why_it_matters": "US officials say the disclosed AI discoveries do not pose an immediate and widespread threat to cryptography in use.",
+      "sources": [
+        "The Verge",
+        "Ars Technica",
+        "The Guardian",
+        "Techmeme"
+      ],
+      "corroboration": 4
+    },
+    {
+      "headline": "Google launches Gemini 4 Live, a faster real-time voice model with proactive video",
+      "member_ids": [
+        100,
+        136,
+        24
+      ],
+      "primary_url": "https://theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "importance": 6,
+      "why_it_matters": "Developers get a voice model that responds faster and can analyze live camera or screen feeds.",
+      "sources": [
+        "The Verge",
+        "The Decoder",
+        "OrcaRouter"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "Instagram bans unlabeled realistic AI content from recommendations",
+      "member_ids": [
+        105,
+        106
+      ],
+      "primary_url": "https://theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "importance": 5,
+      "why_it_matters": "Undisclosed realistic AI images lose eligibility for recommendations, reducing their reach.",
+      "sources": [
+        "The Verge",
+        "TechCrunch"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "Amazon releases the Ergo 1.1T-A55B open-weights model",
+      "member_ids": [
+        122
+      ],
+      "primary_url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky",
+      "importance": 5,
+      "why_it_matters": "A large new US open-weights model adds an option for builders who want open weights.",
+      "sources": [
+        "Latent Space"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Google DeepMind releases Cellgemma, an open model that predicts cell responses to drugs",
+      "member_ids": [
+        135
+      ],
+      "primary_url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior",
+      "importance": 5,
+      "why_it_matters": "Labs without large clusters can run it on a single GPU to predict drug effects before physical experiments.",
+      "sources": [
+        "The Decoder"
+      ],
+      "corroboration": 1
+    }
+  ],
+  "card_path": "out/2026-12-03/card.jpg",
+  "candidate_count": 175,
+  "unsupported_terms": []
+}
