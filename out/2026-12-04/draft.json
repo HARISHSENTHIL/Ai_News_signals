@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-04",
+  "post": {
+    "hook": "Go post-quantum now, agencies say",
+    "subhook": "Plus Qwen 4 open weights and a Dec 31 deadline for frontier labs",
+    "stories": [
+      {
+        "headline": "US agencies and tech firms push post-quantum encryption now",
+        "detail": "Eight major tech firms issued a joint statement, with reports of an NSA, CISA and ONCD warning over AI code-breaking. Bitcoin fell after.",
+        "source_name": "OpenAI",
+        "source_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+        "category": "SECURITY",
+        "tier": "lead"
+      },
+      {
+        "headline": "Qwen 4 open-weight models land, including Qwen4-35B-A3B",
+        "detail": "Qwen4-27B also ships, and Transformers v5.26 adds native Qwen4 support for running and fine-tuning.",
+        "source_name": "Hugging Face",
+        "source_url": "https://huggingface.co/blog/qwen4",
+        "category": "MODEL",
+        "tier": "lead"
+      },
+      {
+        "headline": "DeepSeek may restrict its strongest models over cyberattacks",
+        "detail": "Reports say DeepSeek could limit its open-source models over cyberattack and safety concerns, reducing access to its top open weights.",
+        "source_name": "Reuters",
+        "source_url": "https://www.reuters.com",
+        "category": "BUSINESS",
+        "tier": "lead"
+      },
+      {
+        "headline": "Frontier labs get Dec 31 deadline for safety teams and auditors",
+        "detail": "The White House AI task force and AI companies agreed on the deadline, according to a Semafor source report.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261203/p65",
+        "category": "POLICY",
+        "tier": "lead"
+      },
+      {
+        "headline": "Google releases MedGemma 2, an open health AI model",
+        "detail": "Includes a small variant that runs offline on phones, so health AI developers can run it locally.",
+        "source_name": "Google Research",
+        "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
+        "category": "MODEL",
+        "tier": "lead"
+      },
+      {
+        "headline": "MiniMax M4 targets non-Nvidia chips, open weights promised",
+        "detail": "MiniMax calls M4 a frontier model built for non-Nvidia chips. The open weights are not yet released.",
+        "source_name": "VentureBeat",
+        "source_url": "https://venturebeat.com",
+        "category": "MODEL",
+        "tier": "brief"
+      },
+      {
+        "headline": "Senators question Jensen Huang over Nvidia chip smuggling",
+        "detail": "Testimony covered chip tracking and export controls, and senators from both parties questioned Huang's credibility.",
+        "source_name": "TechCrunch",
+        "source_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
+        "category": "POLICY",
+        "tier": "brief"
+      },
+      {
+        "headline": "Molmo 3 adds 3D understanding and grounding, now in Ollama",
+        "detail": "An open vision-language model with 3D and grounding abilities that runs locally through Ollama.",
+        "source_name": "Hugging Face",
+        "source_url": "https://huggingface.co/blog/allenai/molmo3",
+        "category": "MODEL",
+        "tier": "brief"
+      },
+      {
+        "headline": "Allen AI releases MolmoWeb 2, open RL-trained web agents",
+        "detail": "Open weights, training data and code for building visual browsing agents on a reinforcement-learning-trained base.",
+        "source_name": "Allen AI",
+        "source_url": "https://allenai.org/blog/molmoweb2",
+        "category": "RESEARCH",
+        "tier": "brief"
+      }
+    ],
+    "caption": "Post-quantum encryption moved from someday to now today. 🔐\n\n1. Eight major tech firms issued a joint statement urging a fast shift to post-quantum encryption over AI code-breaking concerns, alongside reports of an NSA, CISA and ONCD warning. Bitcoin fell after. (OpenAI)\n2. Qwen 4 open-weight models are out, including Qwen4-35B-A3B and Qwen4-27B, with native support in Transformers v5.26. (Hugging Face)\n3. DeepSeek may restrict its most powerful models, citing cyberattacks and safety concerns. (Reuters)\n4. MiniMax announced M4, a frontier model built for non-Nvidia chips. Open weights are promised, not yet released. (VentureBeat)\n5. The White House AI task force and AI companies agreed on a December 31 deadline for frontier labs to set up safety teams and engage external auditors, per a Semafor source report. (Techmeme)\n6. Google released MedGemma 2, an open health AI model with a variant that runs offline on phones. (Google Research)\n7. Senators from both parties questioned Jensen Huang's credibility in testimony on chip smuggling, chip tracking and export controls. (TechCrunch)\n8. Molmo 3, an open vision-language model with 3D understanding and grounding, is now runnable through Ollama. (Hugging Face)\n9. Allen AI released MolmoWeb 2, open visual web agents trained with reinforcement learning, with weights, data and code. (Allen AI)\n\nCheck your crypto inventory before the open models finish downloading.",
+    "hashtags": [
+      "AI",
+      "AINews",
+      "PostQuantum",
+      "Cryptography",
+      "Cybersecurity",
+      "OpenWeights",
+      "Qwen",
+      "DeepSeek",
+      "AIPolicy",
+      "MedGemma",
+      "Nvidia",
+      "MachineLearning"
+    ],
+    "image_query": "padlock circuit board"
+  },
+  "clusters": [
+    {
+      "headline": "US agencies and major AI and tech firms urge rapid shift to post-quantum encryption over AI code-breaking concerns",
+      "member_ids": [
+        3,
+        67,
+        88,
+        90,
+        107,
+        115,
+        127,
+        137,
+        138,
+        154,
+        157,
+        158,
+        159
+      ],
+      "primary_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "importance": 8,
+      "why_it_matters": "The joint statement from eight major tech firms and reports of an NSA, CISA and ONCD warning push organizations to adopt post-quantum encryption now, and Bitcoin prices fell after the warnings.",
+      "sources": [
+        "OpenAI",
+        "Simon Willison",
+        "The Verge",
+        "Latent Space",
+        "The Decoder",
+        "Ars Technica",
+        "The Guardian"
+      ],
+      "corroboration": 7
+    },
+    {
+      "headline": "Qwen 4 open-weight models released, including Qwen4-35B-A3B and Qwen4-27B, with Transformers support",
+      "member_ids": [
+        16,
+        31,
+        33,
+        34,
+        56,
+        68
+      ],
+      "primary_url": "https://huggingface.co/blog/qwen4",
+      "importance": 8,
+      "why_it_matters": "Open-weight Qwen 4 models are available to developers, and Transformers v5.26 adds native Qwen4 support for running and fine-tuning them.",
+      "sources": [
+        "Crypto Briefing",
+        "explainx.ai",
+        "HF Models",
+        "Hugging Face",
+        "Transformers"
+      ],
+      "corroboration": 5
+    },
+    {
+      "headline": "DeepSeek could limit its most powerful models, citing cyberattacks",
+      "member_ids": [
+        17,
+        18,
+        19
+      ],
+      "primary_url": "https://www.reuters.com",
+      "importance": 6,
+      "why_it_matters": "Reports say DeepSeek may restrict its open-source models over cyberattack and safety concerns, which could reduce access to its strongest open weights.",
+      "sources": [
+        "Reuters",
+        "WSJ",
+        "Gizmodo"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "MiniMax M4 announced as a frontier model optimized for non-Nvidia chips, with open weights to come",
+      "member_ids": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "primary_url": "https://venturebeat.com",
+      "importance": 5,
+      "why_it_matters": "MiniMax says M4 is built for non-Nvidia chips, and open weights are promised but not yet released.",
+      "sources": [
+        "VentureBeat",
+        "Geopolitechs",
+        "Bloomberg.com",
+        "Vals AI"
+      ],
+      "corroboration": 4
+    },
+    {
+      "headline": "White House AI task force and AI companies agree on a December 31 deadline for frontier labs to set up safety teams and engage external auditors",
+      "member_ids": [
+        69
+      ],
+      "primary_url": "https://techmeme.com/261203/p65",
+      "importance": 6,
+      "why_it_matters": "Frontier labs face a December 31 deadline to create safety teams and bring in external auditors, according to a Semafor source report.",
+      "sources": [
+        "Techmeme"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Google releases MedGemma 2, an open health AI model that includes a variant that runs offline on phones",
+      "member_ids": [
+        21,
+        130
+      ],
+      "primary_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
+      "importance": 5,
+      "why_it_matters": "Developers building health AI can run an open model locally, including a small variant that runs offline on phones.",
+      "sources": [
+        "Google Research",
+        "The Decoder"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "Nvidia CEO Jensen Huang faces Senate scrutiny over chip smuggling, Megaspeed ban, and resignation",
+      "member_ids": [
+        66,
+        74,
+        97,
+        98,
+        103,
+        104,
+        108,
+        113,
+        116,
+        132,
+        149
+      ],
+      "primary_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
+      "importance": 4,
+      "why_it_matters": "Testimony on chip tracking and export controls bears on how AI chips reach China, and senators from both parties questioned Huang's credibility.",
+      "sources": [
+        "Techmeme",
+        "TechCrunch",
+        "The Verge",
+        "WIRED"
+      ],
+      "corroboration": 4
+    },
+    {
+      "headline": "Google MedGemma-style open model Molmo 3 released with 3D understanding and grounding, and added to Ollama",
+      "member_ids": [
+        46,
+        82,
+        83
+      ],
+      "primary_url": "https://huggingface.co/blog/allenai/molmo3",
+      "importance": 4,
+      "why_it_matters": "Molmo 3 is an open vision-language model with 3D and grounding abilities, now runnable locally through Ollama.",
+      "sources": [
+        "Hugging Face",
+        "Ollama"
+      ],
+      "corroboration": 2
+    }
+  ],
+  "card_path": "out/2026-12-04/card.jpg",
+  "candidate_count": 178,
+  "unsupported_terms": [
+    "RL-trained"
+  ]
+}
