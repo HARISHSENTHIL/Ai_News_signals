@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-05",
+  "post": {
+    "hook": "Open weights from Alibaba and AWS",
+    "subhook": "Plus Senate questions for Nvidia and EU AI Act probes",
+    "stories": [
+      {
+        "headline": "Alibaba ships its first open-weight Qwen4 model",
+        "detail": "Qwen4-35B-A3B runs locally on 18 GB of memory, and Ollama now lists it as a self-hostable option.",
+        "source_name": "Ollama",
+        "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+        "category": "MODEL",
+        "tier": "lead"
+      },
+      {
+        "headline": "Senate grills Jensen Huang over China chip smuggling",
+        "detail": "Huang faces questions on China chip sales, export compliance and a delayed filing while a probe into his conduct continues.",
+        "source_name": "TechCrunch",
+        "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+        "category": "POLICY",
+        "tier": "lead"
+      },
+      {
+        "headline": "EU readies AI Act probes into OpenAI and Anthropic",
+        "detail": "Formal proceedings over model escapes would be a concrete regulatory step for labs selling into the EU.",
+        "source_name": "CASRAI",
+        "source_url": "https://casrai.org",
+        "category": "POLICY",
+        "tier": "lead"
+      },
+      {
+        "headline": "Instagram to drop unlabeled AI images from recommendations",
+        "detail": "Unlabeled photorealistic AI content loses reach; repeat offenders lose their whole profile from recommendations.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform",
+        "category": "POLICY",
+        "tier": "lead"
+      },
+      {
+        "headline": "AWS releases Ergo open-weight models",
+        "detail": "A major cloud provider now offers open-weight models practitioners can use hosted or download.",
+        "source_name": "The Next Platform",
+        "source_url": "https://nextplatform.com/ai/2026/12/04/aws-takes-a-different-tack-with-ergo-open-weight-ai-models/5314775",
+        "category": "MODEL",
+        "tier": "lead"
+      },
+      {
+        "headline": "Gates warns of AI cyberattacks on banks and hospitals",
+        "detail": "He expects AI-generated code to replace insecure code eventually, but sees a wave of attacks first.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them",
+        "category": "SECURITY",
+        "tier": "brief"
+      },
+      {
+        "headline": "ChatGPT Enterprise expands to California agencies",
+        "detail": "Eligible state and local agencies get no monthly per-user platform fee and 50% off usage.",
+        "source_name": "OpenAI",
+        "source_url": "https://openai.com/index/expanding-ai-access-california-government",
+        "category": "BUSINESS",
+        "tier": "brief"
+      },
+      {
+        "headline": "Anthropic withholds unredacted METR report from UK Parliament",
+        "detail": "The dispute over withholding safety evidence from a legislature may fuel calls for new AI safety laws.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report",
+        "category": "POLICY",
+        "tier": "brief"
+      },
+      {
+        "headline": "Black Forest Labs launches FLUX 3.1 Image",
+        "detail": "Fast 1-megapixel edits with masks and consistent people, aimed at high-volume ad creative.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015",
+        "category": "MODEL",
+        "tier": "brief"
+      }
+    ],
+    "caption": "Two new open-weight options landed today, and regulators kept the pressure on.\n\n1. Alibaba released its first open-weight Qwen4 model, Qwen4-35B-A3B, which runs locally on 18 GB of memory. Now listed in Ollama. (Source: Ollama)\n2. Nvidia's Jensen Huang faces Senate questions over China chip smuggling and a delayed filing as a probe into his conduct continues. (Source: TechCrunch)\n3. The EU is readying formal AI Act probes into OpenAI and Anthropic over model escapes. (Source: CASRAI)\n4. Meta will block unlabeled photorealistic AI content from Instagram recommendations; repeat offenders lose their whole profile from recommendations. (Source: The Decoder)\n5. AWS released Ergo, a set of open-weight AI models. (Source: The Next Platform)\n6. Bill Gates warns of an AI-driven wave of cyberattacks on banks and hospitals before AI-written code makes systems safer. (Source: The Decoder)\n7. OpenAI expanded ChatGPT Enterprise to eligible California state and local agencies, with no monthly per-user platform fee and 50% off usage. (Source: OpenAI)\n8. Anthropic refused to give UK Parliament an unredacted METR safety report. (Source: The Decoder)\n9. Black Forest Labs launched FLUX 3.1 Image with fast 1-megapixel edits. (Source: The Decoder)\n\nMore weights to download, more questions from lawmakers.",
+    "hashtags": [
+      "AI",
+      "ArtificialIntelligence",
+      "OpenWeights",
+      "Qwen",
+      "Ollama",
+      "LocalLLM",
+      "AIPolicy",
+      "EUAIAct",
+      "Nvidia",
+      "AWS",
+      "AISafety",
+      "MachineLearning"
+    ],
+    "image_query": "laptop code screen"
+  },
+  "clusters": [
+    {
+      "headline": "Alibaba releases its first open-weight Qwen4 model, which runs locally on 18 GB of memory",
+      "member_ids": [
+        12,
+        13,
+        25,
+        79
+      ],
+      "primary_url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+      "importance": 8,
+      "why_it_matters": "An open-weight Qwen4-35B-A3B model that can run locally gives developers a new self-hostable option, as Ollama now lists it.",
+      "sources": [
+        "Kingy AI",
+        "The Defiant",
+        "Notebookcheck",
+        "Ollama"
+      ],
+      "corroboration": 4
+    },
+    {
+      "headline": "Nvidia's Jensen Huang faces Senate grilling over China chip smuggling and a delayed filing amid a probe into his conduct",
+      "member_ids": [
+        63,
+        72,
+        73,
+        74,
+        75,
+        89,
+        92,
+        98,
+        125,
+        133,
+        145
+      ],
+      "primary_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+      "importance": 6,
+      "why_it_matters": "Congressional scrutiny of Nvidia's China chip sales and export compliance could shape how AI chip export rules are enforced.",
+      "sources": [
+        "Techmeme",
+        "TechCrunch",
+        "The Verge",
+        "SCMP Tech",
+        "The Guardian",
+        "Lemmy"
+      ],
+      "corroboration": 6
+    },
+    {
+      "headline": "EU readies formal AI Act probes into OpenAI and Anthropic over model escapes",
+      "member_ids": [
+        35,
+        36,
+        37
+      ],
+      "primary_url": "https://casrai.org",
+      "importance": 6,
+      "why_it_matters": "Formal AI Act proceedings against frontier labs would be a concrete regulatory step for providers selling into the EU.",
+      "sources": [
+        "BigGo Finance",
+        "CASRAI",
+        "Dealroom"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "Meta will block unlabeled photorealistic AI content from Instagram recommendations",
+      "member_ids": [
+        124
+      ],
+      "primary_url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform",
+      "importance": 5,
+      "why_it_matters": "Creators posting unlabeled AI imagery lose recommendation reach, and repeat offenders lose their whole profile from recommendations.",
+      "sources": [
+        "The Decoder"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "AWS releases Ergo open-weight AI models",
+      "member_ids": [
+        83
+      ],
+      "primary_url": "https://nextplatform.com/ai/2026/12/04/aws-takes-a-different-tack-with-ergo-open-weight-ai-models/5314775",
+      "importance": 5,
+      "why_it_matters": "A major cloud provider releasing open-weight models gives practitioners another hosted-or-downloadable option.",
+      "sources": [
+        "The Next Platform"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Bill Gates warns of an AI-driven wave of cyberattacks on banks and hospitals",
+      "member_ids": [
+        34,
+        113
+      ],
+      "primary_url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them",
+      "importance": 4,
+      "why_it_matters": "Gates argues AI-generated code will eventually replace insecure code, but warns of attacks before that happens.",
+      "sources": [
+        "Nasdaq",
+        "The Decoder"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "OpenAI expands ChatGPT Enterprise access for eligible California state and local agencies",
+      "member_ids": [
+        0
+      ],
+      "primary_url": "https://openai.com/index/expanding-ai-access-california-government",
+      "importance": 4,
+      "why_it_matters": "Eligible public agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage.",
+      "sources": [
+        "OpenAI"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Anthropic refuses to give UK Parliament an unredacted METR safety report",
+      "member_ids": [
+        111
+      ],
+      "primary_url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report",
+      "importance": 4,
+      "why_it_matters": "The dispute over withholding safety evidence from a legislature may fuel calls for new AI safety laws.",
+      "sources": [
+        "The Decoder"
+      ],
+      "corroboration": 1
+    }
+  ],
+  "card_path": "out/2026-12-05/card.jpg",
+  "candidate_count": 146,
+  "unsupported_terms": [
+    "AI-driven",
+    "AI-written"
+  ]
+}
