@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-06",
+  "post": {
+    "hook": "Two labs' models find holes in web crypto",
+    "subhook": "Plus Qwen4 open weights, a claimed AI math proof and EU probes",
+    "stories": [
+      {
+        "headline": "OpenAI and Anthropic models find weaknesses in web crypto",
+        "detail": "Unreleased models from both labs found flaws in some internet cryptography. NIST post-quantum standards are unaffected, with a move planned by mid-2027.",
+        "source_name": "OpenAI",
+        "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "category": "SECURITY",
+        "tier": "lead"
+      },
+      {
+        "headline": "Alibaba releases open-weight Qwen4-35B-A3B with 1M context",
+        "detail": "The MoE model runs locally and is reported much cheaper than its predecessor on an accounting benchmark. GPT-6.2 and Claude Opus 5.5 stay ahead.",
+        "source_name": "MarkTechPost",
+        "source_url": "https://www.marktechpost.com",
+        "category": "MODEL",
+        "tier": "lead"
+      },
+      {
+        "headline": "Claimed OpenAI proof targets a century-old math question",
+        "detail": "One approach has been verified in Lean, but the overall result is still unconfirmed.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up",
+        "category": "RESEARCH",
+        "tier": "lead"
+      },
+      {
+        "headline": "EU plans AI Act probes into OpenAI and Anthropic",
+        "detail": "The probes could bring compliance obligations for both labs. Reports describe plans, not decisions.",
+        "source_name": "Digg",
+        "source_url": "https://digg.com",
+        "category": "POLICY",
+        "tier": "lead"
+      },
+      {
+        "headline": "DoorDash says hackers used AI tools in customer data breach",
+        "detail": "Names, emails and delivery addresses were exposed in four countries. DoorDash will expand AI-driven vulnerability hunting.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries",
+        "category": "SECURITY",
+        "tier": "lead"
+      },
+      {
+        "headline": "MiniMax M4 open model ties Kimi K3.1 Pro at lower cost",
+        "detail": "Reports say M4 cuts task costs by more than half for comparable work.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com",
+        "category": "MODEL",
+        "tier": "brief"
+      },
+      {
+        "headline": "DeepSeek, MiniMax report frontier AI on Huawei Ascend",
+        "detail": "If accurate, it signals a shift in which AI hardware Chinese labs can rely on in production.",
+        "source_name": "Crypto Briefing",
+        "source_url": "https://cryptobriefing.com",
+        "category": "BUSINESS",
+        "tier": "brief"
+      },
+      {
+        "headline": "Ai2 trains a research agent in a $17.52 fake internet",
+        "detail": "The agent beat larger open rivals on nine of 10 tests, trained in a cheap simulated search environment.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web",
+        "category": "RESEARCH",
+        "tier": "brief"
+      },
+      {
+        "headline": "Freehand: Bash shell and memory beat custom agent harnesses",
+        "detail": "In reported tests, the simpler harness outperformed hand-built ones at about half the cost per task.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents",
+        "category": "TOOLS",
+        "tier": "brief"
+      }
+    ],
+    "caption": "Unreleased models from OpenAI and Anthropic found weaknesses in some internet cryptography. 🔐 Here's what changed today.\n\n1. OpenAI and Anthropic joint statement: their models found flaws in some internet crypto. NIST post-quantum standards are unaffected, and both labs plan to move to them by mid-2027. (OpenAI)\n2. Alibaba released the open-weight Qwen4-35B-A3B MoE model with 1M context. It is reported much cheaper than its predecessor on an accounting benchmark, with GPT-6.2 and Claude Opus 5.5 still ahead. (MarkTechPost)\n3. An OpenAI model has a claimed proof for a more-than-century-old math question. One approach is verified in Lean, but the result is unconfirmed. (The Decoder)\n4. The EU plans AI Act probes into OpenAI and Anthropic. These are plans, not decisions. (Digg)\n5. DoorDash disclosed a breach in which hackers used AI tools to reach customer data in four countries. (The Decoder)\n6. MiniMax M4 is reported to tie Kimi K3.1 Pro at lower task cost. (The Decoder)\n7. DeepSeek and MiniMax report Huawei Ascend chips running frontier AI in production. (Crypto Briefing)\n8. Ai2 trained a research agent in a $17.52 simulated internet. (The Decoder)\n9. Freehand's Bash-plus-memory harness beat hand-built agent harnesses in tests. (The Decoder)\n\nSecurity and policy led the day, with open models close behind.",
+    "hashtags": [
+      "AI",
+      "ArtificialIntelligence",
+      "Cryptography",
+      "PostQuantum",
+      "OpenAI",
+      "Anthropic",
+      "Qwen",
+      "OpenSourceAI",
+      "AIAct",
+      "Cybersecurity",
+      "AIAgents",
+      "MachineLearning"
+    ],
+    "image_query": "digital padlock"
+  },
+  "clusters": [
+    {
+      "headline": "OpenAI and Anthropic joint statement on weaknesses found in internet cryptography, with NIST post-quantum standards unaffected",
+      "member_ids": [
+        0,
+        3,
+        36,
+        44,
+        57,
+        58,
+        69,
+        73,
+        75
+      ],
+      "primary_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "importance": 7,
+      "why_it_matters": "Unreleased models from both labs found weaknesses in some internet cryptography, and both labs say they are speeding up safeguards and plan to move to NIST post-quantum standards by mid-2027.",
+      "sources": [
+        "OpenAI",
+        "Crypto Briefing",
+        "Techmeme",
+        "Simon Willison",
+        "The Verge",
+        "TechCrunch",
+        "The Decoder",
+        "WIRED",
+        "The Guardian"
+      ],
+      "corroboration": 9
+    },
+    {
+      "headline": "Alibaba releases open-weight Qwen4-35B-A3B MoE model with 1M context",
+      "member_ids": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "primary_url": "https://www.marktechpost.com",
+      "importance": 6,
+      "why_it_matters": "An open-weight model with 1M context is available to run locally, and reports say it is much cheaper than its predecessor on a accounting benchmark, though GPT-6.2 and Claude Opus 5.5 remain ahead per Wccftech.",
+      "sources": [
+        "MarkTechPost",
+        "Yahoo Finance",
+        "The Decoder",
+        "Wccftech"
+      ],
+      "corroboration": 4
+    },
+    {
+      "headline": "Claimed OpenAI model proof could close a more-than-century-old mathematics question, with one approach verified in Lean",
+      "member_ids": [
+        63
+      ],
+      "primary_url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up",
+      "importance": 6,
+      "why_it_matters": "If the claimed proof holds, an AI system would have resolved a major open problem, but the result is still unconfirmed.",
+      "sources": [
+        "The Decoder"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "MiniMax M4 open model released, reported to tie Kimi K3.1 Pro among top open Chinese models at lower task cost",
+      "member_ids": [
+        14,
+        15,
+        16
+      ],
+      "primary_url": "https://the-decoder.com",
+      "importance": 5,
+      "why_it_matters": "Reports say M4 cuts task costs by more than half, giving developers a cheaper open alternative for comparable work.",
+      "sources": [
+        "TMCnet",
+        "KarloBag.eu",
+        "The Decoder"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "DeepSeek and MiniMax report Huawei Ascend chips running frontier AI in production",
+      "member_ids": [
+        12
+      ],
+      "primary_url": "https://cryptobriefing.com",
+      "importance": 5,
+      "why_it_matters": "If accurate, frontier models running on Huawei chips in production signals a shift in which AI hardware Chinese labs can rely on.",
+      "sources": [
+        "Crypto Briefing"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "EU plans AI Act probes into OpenAI and Anthropic",
+      "member_ids": [
+        19
+      ],
+      "primary_url": "https://digg.com",
+      "importance": 5,
+      "why_it_matters": "Regulatory probes under the EU AI Act could impose compliance obligations on two leading labs, though the reports describe plans rather than decisions.",
+      "sources": [
+        "Digg"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "DoorDash discloses breach in which hackers used AI tools to access customer data in four countries",
+      "member_ids": [
+        65
+      ],
+      "primary_url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries",
+      "importance": 5,
+      "why_it_matters": "Names, emails and delivery addresses were exposed, and DoorDash says it will expand AI-driven vulnerability hunting in response.",
+      "sources": [
+        "The Decoder"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Ai2 trains a research agent in a $17.52 fake internet that beats larger open rivals on nine of 10 tests",
+      "member_ids": [
+        62
+      ],
+      "primary_url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web",
+      "importance": 4,
+      "why_it_matters": "Training agents in a cheap simulated search environment could lower the cost of building research agents that do not depend on commercial search APIs.",
+      "sources": [
+        "The Decoder"
+      ],
+      "corroboration": 1
+    }
+  ],
+  "card_path": "out/2026-12-06/card.jpg",
+  "candidate_count": 88,
+  "unsupported_terms": [
+    "Bash-plus-memory"
+  ]
+}
