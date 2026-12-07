@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-07",
+  "post": {
+    "hook": "Safety delays and regulators circle AI labs",
+    "subhook": "Plus a Riemann proof under review and two new Qwen open models",
+    "stories": [
+      {
+        "headline": "Anthropic delays next Claude model over safety concerns",
+        "detail": "Anthropic has delayed its next Claude release over safety concerns, so it will not arrive on the expected timeline.",
+        "source_name": "Mashable",
+        "source_url": "https://mashable.com",
+        "category": "MODEL",
+        "tier": "lead"
+      },
+      {
+        "headline": "US intelligence weighs limits on AI cryptography research",
+        "detail": "After labs reported rapid progress, possible NSA restrictions could limit how AI labs share or publish cryptography research.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption",
+        "category": "POLICY",
+        "tier": "lead"
+      },
+      {
+        "headline": "MiniMax details MSA2 sparse attention behind M4",
+        "detail": "The MSA2 paper describes a long-context attention method aimed at hardware-efficient frontier-scale models.",
+        "source_name": "Hugging Face",
+        "source_url": "https://huggingface.co/papers/2612.07395",
+        "category": "RESEARCH",
+        "tier": "lead"
+      },
+      {
+        "headline": "EU weighs AI Act proceedings against OpenAI and Anthropic",
+        "detail": "Formal AI Act proceedings could impose legal obligations on the two labs' models in the EU.",
+        "source_name": "Technology.org",
+        "source_url": "https://www.technology.org",
+        "category": "POLICY",
+        "tier": "lead"
+      },
+      {
+        "headline": "Clay withholds $1M prize for verified Riemann proof",
+        "detail": "An Anthropic researcher's formally verified proof is under review, and the prize depends on humans understanding it.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it",
+        "category": "RESEARCH",
+        "tier": "lead"
+      },
+      {
+        "headline": "Qwen4-35B-A3B open model appears with 1M context",
+        "detail": "A long-context open model that runs locally, another option for self-hosted work.",
+        "source_name": "Hugging Face",
+        "source_url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "category": "MODEL",
+        "tier": "brief"
+      },
+      {
+        "headline": "Frontier AI bill draws on OpenAI and Anthropic proposals",
+        "detail": "A bill built on lab proposals could set the regulatory threshold for frontier models.",
+        "source_name": "TechGig",
+        "source_url": "https://techgig.com",
+        "category": "POLICY",
+        "tier": "brief"
+      },
+      {
+        "headline": "Alibaba releases Qwen3.8-27B under Apache 2.0",
+        "detail": "An open-weight 27B model with 1M context, usable by developers who run models locally.",
+        "source_name": "Shattered.io",
+        "source_url": "https://shattered.io",
+        "category": "MODEL",
+        "tier": "brief"
+      },
+      {
+        "headline": "Analysts say US chip curbs widen AI gap with China",
+        "detail": "Analysts and Bloomberg expect export restrictions to slow Chinese labs' access to compute.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261207/p22",
+        "category": "POLICY",
+        "tier": "brief"
+      }
+    ],
+    "caption": "Anthropic is holding back its next Claude model, and regulators on both sides of the Atlantic are looking harder at frontier labs.\n\nToday's stories:\n1. Anthropic delays its next Claude model, citing safety concerns. (Mashable)\n2. US intelligence weighs limits on AI-assisted cryptography research after labs report rapid progress. (The Decoder)\n3. MiniMax details MSA2, the sparse attention method behind its M4 model. (Hugging Face)\n4. The EU weighs AI Act proceedings against OpenAI and Anthropic. (Technology.org)\n5. The Clay Institute withholds its $1M prize for an Anthropic researcher's formally verified Riemann hypothesis proof until humans understand it. (The Decoder)\n6. Qwen4-35B-A3B appears as an open model with a 1M context window. (Hugging Face)\n7. A frontier AI regulation push builds on OpenAI and Anthropic proposals. (TechGig)\n8. Alibaba releases open-weight Qwen3.8-27B with 1M context under Apache 2.0. (Shattered.io)\n9. Analysts and Bloomberg say US chip curbs widen the AI gap with China. (Techmeme)\n\nA policy-heavy day, with two new options for local models 🧠",
+    "hashtags": [
+      "AI",
+      "ArtificialIntelligence",
+      "Anthropic",
+      "Claude",
+      "AIPolicy",
+      "AIAct",
+      "Cryptography",
+      "OpenSourceAI",
+      "Qwen",
+      "MachineLearning",
+      "LLM",
+      "TechNews"
+    ],
+    "image_query": "data center"
+  },
+  "clusters": [
+    {
+      "headline": "Anthropic delays its next Claude model citing safety concerns",
+      "member_ids": [
+        3
+      ],
+      "primary_url": "https://mashable.com",
+      "importance": 7,
+      "why_it_matters": "The next Claude release has been delayed, so users waiting on it will not get the model on the expected timeline.",
+      "sources": [
+        "Mashable"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "US intelligence weighs limits on AI-assisted cryptography research after labs report rapid progress",
+      "member_ids": [
+        8,
+        37,
+        89
+      ],
+      "primary_url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption",
+      "importance": 6,
+      "why_it_matters": "Possible NSA restrictions could limit how AI labs share or publish cryptography research.",
+      "sources": [
+        "Tech Times",
+        "Hacker News",
+        "The Decoder"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "MiniMax details MSA2 sparse attention behind its M4 model",
+      "member_ids": [
+        16,
+        17,
+        18,
+        71
+      ],
+      "primary_url": "https://huggingface.co/papers/2612.07395",
+      "importance": 5,
+      "why_it_matters": "The MSA2 paper describes a long-context attention method intended for hardware-efficient frontier-scale models.",
+      "sources": [
+        "Geopolitechs",
+        "Kingy AI",
+        "AI Weekly",
+        "HF Papers"
+      ],
+      "corroboration": 4
+    },
+    {
+      "headline": "EU weighs AI Act proceedings against OpenAI and Anthropic",
+      "member_ids": [
+        27
+      ],
+      "primary_url": "https://www.technology.org",
+      "importance": 6,
+      "why_it_matters": "Formal AI Act proceedings could impose legal obligations on two leading labs' models in the EU.",
+      "sources": [
+        "Technology Org"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Clay Institute withholds $1M prize for Anthropic researcher's formally verified Riemann hypothesis proof",
+      "member_ids": [
+        81
+      ],
+      "primary_url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it",
+      "importance": 6,
+      "why_it_matters": "An AI-linked proof of a famous problem is under review, and the prize depends on human understanding of it.",
+      "sources": [
+        "The Decoder"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Alibaba Qwen4-35B-A3B open model appears with 57B parameters and a 1M context window",
+      "member_ids": [
+        11,
+        23
+      ],
+      "primary_url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "importance": 5,
+      "why_it_matters": "A long-context open model that runs locally gives practitioners another option for self-hosted work.",
+      "sources": [
+        "Mezha.net",
+        "HF Models"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "Policy push for frontier AI regulation backed by OpenAI and Anthropic proposals",
+      "member_ids": [
+        24,
+        25
+      ],
+      "primary_url": "https://techgig.com",
+      "importance": 5,
+      "why_it_matters": "A bill built on lab proposals could set the regulatory threshold for frontier AI models.",
+      "sources": [
+        "Vocal",
+        "TechGig"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "Alibaba releases open-weight Qwen3.8-27B with 1M context under Apache 2.0",
+      "member_ids": [
+        21
+      ],
+      "primary_url": "https://shattered.io",
+      "importance": 5,
+      "why_it_matters": "A permissively licensed 27B model with 1M context is usable by developers who run models locally.",
+      "sources": [
+        "shattered.io"
+      ],
+      "corroboration": 1
+    }
+  ],
+  "card_path": "out/2026-12-07/card.jpg",
+  "candidate_count": 116,
+  "unsupported_terms": [
+    "Atlantic",
+    "Technology.org"
+  ]
+}
