@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-08",
+  "post": {
+    "hook": "Math claims, crypto fears and a lawsuit",
+    "subhook": "New video and speech models, plus a push for frontier AI laws",
+    "stories": [
+      {
+        "headline": "Alibaba's HappyWan makes 45-second video clips with sound",
+        "detail": "API access starts at 0.3 yuan per second; the model weights stay closed.",
+        "source_name": "Pandaily",
+        "source_url": "https://pandaily.com/alibaba-launches-happywan-ai-video-model",
+        "category": "MODEL",
+        "tier": "lead"
+      },
+      {
+        "headline": "Anthropic models found a theoretical attack on encryption",
+        "detail": "Unreleased models found a theoretical method against encryption, prompting US consideration of research curbs.",
+        "source_name": "MIT Technology Review",
+        "source_url": "https://technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away",
+        "category": "SECURITY",
+        "tier": "lead"
+      },
+      {
+        "headline": "Cohere releases open-weight Transcribe 2 speech models",
+        "detail": "Apache 2.0 speech-to-text models, including a nano variant, now supported in Transformers.",
+        "source_name": "Hugging Face Transformers",
+        "source_url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+        "category": "MODEL",
+        "tier": "lead"
+      },
+      {
+        "headline": "NYT sues SpaceX over Grok copyright infringement",
+        "detail": "Suit alleges Grok reproduces Times articles; could set precedent for training data claims.",
+        "source_name": "The Verge",
+        "source_url": "https://theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+        "category": "POLICY",
+        "tier": "lead"
+      },
+      {
+        "headline": "Microsoft asks Congress for frontier AI laws in 2027",
+        "detail": "Proposal includes government power to halt frontier releases and limit dangerous capabilities.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261208/p16",
+        "category": "POLICY",
+        "tier": "lead"
+      },
+      {
+        "headline": "Anthropic mathematician credits Claude on an old math puzzle",
+        "detail": "Claims Claude helped produce proofs on a famous open problem; not yet independently verified.",
+        "source_name": "Crypto Briefing",
+        "source_url": "https://cryptobriefing.com",
+        "category": "RESEARCH",
+        "tier": "brief"
+      },
+      {
+        "headline": "OpenAI claims a disproof of smooth 4D Poincaré conjecture",
+        "detail": "Would be a major AI-assisted topology result if verified; for now it is a claim.",
+        "source_name": "The Guardian",
+        "source_url": "https://theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough",
+        "category": "RESEARCH",
+        "tier": "brief"
+      },
+      {
+        "headline": "MiniMax open-sources MFlashKV for KV caches on NVMe SSDs",
+        "detail": "Offloads long-context KV cache from HBM to SSDs, which could lower serving costs.",
+        "source_name": "Pandaily",
+        "source_url": "https://pandaily.com/minimax-mflashkv-opensource-ssd-kv-cache",
+        "category": "TOOLS",
+        "tier": "brief"
+      },
+      {
+        "headline": "Meta brings its Muse AI agent to the EU",
+        "detail": "Available in the Meta app and WhatsApp for tasks like booking trips and shopping.",
+        "source_name": "Meta",
+        "source_url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
+        "category": "BUSINESS",
+        "tier": "brief"
+      }
+    ],
+    "caption": "Two big AI math claims, an encryption scare and a copyright suit lead today.\n\n1. Alibaba launched HappyWan, a video model that makes clips up to 45 seconds with sound. API access starts at 0.3 yuan per second; weights are closed. (Pandaily)\n2. An Anthropic mathematician says Claude-aided work cracked a long-standing math puzzle. Not yet independently verified. (Crypto Briefing)\n3. Anthropic disclosed that unreleased models found a theoretical method against encryption, and the US is considering research curbs. (MIT Technology Review)\n4. Cohere released open-weight Transcribe 2 speech models under Apache 2.0, with a nano variant and Transformers support. (Hugging Face Transformers)\n5. OpenAI claims a disproof of the smooth four-dimensional Poincaré conjecture. Still a claim. (The Guardian)\n6. MiniMax open-sourced MFlashKV, which stores long-context KV caches on NVMe SSDs instead of HBM. (Pandaily)\n7. Meta launched its Muse personal AI agent in the EU, in the Meta app and WhatsApp. (Meta)\n8. The New York Times is suing SpaceX, alleging Grok reproduces its articles. (The Verge)\n9. Microsoft urged Congress to pass frontier AI laws in 2027, including power to halt releases. (Techmeme)\n\nTreat the math claims as claims until someone checks the work. 🧮",
+    "hashtags": [
+      "AI",
+      "ArtificialIntelligence",
+      "MachineLearning",
+      "AINews",
+      "OpenSource",
+      "GenerativeAI",
+      "AIPolicy",
+      "Cryptography",
+      "LLM",
+      "Developers"
+    ],
+    "image_query": "film camera"
+  },
+  "clusters": [
+    {
+      "headline": "Alibaba launches HappyWan video model with up to 45-second clips with sound",
+      "member_ids": [
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        99
+      ],
+      "primary_url": "https://pandaily.com/alibaba-launches-happywan-ai-video-model",
+      "importance": 6,
+      "why_it_matters": "Developers can use API access from 0.3 yuan per second for longer clips, though the weights remain closed.",
+      "sources": [
+        "YourStory.com",
+        "Yicai Global",
+        "TechNode",
+        "Startup Fortune",
+        "South China Morning Post",
+        "Digital Trends",
+        "Pandaily"
+      ],
+      "corroboration": 7
+    },
+    {
+      "headline": "Anthropic mathematician says Claude-aided work cracked a long-standing math puzzle",
+      "member_ids": [
+        0,
+        1,
+        3
+      ],
+      "primary_url": "https://cryptobriefing.com",
+      "importance": 6,
+      "why_it_matters": "Reported claims that Claude helped produce proofs on a famous open problem; the claims are not yet independently verified in these candidates.",
+      "sources": [
+        "The Defiant",
+        "ForkLog",
+        "Crypto Briefing"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "AI cryptography breakthroughs spark debate over encryption risk",
+      "member_ids": [
+        98,
+        117,
+        120
+      ],
+      "primary_url": "https://technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away",
+      "importance": 6,
+      "why_it_matters": "Anthropic disclosed that unreleased models found a theoretical method against encryption, prompting US consideration of research curbs.",
+      "sources": [
+        "MIT Tech Review",
+        "SCMP Tech",
+        "The Guardian"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "Cohere releases open-weight Transcribe 2 speech models under Apache 2.0, with a nano variant",
+      "member_ids": [
+        56,
+        63,
+        72,
+        104
+      ],
+      "primary_url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+      "importance": 5,
+      "why_it_matters": "Apache 2.0 speech-to-text models that developers can run and adapt, with Transformers support added.",
+      "sources": [
+        "Simon Willison",
+        "Transformers",
+        "TechCrunch",
+        "The Decoder"
+      ],
+      "corroboration": 4
+    },
+    {
+      "headline": "OpenAI claims a disproof of the smooth four-dimensional Poincaré conjecture",
+      "member_ids": [
+        124
+      ],
+      "primary_url": "https://theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough",
+      "importance": 6,
+      "why_it_matters": "If verified, it would be a major AI-assisted result in topology, though the candidates report it as a claim.",
+      "sources": [
+        "The Guardian"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "MiniMax open-sources MFlashKV to store KV caches on NVMe SSDs",
+      "member_ids": [
+        18,
+        26,
+        107
+      ],
+      "primary_url": "https://pandaily.com/minimax-mflashkv-opensource-ssd-kv-cache",
+      "importance": 5,
+      "why_it_matters": "Open-source inference engine that offloads long-context KV cache from HBM to SSDs, which could lower serving costs.",
+      "sources": [
+        "Wccftech",
+        "TechNode",
+        "Pandaily"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "Meta launches its Muse personal AI agent in the EU",
+      "member_ids": [
+        23,
+        39,
+        41
+      ],
+      "primary_url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
+      "importance": 5,
+      "why_it_matters": "EU users can now use Muse in the Meta app and WhatsApp to handle tasks such as booking trips and shopping.",
+      "sources": [
+        "Meta Newsroom",
+        "BigGo Finance",
+        "Tech Funding News"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "NYT sues SpaceX over Grok copyright infringement",
+      "member_ids": [
+        80,
+        123,
+        137
+      ],
+      "primary_url": "https://theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "importance": 5,
+      "why_it_matters": "The lawsuit alleges Grok reproduces New York Times articles, which could set precedent for training data claims against AI firms.",
+      "sources": [
+        "The Verge",
+        "The Guardian",
+        "Lemmy"
+      ],
+      "corroboration": 3
+    }
+  ],
+  "card_path": "out/2026-12-08/card.jpg",
+  "candidate_count": 146,
+  "unsupported_terms": [
+    "AI-assisted",
+    "Offloads",
+    "Proposal",
+    "Treat"
+  ]
+}
