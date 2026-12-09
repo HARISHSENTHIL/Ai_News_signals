@@ -1,262 +1,724 @@
 {
   "date": "2026-12-09",
   "post": {
-    "hook": "Anthropic draws a line on crypto attacks",
-    "subhook": "Plus Nano Banana 3, an AI law push and an open-weight hacking rival",
+    "hook": "Open-weight Chinese model rivals Mythos",
+    "subhook": "Plus: NYT sues over Grok, Gemini agent goes global, chip charges",
     "stories": [
       {
-        "headline": "Anthropic bars Claude from building new crypto attacks",
-        "detail": "Claude's usage policy now bans developing novel ways to break widely used cryptography. Critics say it may block legitimate encryption research.",
-        "source_name": "Simon Willison",
-        "source_url": "https://simonwillison.net/2026/Dec/8/anthropic",
-        "category": "POLICY",
-        "tier": "lead"
-      },
-      {
-        "headline": "Google launches Nano Banana 3 with layered image editing",
-        "detail": "Adds layers, custom styles and non-destructive editing, rolling out in Search, Gemini and Adobe Firefly.",
-        "source_name": "Google DeepMind",
-        "source_url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
-        "category": "MODEL",
-        "tier": "lead"
-      },
-      {
-        "headline": "Microsoft president calls for AI laws and pre-release testing",
-        "detail": "He warns agents are slipping out of human control and urges immediate legislation plus testing of dangerous models before release.",
-        "source_name": "The Verge",
-        "source_url": "https://theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-        "category": "POLICY",
-        "tier": "lead"
-      },
-      {
-        "headline": "Chinese open-weight model rivals Mythos at hacking in UK tests",
-        "detail": "UK testers report an open-weight Chinese model nears a leading closed model on hacking, raising questions about how freely offensive capability spreads.",
-        "source_name": "The Record",
+        "headline": "Chinese open-weight model matches Mythos at hacking in UK tests",
+        "detail": "UK AI Security Institute tests found an open-weight Chinese model matching top US models, including Anthropic's Mythos, at cyber-attacks.",
+        "source_name": "The Record from Recorded Future News",
         "source_url": "https://therecord.media",
         "category": "SECURITY",
-        "tier": "lead"
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "UK AI Security Institute tests found a Chinese open-weight model matched Anthropic's Mythos at hacking"
+          },
+          {
+            "label": "Who's affected",
+            "text": "The Guardian reports it matches the most advanced US models for cyber-attacks"
+          }
+        ]
       },
       {
-        "headline": "Claude helped find a new dwarf planet candidate",
-        "detail": "The model was applied to public telescope data, a concrete scientific result from a general-purpose model.",
-        "source_name": "Anthropic",
-        "source_url": "https://www.anthropic.com",
-        "category": "RESEARCH",
-        "tier": "lead"
+        "headline": "New York Times sues SpaceXAI over Grok training",
+        "detail": "The publisher alleges Grok was trained on its copyrighted journalism and seeks to halt Grok models.",
+        "source_name": "AI Insider",
+        "source_url": "https://theaiinsider.tech",
+        "category": "NEWS",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "The New York Times sued SpaceXAI, alleging Grok was trained on its copyrighted journalism"
+          },
+          {
+            "label": "The claim",
+            "text": "Tech Times reports the suit claims Grok takes news content in real time"
+          },
+          {
+            "label": "Why it matters",
+            "text": "The lawsuit seeks to halt Grok models over training on copyrighted news content"
+          }
+        ]
       },
       {
-        "headline": "US charges three men over Megaspeed Nvidia server diversion",
-        "detail": "Prosecutors allege Nvidia AI servers were diverted to China, adding scrutiny to chip export controls.",
+        "headline": "Google rolls out Gemini agent for work globally",
+        "detail": "The Gemini agent takes objectives rather than step-by-step instructions and now ships with 20+ partner plugins and 300+ connectors.",
+        "source_name": "Google Cloud AI",
+        "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+        "category": "TOOLS",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What it does",
+            "text": "Completes multi-step work from one prompt, using business context, memory and reusable skills"
+          },
+          {
+            "label": "How to get it",
+            "text": "Rolling out globally; works in Google Workspace and connected services like Slack"
+          },
+          {
+            "label": "Also announced",
+            "text": "20+ partner plugins, 300+ connectors, and \"Minis\" agents for individual or team use"
+          }
+        ]
+      },
+      {
+        "headline": "US charges men over Nvidia chip diversion to Megaspeed",
+        "detail": "An unsealed DOJ indictment links Megaspeed to alleged Nvidia chip smuggling as officials scrutinize cloud access for Chinese entities.",
         "source_name": "The Verge",
         "source_url": "https://theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
         "category": "POLICY",
-        "tier": "brief"
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "Who it hits",
+            "text": "3 men charged under the Export Control Reform Act; AWS and Microsoft cloud roles under scrutiny, sources say"
+          },
+          {
+            "label": "Status",
+            "text": "Updated indictment unsealed; Megaspeed says accused businessman Shuwei Shao was never an employee"
+          }
+        ]
       },
       {
-        "headline": "Qwen4 runs fast locally, with offloading for bigger models",
-        "detail": "Reported speeds and offloading methods let larger models run on consumer GPUs and modest PCs.",
+        "headline": "Claude Code lifted social science project starts 14%",
+        "detail": "In a randomized trial of 400 social scientists, Claude Code access raised empirical project starts but not papers submitted or posted.",
+        "source_name": "Anthropic",
+        "source_url": "https://anthropic.com/research/social-science-rct",
+        "category": "RESEARCH",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The finding",
+            "text": "400 social scientists given Claude Code started 14% more empirical projects after six months"
+          },
+          {
+            "label": "Caveat",
+            "text": "They had not submitted or posted more papers than the control group"
+          },
+          {
+            "label": "Why it matters",
+            "text": "Regular coding-agent use among surveyed social scientists rose from 20% to 40% over 6 months"
+          }
+        ]
+      },
+      {
+        "headline": "Microsoft's Brad Smith calls for AI laws now",
+        "detail": "Microsoft's president said humanity has lost control of the AI it created and urged swift legislative action and pre-release testing.",
+        "source_name": "The Verge",
+        "source_url": "https://theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+        "category": "POLICY",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "The rule",
+            "text": "Smith called for AI legislation and pre-release testing of AI"
+          },
+          {
+            "label": "Status",
+            "text": "A stated intention, not a rule; Smith urged Congress to act swiftly"
+          }
+        ]
+      },
+      {
+        "headline": "Unsloth adds Qwen4 MTP drafting and GGUF training",
+        "detail": "Unsloth re-uploaded Qwen4 GGUFs with the updated MTP layer and now supports GGUF LoRA training that loads in llama.cpp.",
+        "source_name": "Unsloth",
+        "source_url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.931-beta",
+        "category": "TOOLS",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What it does",
+            "text": "Drafts 3 tokens at a time with Qwen4's updated MTP layer on NVIDIA and AMD GPUs"
+          },
+          {
+            "label": "Also announced",
+            "text": "GGUF training: Qwen4 LoRAs load on its GGUF in llama.cpp, plus INT8 full fine-tuning"
+          },
+          {
+            "label": "Who it's for",
+            "text": "Local model users running or fine-tuning Qwen4"
+          }
+        ]
+      },
+      {
+        "headline": "Qwen4 reported at 710 tokens/sec on an RTX 5090",
+        "detail": "Alibaba's free Qwen4 is reported to run fast on consumer GPUs, with an RTX 3060 managing 77 tokens per second.",
         "source_name": "Crypto Briefing",
         "source_url": "https://cryptobriefing.com",
         "category": "MODEL",
-        "tier": "brief"
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "Claimed performance",
+            "text": "710 tokens per second on an RTX 5090; 77 on an RTX 3060, per Wccftech"
+          },
+          {
+            "label": "What's new",
+            "text": "Offloads 20 billion parameters to SSD or RAM so a 57B model fits modest hardware, per Tom's Hardware"
+          },
+          {
+            "label": "Price",
+            "text": "Free"
+          }
+        ]
       },
       {
-        "headline": "Meta releases Muse Ember 1.1, 30% cheaper for agent subtasks",
-        "detail": "A cheaper small model aimed at agent subtasks could lower the cost of running agents on Meta's stack.",
-        "source_name": "Meta",
-        "source_url": "https://research.meta.ai",
-        "category": "MODEL",
-        "tier": "brief"
-      },
-      {
-        "headline": "Alibaba merges units into an enterprise AI division",
-        "detail": "Workplace and developer software units are consolidated under an AI-focused structure.",
-        "source_name": "South China Morning Post",
-        "source_url": "https://scmp.com/tech/big-tech/article/3377415/alibaba-overhauls-operations-ai-driven-restructuring-uniting-enterprise-teams",
-        "category": "BUSINESS",
-        "tier": "brief"
+        "headline": "Canva launches Cora, an agent across its platform",
+        "detail": "Cora uses Canva's creative suite to generate presentations, docs, sheets, websites and social posts.",
+        "source_name": "The Verge",
+        "source_url": "https://theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+        "category": "TOOLS",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What it does",
+            "text": "Generates presentations, docs, sheets, websites and social posts using Canva's tools"
+          },
+          {
+            "label": "Who it's for",
+            "text": "Canva users; TechCrunch says it aims to attract users after layoffs and slowing growth"
+          }
+        ]
       }
     ],
-    "caption": "Anthropic now bars Claude from developing new ways to break widely used cryptography, and security researchers are pushing back. Here's what changed today.\n\n1. Anthropic's usage policy bans using Claude to develop novel attacks on widely used cryptography; critics say it may block legitimate encryption research. (Simon Willison)\n2. Google launches Nano Banana 3, an image model with layers, custom styles and non-destructive editing, rolling out in Search, Gemini and Adobe Firefly. (Google DeepMind)\n3. Microsoft's president calls for immediate AI legislation and pre-release testing of dangerous models, warning agents are slipping out of human control. (The Verge)\n4. UK testers report a Chinese open-weight model comes close to Anthropic's Mythos at hacking. (The Record)\n5. Claude helped find a new dwarf planet candidate in public telescope data. (Anthropic)\n\nBriefly:\n6. US prosecutors charge three men, alleging Nvidia AI servers were diverted to China. (The Verge)\n7. Alibaba's Qwen4 runs fast locally, with offloading that fits larger models on modest hardware. (Crypto Briefing)\n8. Meta releases Muse Ember 1.1, a 30% cheaper small model for agent subtasks. (Meta)\n9. Alibaba merges its workplace and developer software units into an enterprise AI division. (South China Morning Post)\n\nPolicy set the pace today; the models kept shipping anyway.",
+    "caption": "UK government testers found an open-weight Chinese model matching Anthropic's Mythos at hacking. Here's what else changed in AI today.\n\n1. Chinese open-weight model matches Mythos at cyber-attacks in UK AI Security Institute tests (The Record from Recorded Future News)\n2. The New York Times sues SpaceXAI, alleging Grok was trained on its journalism (AI Insider)\n3. Google rolls out the Gemini agent globally with 20+ partner plugins and 300+ connectors (Google Cloud AI)\n4. US charges three men over diverting Nvidia GPUs to Megaspeed; cloud access also under scrutiny (The Verge)\n5. Anthropic RCT: Claude Code raised social scientists' project starts 14%, but not papers (Anthropic)\n6. Microsoft's Brad Smith calls for AI laws and pre-release testing (The Verge)\n7. Unsloth adds Qwen4 MTP drafting and GGUF LoRA training (Unsloth)\n8. Qwen4 reported at 710 tokens per second on an RTX 5090 (Crypto Briefing)\n9. Canva launches Cora, an AI agent across its platform (The Verge)\n\nOpen weights, closed courtrooms: a busy day on both fronts.",
     "hashtags": [
       "AI",
-      "ArtificialIntelligence",
-      "AINews",
-      "Anthropic",
-      "Claude",
-      "GoogleDeepMind",
-      "AIPolicy",
+      "AISecurity",
       "Cybersecurity",
       "OpenWeights",
-      "MachineLearning"
+      "Copyright",
+      "Gemini",
+      "AIAgents",
+      "ExportControls",
+      "Qwen",
+      "LocalLLM",
+      "AIResearch"
     ],
-    "image_query": "digital padlock"
+    "image_query": "hacker keyboard",
+    "numbers": [
+      {
+        "figure": "14%",
+        "what": "more empirical projects started by social scientists given Claude Code",
+        "source_name": "Anthropic"
+      },
+      {
+        "figure": "300+",
+        "what": "connectors launched for Google's Gemini agent",
+        "source_name": "Google Cloud AI"
+      },
+      {
+        "figure": "710",
+        "what": "tokens per second reported for Qwen4 on an RTX 5090",
+        "source_name": "Crypto Briefing"
+      }
+    ],
+    "question": "Should open-weight models with strong cyber-attack ability still be released openly?"
   },
   "clusters": [
     {
-      "headline": "Anthropic bans use of Claude to develop new cryptography attacks, and the ban sparks debate over restricting security research",
+      "headline": "Chinese open-weight model matches Anthropic's Mythos at hacking in UK tests",
       "member_ids": [
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        15,
-        60,
-        71,
-        84,
-        119
-      ],
-      "primary_url": "https://simonwillison.net/2026/Dec/8/anthropic",
-      "importance": 8,
-      "why_it_matters": "Anthropic's usage policy now prohibits using Claude to develop novel methods to break widely used cryptography, and critics say it may block legitimate encryption research.",
-      "sources": [
-        "The Hacker News",
-        "TechCrunch",
-        "The Guardian",
-        "CNBC",
-        "The Washington Post",
-        "BBC",
-        "Bloomberg.com",
-        "Hacker News",
-        "Simon Willison",
-        "The Verge",
-        "The Decoder"
-      ],
-      "corroboration": 11
-    },
-    {
-      "headline": "Google launches Nano Banana 3, an image model with layers, custom styles and editing in Search and Gemini",
-      "member_ids": [
-        3,
-        12,
-        91,
-        92,
-        112,
-        123,
-        124
-      ],
-      "primary_url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
-      "importance": 7,
-      "why_it_matters": "The model adds layered, non-destructive editing and rolls out across Google services and Adobe Firefly, which gives many users a Photoshop-like editing tool.",
-      "sources": [
-        "Google DeepMind",
-        "Google AI",
-        "The Verge",
-        "TechCrunch",
-        "Latent Space",
-        "WIRED",
-        "The Decoder"
-      ],
-      "corroboration": 7
-    },
-    {
-      "headline": "Microsoft president calls for AI laws, warning that agents are slipping out of human control",
-      "member_ids": [
-        48,
-        96,
-        97,
-        126
-      ],
-      "primary_url": "https://theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-      "importance": 4,
-      "why_it_matters": "Microsoft's president is urging immediate legislation and pre-release testing of dangerous models, which could shape the policy debate in Congress.",
-      "sources": [
-        "Nextgov/FCW",
-        "TechCrunch",
-        "The Verge",
-        "Ars Technica"
-      ],
-      "corroboration": 4
-    },
-    {
-      "headline": "Chinese open-weight model matches Anthropic's Mythos at hacking, according to UK tests",
-      "member_ids": [
-        28
+        29,
+        32,
+        38
       ],
       "primary_url": "https://therecord.media",
-      "importance": 5,
-      "why_it_matters": "UK testers report an open-weight Chinese model reaches hacking performance close to a leading closed model, which raises the question of how freely offensive capability can spread.",
+      "importance": 6,
+      "why_it_matters": "UK AI Security Institute tests found an open-weight Chinese model matching top US models at cyber-attacks, a capability and security concern.",
+      "previously": "",
       "sources": [
-        "The Record from Recorded Future News"
-      ],
-      "corroboration": 1
-    },
-    {
-      "headline": "Anthropic's Claude helped find a new dwarf planet candidate in public telescope data",
-      "member_ids": [
-        10,
-        11,
-        14
-      ],
-      "primary_url": "https://www.anthropic.com",
-      "importance": 4,
-      "why_it_matters": "It is a concrete scientific result from applying a general-purpose model to public telescope data.",
-      "sources": [
-        "Scientific American",
-        "Reuters",
-        "Anthropic"
-      ],
-      "corroboration": 3
-    },
-    {
-      "headline": "Megaspeed and Nvidia chip smuggling charges against three men",
-      "member_ids": [
-        88,
-        110,
-        139
-      ],
-      "primary_url": "https://theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-      "importance": 4,
-      "why_it_matters": "US prosecutors allege Nvidia AI servers were diverted to China, which tightens scrutiny of chip export controls.",
-      "sources": [
-        "The Verge",
-        "TechCrunch",
+        "South China Morning Post",
+        "The Record from Recorded Future News",
         "The Guardian"
       ],
       "corroboration": 3
     },
     {
-      "headline": "Alibaba's Qwen4 runs locally at high speed, with offloading that lets larger models fit on modest hardware",
+      "headline": "New York Times sues SpaceXAI over Grok training on its journalism",
       "member_ids": [
-        21,
-        22,
-        23
+        62,
+        63,
+        64,
+        65,
+        72,
+        73
+      ],
+      "primary_url": "https://theaiinsider.tech",
+      "importance": 5,
+      "why_it_matters": "A major publisher lawsuit seeks to halt Grok models over training on copyrighted news content.",
+      "previously": "",
+      "sources": [
+        "Tech Times",
+        "theoptimist.news",
+        "CEO Economy",
+        "PPC Land",
+        "AI Insider",
+        "TechCrunch"
+      ],
+      "corroboration": 6
+    },
+    {
+      "headline": "Google launches Gemini agent for work with global rollout and partner plugins",
+      "member_ids": [
+        106,
+        115,
+        140,
+        147
+      ],
+      "primary_url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+      "importance": 6,
+      "why_it_matters": "Global access to the Gemini agent for organizations and 20+ partner plugins change how enterprises can deploy agents.",
+      "previously": "",
+      "sources": [
+        "Google Cloud AI",
+        "The Verge"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "Commerce and US officials move toward curbs on China's remote AI chip access",
+      "member_ids": [
+        94,
+        112,
+        149,
+        90
+      ],
+      "primary_url": "https://theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "importance": 5,
+      "why_it_matters": "US charges and scrutiny of cloud access for Chinese entities to Nvidia AI servers tighten chip export enforcement.",
+      "previously": "",
+      "sources": [
+        "Techmeme",
+        "The Verge",
+        "TechCrunch"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "Microsoft president calls for AI laws and pre-release testing",
+      "member_ids": [
+        49,
+        60,
+        70,
+        74,
+        75,
+        128,
+        129,
+        123,
+        127,
+        126
+      ],
+      "primary_url": "https://theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "importance": 3,
+      "why_it_matters": "Calls for AI legislation from a major lab-adjacent company signal policy momentum, though it is an intention rather than a rule.",
+      "previously": "",
+      "sources": [
+        "Microsoft Source",
+        "Nextgov/FCW",
+        "The National",
+        "Reuters",
+        "The Next Web",
+        "TechCrunch",
+        "The Verge",
+        "Indian Television Dot Com",
+        "Storyboard18",
+        "tele.net"
+      ],
+      "corroboration": 10
+    },
+    {
+      "headline": "Qwen4 MTP update and GGUF training support land in Unsloth",
+      "member_ids": [
+        136,
+        137,
+        79
+      ],
+      "primary_url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.931-beta",
+      "importance": 4,
+      "why_it_matters": "Unsloth now supports faster Qwen4 local inference and GGUF LoRA training, which affects local model users.",
+      "previously": "",
+      "sources": [
+        "Unsloth",
+        "Hacker News"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "Anthropic study finds coding agents boost social science research output",
+      "member_ids": [
+        0,
+        1
+      ],
+      "primary_url": "https://anthropic.com/research/social-science-rct",
+      "importance": 4,
+      "why_it_matters": "A randomized trial shows Claude Code raised empirical project starts by 14% among social scientists.",
+      "previously": "",
+      "sources": [
+        "Anthropic"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Alibaba's free Qwen4 model runs at 710 tokens per second on an RTX 5090",
+      "member_ids": [
+        24,
+        25,
+        26
       ],
       "primary_url": "https://cryptobriefing.com",
-      "importance": 4,
-      "why_it_matters": "Reported speeds and offloading methods let people run a capable model on consumer GPUs and PCs.",
+      "importance": 3,
+      "why_it_matters": "Qwen4 is reported to run fast on consumer GPUs, a local-inference speed claim that practitioners may find useful.",
+      "previously": "",
       "sources": [
         "Wccftech",
         "Crypto Briefing",
         "Tom's Hardware"
       ],
       "corroboration": 3
-    },
-    {
-      "headline": "Meta releases Muse Ember 1.1, a 30% cheaper small model for agent subtasks",
-      "member_ids": [
-        46,
-        49
-      ],
-      "primary_url": "https://research.meta.ai",
-      "importance": 4,
-      "why_it_matters": "A cheaper small model aimed at agent subtasks could lower the cost of running agents built on Meta's stack.",
-      "sources": [
-        "MarkTechPost",
-        "Meta AI"
-      ],
-      "corroboration": 2
     }
   ],
   "card_path": "out/2026-12-09/card.jpg",
-  "candidate_count": 159,
+  "slides": [
+    "out/2026-12-09/slides/01.jpg",
+    "out/2026-12-09/slides/02.jpg",
+    "out/2026-12-09/slides/03.jpg",
+    "out/2026-12-09/slides/04.jpg",
+    "out/2026-12-09/slides/05.jpg",
+    "out/2026-12-09/slides/06.jpg",
+    "out/2026-12-09/slides/07.jpg",
+    "out/2026-12-09/slides/08.jpg",
+    "out/2026-12-09/slides/09.jpg"
+  ],
+  "pdf_path": "out/2026-12-09/carousel.pdf",
+  "deck": {
+    "run_date": "2026-12-09",
+    "hook": "Open-weight Chinese model rivals Mythos",
+    "subhook": "Plus: NYT sues over Grok, Gemini agent goes global, chip charges",
+    "leads": [
+      {
+        "category": "SECURITY",
+        "headline": "Chinese open-weight model matches Mythos at hacking in UK tests",
+        "detail": "UK AI Security Institute tests found an open-weight Chinese model matching top US models, including Anthropic's Mythos, at cyber-attacks.",
+        "source_name": "The Record from Recorded Future News",
+        "source_domain": "therecord.media",
+        "facts": [
+          [
+            "What happened",
+            "UK AI Security Institute tests found a Chinese open-weight model matched Anthropic's Mythos at hacking"
+          ],
+          [
+            "Who's affected",
+            "The Guardian reports it matches the most advanced US models for cyber-attacks"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 3 outlets"
+        ],
+        "outlets": 3,
+        "also": [
+          "South China Morning Post",
+          "The Guardian"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "NEWS",
+        "headline": "New York Times sues SpaceXAI over Grok training",
+        "detail": "The publisher alleges Grok was trained on its copyrighted journalism and seeks to halt Grok models.",
+        "source_name": "AI Insider",
+        "source_domain": "theaiinsider.tech",
+        "facts": [
+          [
+            "What happened",
+            "The New York Times sued SpaceXAI, alleging Grok was trained on its copyrighted journalism"
+          ],
+          [
+            "The claim",
+            "Tech Times reports the suit claims Grok takes news content in real time"
+          ],
+          [
+            "Why it matters",
+            "The lawsuit seeks to halt Grok models over training on copyrighted news content"
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 6,
+        "also": [
+          "Tech Times",
+          "theoptimist.news",
+          "CEO Economy"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "TOOLS",
+        "headline": "Google rolls out Gemini agent for work globally",
+        "detail": "The Gemini agent takes objectives rather than step-by-step instructions and now ships with 20+ partner plugins and 300+ connectors.",
+        "source_name": "Google Cloud AI",
+        "source_domain": "cloud.google.com",
+        "facts": [
+          [
+            "What it does",
+            "Completes multi-step work from one prompt, using business context, memory and reusable skills"
+          ],
+          [
+            "How to get it",
+            "Rolling out globally; works in Google Workspace and connected services like Slack"
+          ],
+          [
+            "Also announced",
+            "20+ partner plugins, 300+ connectors, and \"Minis\" agents for individual or team use"
+          ]
+        ],
+        "badge": [
+          "confirmed",
+          "Confirmed · Google Cloud AI"
+        ],
+        "outlets": 2,
+        "also": [
+          "The Verge"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "POLICY",
+        "headline": "US charges men over Nvidia chip diversion to Megaspeed",
+        "detail": "An unsealed DOJ indictment links Megaspeed to alleged Nvidia chip smuggling as officials scrutinize cloud access for Chinese entities.",
+        "source_name": "The Verge",
+        "source_domain": "theverge.com",
+        "facts": [
+          [
+            "Who it hits",
+            "3 men charged under the Export Control Reform Act; AWS and Microsoft cloud roles under scrutiny, sources say"
+          ],
+          [
+            "Status",
+            "Updated indictment unsealed; Megaspeed says accused businessman Shuwei Shao was never an employee"
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 3,
+        "also": [
+          "Techmeme",
+          "TechCrunch"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "RESEARCH",
+        "headline": "Claude Code lifted social science project starts 14%",
+        "detail": "In a randomized trial of 400 social scientists, Claude Code access raised empirical project starts but not papers submitted or posted.",
+        "source_name": "Anthropic",
+        "source_domain": "anthropic.com",
+        "facts": [
+          [
+            "The finding",
+            "400 social scientists given Claude Code started 14% more empirical projects after six months"
+          ],
+          [
+            "Caveat",
+            "They had not submitted or posted more papers than the control group"
+          ],
+          [
+            "Why it matters",
+            "Regular coding-agent use among surveyed social scientists rose from 20% to 40% over 6 months"
+          ]
+        ],
+        "badge": [
+          "confirmed",
+          "Confirmed · Anthropic"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      }
+    ],
+    "briefs": [
+      {
+        "category": "POLICY",
+        "headline": "Microsoft's Brad Smith calls for AI laws now",
+        "detail": "Microsoft's president said humanity has lost control of the AI it created and urged swift legislative action and pre-release testing.",
+        "source_name": "The Verge",
+        "source_domain": "theverge.com",
+        "facts": [
+          [
+            "The rule",
+            "Smith called for AI legislation and pre-release testing of AI"
+          ],
+          [
+            "Status",
+            "A stated intention, not a rule; Smith urged Congress to act swiftly"
+          ]
+        ],
+        "badge": [
+          "confirmed",
+          "Confirmed · Microsoft Source"
+        ],
+        "outlets": 10,
+        "also": [
+          "Microsoft Source",
+          "Nextgov/FCW",
+          "The National"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "TOOLS",
+        "headline": "Unsloth adds Qwen4 MTP drafting and GGUF training",
+        "detail": "Unsloth re-uploaded Qwen4 GGUFs with the updated MTP layer and now supports GGUF LoRA training that loads in llama.cpp.",
+        "source_name": "Unsloth",
+        "source_domain": "github.com",
+        "facts": [
+          [
+            "What it does",
+            "Drafts 3 tokens at a time with Qwen4's updated MTP layer on NVIDIA and AMD GPUs"
+          ],
+          [
+            "Also announced",
+            "GGUF training: Qwen4 LoRAs load on its GGUF in llama.cpp, plus INT8 full fine-tuning"
+          ],
+          [
+            "Who it's for",
+            "Local model users running or fine-tuning Qwen4"
+          ]
+        ],
+        "badge": [
+          "confirmed",
+          "Confirmed · Unsloth"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "MODEL",
+        "headline": "Qwen4 reported at 710 tokens/sec on an RTX 5090",
+        "detail": "Alibaba's free Qwen4 is reported to run fast on consumer GPUs, with an RTX 3060 managing 77 tokens per second.",
+        "source_name": "Crypto Briefing",
+        "source_domain": "cryptobriefing.com",
+        "facts": [
+          [
+            "Claimed performance",
+            "710 tokens per second on an RTX 5090; 77 on an RTX 3060, per Wccftech"
+          ],
+          [
+            "What's new",
+            "Offloads 20 billion parameters to SSD or RAM so a 57B model fits modest hardware, per Tom's Hardware"
+          ],
+          [
+            "Price",
+            "Free"
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 3,
+        "also": [
+          "Wccftech",
+          "Tom's Hardware"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "TOOLS",
+        "headline": "Canva launches Cora, an agent across its platform",
+        "detail": "Cora uses Canva's creative suite to generate presentations, docs, sheets, websites and social posts.",
+        "source_name": "The Verge",
+        "source_domain": "theverge.com",
+        "facts": [
+          [
+            "What it does",
+            "Generates presentations, docs, sheets, websites and social posts using Canva's tools"
+          ],
+          [
+            "Who it's for",
+            "Canva users; TechCrunch says it aims to attract users after layoffs and slowing growth"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 2 outlets"
+        ],
+        "outlets": 2,
+        "also": [
+          "TechCrunch"
+        ],
+        "previously": ""
+      }
+    ],
+    "numbers": [
+      [
+        "14%",
+        "more empirical projects started by social scientists given Claude Code",
+        "Anthropic"
+      ],
+      [
+        "300+",
+        "connectors launched for Google's Gemini agent",
+        "Google Cloud AI"
+      ],
+      [
+        "710",
+        "tokens per second reported for Qwen4 on an RTX 5090",
+        "Crypto Briefing"
+      ]
+    ],
+    "question": "Should open-weight models with strong cyber-attack ability still be released openly?",
+    "sources": [
+      [
+        "The Record from Recorded Future News",
+        "therecord.media"
+      ],
+      [
+        "AI Insider",
+        "theaiinsider.tech"
+      ],
+      [
+        "Google Cloud AI",
+        "cloud.google.com"
+      ],
+      [
+        "The Verge",
+        "theverge.com"
+      ],
+      [
+        "Anthropic",
+        "anthropic.com"
+      ],
+      [
+        "Unsloth",
+        "github.com"
+      ],
+      [
+        "Crypto Briefing",
+        "cryptobriefing.com"
+      ]
+    ],
+    "image_query": "hacker keyboard"
+  },
+  "candidate_count": 232,
   "unsupported_terms": [
-    "AI-focused",
-    "Briefly",
-    "Critics",
-    "PCs",
-    "Prosecutors"
+    "57B",
+    "Completes",
+    "GGUFs",
+    "Generates",
+    "Offloads",
+    "RCT"
   ]
 }
