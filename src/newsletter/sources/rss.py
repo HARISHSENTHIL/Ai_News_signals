@@ -33,6 +33,18 @@ TAG_RE = re.compile(r"<[^>]+>")
 # Google News titles are "Real headline - Publisher"; the feed-level source name
 # would otherwise put "Google News" on the card instead of "TechCrunch".
 PUBLISHER_SUFFIX_RE = re.compile(r"^(.*?)\s+-\s+([^-]{2,40})$")
+# GitHub release feeds are mostly pre-releases: on 2026-12-07 vLLM's and
+# Ollama's newest entries were rc0/rc1/rc2 builds, so the per-feed cap filled
+# with candidates that are not news and pushed the real release out.
+# The marker must hang off a version number ("0.35.0rc1", "1.2.0-beta"), so a
+# real release whose notes title says "Beta testers welcome" is not dropped.
+PRERELEASE_RE = re.compile(
+    r"(?i)\d[-. ]?(?:rc|alpha|beta|dev|preview)\.?\d*\b|\bnightly\b|^b\d+$|^(?:viable|trunk)/"
+)
+
+
+def is_prerelease(title: str) -> bool:
+    return bool(PRERELEASE_RE.search(title))
 
 
 def _clean(text: str) -> str:
@@ -42,13 +54,23 @@ def _clean(text: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(TAG_RE.sub(" ", text))).strip()
 
 
-def _is_recent(entry) -> bool:
-    """Keep entries with no usable date - some lab blogs omit it."""
+def _is_recent(entry, now: datetime | None = None) -> bool:
+    """Keep entries with no usable date - some lab blogs omit it.
+
+    A stamp of exactly midnight is a date, not a time: Apple ML, Together AI and
+    the Anthropic mirror publish day-precision dates. Read as 00:00, a post from
+    late on the window's first day looked older than it was and was dropped -
+    measured 2026-12-07, when the mirror kept 0 entries while the first-party
+    sitemap found the same 12-05 post. Such stamps get the rest of their day.
+    """
     parsed = entry.get("published_parsed") or entry.get("updated_parsed")
     if not parsed:
         return True
     published = datetime(*parsed[:6], tzinfo=timezone.utc)
-    return published > datetime.now(timezone.utc) - timedelta(hours=MAX_AGE_HOURS)
+    if (published.hour, published.minute, published.second) == (0, 0, 0):
+        published += timedelta(hours=24)
+    now = now or datetime.now(timezone.utc)
+    return published > now - timedelta(hours=MAX_AGE_HOURS)
 
 
 def _get_with_retry(url: str, client: httpx.Client, attempts: int = 2) -> httpx.Response:
@@ -87,6 +109,8 @@ def _fetch_one(feed: Feed, client: httpx.Client, attempts: int = 2) -> list[Item
         title = _clean(entry.get("title", ""))
         link = entry.get("link", "")
         if not title or not link or not _is_recent(entry):
+            continue
+        if "github.com" in feed.url and feed.url.endswith("releases.atom") and is_prerelease(title):
             continue
 
         source = feed.source
@@ -134,9 +158,10 @@ def fetch_rss(feeds: list[Feed] | None = None) -> list[Item]:
     with httpx.Client(timeout=20.0, follow_redirects=True, headers=headers) as client:
         # Kick off the parallel ones, then walk the throttled hosts while they run.
         with ThreadPoolExecutor(max_workers=8) as pool:
-            pending = pool.submit(
-                lambda: [i for f in parallel for i in _fetch_one(f, client)]
-            )
+            # One task per feed. This used to submit a single task that looped
+            # over every feed, so the pool ran them one after another - fine at
+            # 20 feeds, about a minute at 71 (measured 2026-12-07).
+            pending = [pool.submit(_fetch_one, feed, client) for feed in parallel]
             deadline = time.monotonic() + RATE_LIMITED_BUDGET_S
             for index, feed in enumerate(throttled):
                 if time.monotonic() > deadline:
@@ -148,5 +173,6 @@ def fetch_rss(feeds: list[Feed] | None = None) -> list[Item]:
                 if index:
                     time.sleep(HOST_DELAY_S)
                 items.extend(_fetch_one(feed, client, attempts=1))
-            items.extend(pending.result())
+            for future in pending:  # in FEEDS order, so runs stay reproducible
+                items.extend(future.result())
     return items

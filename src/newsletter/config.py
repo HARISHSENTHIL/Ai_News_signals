@@ -43,6 +43,12 @@ CURATE_MODEL = env("CURATE_MODEL", "anthropic/claude-opus-5.5")
 WRITE_MODEL = env("WRITE_MODEL", "anthropic/claude-opus-5.5")
 CURATE_EFFORT = env("CURATE_EFFORT", "medium")
 WRITE_EFFORT = env("WRITE_EFFORT", "high")
+# The output cap counts reasoning tokens too, not only the JSON. Curation's
+# answer is ~6-9k tokens of clusters (long Google News URLs are copied
+# verbatim), and medium effort can spend as much again thinking, so 16k was
+# hit on 2026-12-07 with 190 candidates. You pay only for tokens actually
+# produced, so a higher ceiling costs nothing on a normal day.
+CURATE_MAX_TOKENS = int(env("CURATE_MAX_TOKENS", "32000"))
 
 # How many days a URL stays in state/seen.json before it can resurface.
 SEEN_WINDOW_DAYS = 30
@@ -80,12 +86,18 @@ MAX_CANDIDATES = 160
 # A lead costs about 6 points of scale; a brief costs 1 to 2. That asymmetry is
 # the whole point of the second shelf: 3 leads plus 3 briefs puts 6 stories on
 # the card at 90%, which is more legible than 5 leads alone at 76%. Nothing here
-# can fall below render.card.MIN_SCALE, where the render is rejected outright.
+# ships below render.card.MIN_SCALE: an overflowing card drops its weakest item.
 LEADS_MIN = int(env("LEADS_MIN", "3"))
 # STORIES_PER_POST was this value's name before the split existed; it is still
 # read so an existing deployment's Actions variable keeps working.
 LEADS_MAX = int(env("LEADS_MAX", env("STORIES_PER_POST", "5")))
 BRIEFS_MAX = int(env("BRIEFS_MAX", "4"))
+
+# How long the publish job's wait timer gives you before it posts by itself.
+# Used only to word the Telegram message correctly - GitHub holds the real
+# timer, and this value cannot change it. 0 means the publish job is gated on a
+# reviewer instead, so nothing goes out until it is approved.
+VETO_MINUTES = int(env("VETO_MINUTES", "0"))
 
 # --- brand -----------------------------------------------------------------
 
@@ -110,6 +122,17 @@ DESTINATIONS = tuple(
 # version is sunset on 2026-11-16, so this must stay recent; bump it and re-run
 # scripts/check_linkedin.py when LinkedIn publishes a newer one.
 LINKEDIN_API_VERSION = env("LINKEDIN_API_VERSION", "202610")
+
+# What each destination posts: "carousel" (the slide deck) or "card" (the single
+# image). Both are rendered every day, so switching is a variable change with no
+# re-render. A destination asked for a carousel on a day with no slides falls
+# back to the card rather than failing.
+FORMATS = ("card", "carousel")
+LINKEDIN_FORMAT = env("LINKEDIN_FORMAT", "carousel")
+INSTAGRAM_FORMAT = env("INSTAGRAM_FORMAT", "carousel")
+# Telegram albums take 2-10 items; Instagram allows more, but 10 keeps every
+# destination showing the same deck.
+SLIDES_MAX = 10
 # LinkedIn allows 3,000 characters of commentary against Instagram's 2,200.
 LINKEDIN_COMMENTARY_LIMIT = 3000
 # LinkedIn convention is a handful of tags, not Instagram's wall of them.
@@ -153,17 +176,57 @@ class Feed:
 FEEDS: list[Feed] = [
     # --- Primary: labs and vendors announcing their own work -------------------
     Feed("https://openai.com/news/rss.xml", "OpenAI", 1.6, 8, PRIMARY),
+    # Anthropic has no first-party feed. This is a third-party scraper of
+    # anthropic.com/news (Olshansk/rss-feeds) whose links point at anthropic.com,
+    # so items are labelled "Anthropic" and dedup against sources/anthropic.py.
+    # It can break silently whenever Anthropic's markup changes; the sitemap
+    # source (sources/anthropic.py) is first-party and is the one to trust.
+    Feed("https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
+         "Anthropic", 1.5, 4, PRIMARY),
+    # Claude product posts (claude.com) - launches and features that never make
+    # anthropic.com/news, and the only Anthropic surface with a real feed.
+    Feed("https://claude.com/resources/articles/rss.xml", "Claude blog", 1.3, 4, PRIMARY),
     Feed("https://deepmind.google/blog/rss.xml", "Google DeepMind", 1.5, 8, PRIMARY),
-    Feed("https://blog.google/technology/ai/rss/", "Google AI", 1.4, 8, PRIMARY),
+    # Moved; the old /technology/ai/rss/ now 301s here (checked 2026-12-07).
+    Feed("https://blog.google/innovation-and-ai/technology/ai/rss/", "Google AI", 1.4, 8, PRIMARY),
+    # Gemini app and model launches are filed under the product, not the AI
+    # category above, so they were reaching us only second-hand.
+    Feed("https://blog.google/products-and-platforms/products/gemini/rss/", "Gemini", 1.4, 5, PRIMARY),
     Feed("https://research.google/blog/rss/", "Google Research", 1.3, 6, PRIMARY),
+    # Vertex/Gemini Enterprise availability: where "now GA on Google Cloud" lands.
+    Feed("https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/",
+         "Google Cloud AI", 1.0, 3, PRIMARY),
     Feed("https://mistral.ai/rss.xml", "Mistral", 1.3, 6, PRIMARY),
     Feed("https://huggingface.co/blog/feed.xml", "Hugging Face", 1.2, 8, PRIMARY),
     Feed("https://allenai.org/rss.xml", "Allen AI", 1.2, 6, PRIMARY),
     # about.fb.com is Meta's real announcement channel; ai.meta.com/blog/rss is
     # 404. Measured 2026-10-28: live, newest entry the same day.
     Feed("https://about.fb.com/news/feed/", "Meta Newsroom", 1.3, 5, PRIMARY),
-    Feed("https://engineering.fb.com/category/ai-research/feed/", "Meta Engineering", 1.2, 6, PRIMARY),
+    # The ai-research category went stale after 2026-10-29; the main feed is
+    # AI-heavy and the ranker drops the rest.
+    Feed("https://engineering.fb.com/feed/", "Meta Engineering", 1.2, 6, PRIMARY),
     Feed("https://www.microsoft.com/en-us/research/feed/", "Microsoft Research", 1.1, 6, PRIMARY),
+    # Microsoft's corporate newsroom: Copilot, Azure AI and OpenAI-partnership
+    # announcements, which the research feed above never carries.
+    Feed("https://news.microsoft.com/source/feed/", "Microsoft Source", 1.2, 4, PRIMARY),
+    # Apple publishes little, but its ML research site is the only first-party
+    # account of what Apple's models are; nothing else here covers Apple at all.
+    Feed("https://machinelearning.apple.com/rss.xml", "Apple ML Research", 1.2, 4, PRIMARY),
+    # Amazon was absent: Science covers Nova and AGI-lab research, About Amazon
+    # carries the Bedrock, Anthropic-investment and Trainium announcements.
+    Feed("https://www.amazon.science/index.rss", "Amazon Science", 1.1, 3, PRIMARY),
+    Feed("https://www.aboutamazon.com/news/rss", "About Amazon", 1.0, 3, PRIMARY),
+    Feed("https://research.ibm.com/rss", "IBM Research", 1.0, 3, PRIMARY),
+    Feed("https://www.salesforce.com/blog/category/ai-research/feed/",
+         "Salesforce AI Research", 0.9, 2, PRIMARY),
+    # Open-model infrastructure vendors: they are often first to host or
+    # benchmark a new open-weights release, and announce their own models too.
+    Feed("https://www.together.ai/blog/rss.xml", "Together AI", 1.0, 2, PRIMARY),
+    Feed("https://www.databricks.com/feed", "Databricks", 0.9, 2, PRIMARY),
+    Feed("https://pytorch.org/feed/", "PyTorch", 0.9, 2, PRIMARY),
+    # The most-used AI coding tool's changelog; coding agents are a beat in
+    # their own right and Cursor ships no announcements anywhere else.
+    Feed("https://cursor.com/changelog/rss.xml", "Cursor", 1.0, 2, PRIMARY),
     Feed("https://blogs.nvidia.com/feed/", "NVIDIA", 1.1, 6, PRIMARY),
     # The newsroom carries the compute deals - Vera Rubin availability, gigawatt
     # partnerships - that blogs.nvidia.com treats as marketing and often skips.
@@ -181,14 +244,22 @@ FEEDS: list[Feed] = [
     # low because a chatty project would otherwise crowd out everything else.
     Feed("https://github.com/vllm-project/vllm/releases.atom", "vLLM", 1.2, 3, PRIMARY),
     Feed("https://github.com/ollama/ollama/releases.atom", "Ollama", 1.1, 3, PRIMARY),
-    Feed("https://github.com/ggml-org/llama.cpp/releases.atom", "llama.cpp", 1.1, 3, PRIMARY),
+    # llama.cpp dropped: it tags a release per build (b13039, b13040, ...), so
+    # every entry is a bare build number and its cap filled with noise daily.
     Feed("https://github.com/huggingface/transformers/releases.atom", "Transformers", 1.1, 3, PRIMARY),
+    # SGLang is the other serving engine new models ship day-0 support for;
+    # Unsloth is how most people fine-tune them; ComfyUI is the same for image
+    # and video models, which the rest of this list barely sees.
+    Feed("https://github.com/sgl-project/sglang/releases.atom", "SGLang", 1.1, 2, PRIMARY),
+    Feed("https://github.com/unslothai/unsloth/releases.atom", "Unsloth", 1.0, 2, PRIMARY),
+    Feed("https://github.com/Comfy-Org/ComfyUI/releases.atom", "ComfyUI", 0.8, 2, PRIMARY),
 
     # --- Reported: press and analysis -----------------------------------------
     # Anthropic publishes no working public RSS (/rss.xml, /news/rss.xml and
-    # alignment.anthropic.com/feed.xml all 404 as of Oct 2026), so it is covered
-    # by a targeted Google News query, which needs no key. REPORTED, not
-    # PRIMARY: the content is other outlets' coverage, not the announcement.
+    # alignment.anthropic.com/feed.xml all 404 as of Oct 2026). Its own posts now
+    # come from the sitemap (sources/anthropic.py) and the mirror above; this
+    # query stays for the coverage around them. REPORTED, not PRIMARY: the
+    # content is other outlets' coverage, not the announcement.
     Feed("https://news.google.com/rss/search?q=Anthropic+Claude+when:2d&hl=en-US&gl=US&ceid=US:en",
          "Anthropic/news", 1.4, 10, REPORTED),
     Feed("https://news.google.com/rss/search?q=%22Meta+AI%22+OR+Llama+when:2d&hl=en-US&gl=US&ceid=US:en",
@@ -202,6 +273,15 @@ FEEDS: list[Feed] = [
          "China labs/news", 1.3, 8, REPORTED),
     Feed("https://news.google.com/rss/search?q=Qwen+OR+Alibaba+AI+model+when:2d&hl=en-US&gl=US&ceid=US:en",
          "Qwen/news", 1.3, 8, REPORTED),
+    # xAI has no blog feed and no newsroom feed; Grok releases otherwise reach
+    # us only when a general desk happens to pick them up.
+    Feed("https://news.google.com/rss/search?q=xAI+Grok+when:2d&hl=en-US&gl=US&ceid=US:en",
+         "xAI/news", 1.2, 6, REPORTED),
+    # India coverage for the owner's audience: Sarvam, Krutrim and the IndiaAI
+    # mission have no feeds, and the Western desks rarely report them. The
+    # en-IN edition ranks Indian publishers first.
+    Feed("https://news.google.com/rss/search?q=India+AI+(Sarvam+OR+Krutrim+OR+IndiaAI+OR+MeitY)+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+         "India AI/news", 1.0, 6, REPORTED),
     # Policy is the one beat where a query beats the primary sources: the Federal
     # Register AI search, whitehouse.gov presidential actions, NIST news and the
     # EU digital-strategy feed are all live and all returned nothing inside 48h,
@@ -213,21 +293,36 @@ FEEDS: list[Feed] = [
     Feed("https://www.techmeme.com/feed.xml", "Techmeme", 1.1, 10, REPORTED),
     Feed("https://techcrunch.com/category/artificial-intelligence/feed/", "TechCrunch", 1.0, 12, REPORTED),
     Feed("https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "The Verge", 1.0, 12, REPORTED),
-    Feed("https://feeds.arstechnica.com/arstechnica/technology-lab", "Ars Technica", 0.9, 10, REPORTED),
+    # Ars's AI section: 11 items/week against technology-lab's 4 (2026-12-07).
+    Feed("https://arstechnica.com/ai/feed/", "Ars Technica", 0.9, 10, REPORTED),
     Feed("https://www.wired.com/feed/tag/ai/latest/rss", "WIRED", 0.9, 8, REPORTED),
     Feed("https://www.theregister.com/software/ai_ml/headlines.atom", "The Register", 0.9, 8, REPORTED),
     Feed("https://the-decoder.com/feed/", "The Decoder", 0.9, 8, REPORTED),
     Feed("https://www.technologyreview.com/feed/", "MIT Tech Review", 0.9, 6, REPORTED),
     Feed("https://www.theguardian.com/technology/artificialintelligenceai/rss", "The Guardian", 0.8, 6, REPORTED),
+    # Markets angle - funding rounds, earnings, IPOs - that the tech desks
+    # above under-report. The feed is all of tech; the ranker drops the rest.
+    Feed("https://www.cnbc.com/id/19854910/device/rss/rss.html", "CNBC Tech", 0.9, 5, REPORTED),
+    # Indian AI desks, for the owner's audience: product launches, funding and
+    # IndiaAI policy that no Western outlet here carries.
+    Feed("https://analyticsindiamag.com/feed", "Analytics India Magazine", 0.9, 5, REPORTED),
+    Feed("https://economictimes.indiatimes.com/tech/artificial-intelligence/rssfeeds/119215726.cms",
+         "ET Tech AI", 0.9, 4, REPORTED),
     # Datacentre and power buildout, which is upstream of most AI news and which
     # nothing else here covers. Measured at 14KB for 7 AI items - the best yield
     # per byte of anything tested.
     Feed("https://www.datacenterdynamics.com/en/rss/", "DCD", 1.0, 6, REPORTED),
     Feed("https://www.nextplatform.com/feed/", "The Next Platform", 1.0, 5, REPORTED),
+    # Semiconductor and accelerator supply analysis with numbers nobody else
+    # publishes; low volume, and often the origin of a week's compute story.
+    Feed("https://newsletter.semianalysis.com/feed", "SemiAnalysis", 1.1, 2, REPORTED),
     # English-language desks on the Chinese AI ecosystem, which the Western tech
     # press reports late and partially.
     Feed("https://pandaily.com/feed/", "Pandaily", 0.9, 6, REPORTED),
     Feed("https://www.scmp.com/rss/36/feed", "SCMP Tech", 0.9, 6, REPORTED),
+    # China policy and export-control analysis - the why behind the Chinese lab
+    # stories the two desks above report.
+    Feed("https://www.chinatalk.media/feed", "ChinaTalk", 1.0, 2, REPORTED),
 
     # Analysis and practitioner newsletters: low volume, high signal per item.
     Feed("https://importai.substack.com/feed", "Import AI", 1.2, 4, REPORTED),
@@ -237,6 +332,11 @@ FEEDS: list[Feed] = [
     # Daily AI policy and safety journalism; the closest thing to a dedicated
     # governance desk, and it overlaps none of the newsletters above.
     Feed("https://www.transformernews.ai/feed", "Transformer", 1.1, 4, REPORTED),
+    # Two broad-audience digests. Little here is exclusive, but both are edited
+    # daily or weekly, so an item appearing in them is corroboration that a
+    # story crossed over from the specialist press.
+    Feed("https://charonhub.deeplearning.ai/rss/", "The Batch", 1.0, 3, REPORTED),
+    Feed("https://www.therundown.ai/feed", "The Rundown AI", 0.9, 3, REPORTED),
 
     # --- Signal: what people are talking about --------------------------------
     # These exist to raise a story's rank, never to supply a fact or a citation.
@@ -275,3 +375,36 @@ HF_MODELS_MAX = 6
 HF_MIN_PAPER_UPVOTES = 20
 HF_MIN_MODEL_LIKES = 80
 HF_MAX_AGE_HOURS = 48
+
+# --- keyless JSON/HTML sources: OpenRouter, GitHub repos, Anthropic ---------
+# Each fills a gap no feed can. All three are free and keyless; GITHUB_TOKEN is
+# optional and only raises GitHub's search rate limit.
+
+# OpenRouter's public model list is a release log for hosted models: a model
+# appears there the hour it becomes callable, with price and context attached.
+OPENROUTER_MODELS_API = "https://openrouter.ai/api/v1/models"
+OPENROUTER_MAX_AGE_HOURS = 48
+OPENROUTER_MODELS_MAX = 5
+
+# New repos under the labs' own GitHub orgs: code and weights releases often
+# land here before any blog post. One search call covers every org.
+GITHUB_SEARCH_API = "https://api.github.com/search/repositories"
+GITHUB_ORGS = (
+    "google-deepmind", "google-research", "openai", "anthropics", "deepseek-ai",
+    "QwenLM", "MoonshotAI", "zai-org", "MiniMax-AI", "meta-llama",
+    "facebookresearch", "microsoft", "NVIDIA", "NVlabs", "mistralai",
+    "huggingface", "allenai", "apple", "ByteDance-Seed", "stepfun-ai",
+    "XiaomiMiMo", "sarvamai",
+)
+# Big orgs create dozens of repos a day (samples, forks of tooling, internal
+# experiments); 50 stars inside two days separates a release from the noise.
+GITHUB_MIN_STARS = 50
+GITHUB_REPOS_MAX = 5
+GITHUB_LOOKBACK_DAYS = 2
+
+# Anthropic's sitemap is first-party and lists every /news/ and /research/ page.
+ANTHROPIC_SITEMAP = "https://www.anthropic.com/sitemap.xml"
+ANTHROPIC_MAX_AGE_HOURS = 48
+# Pages fetched per run to read their real publish date. lastmod is touched by
+# bulk CMS edits (40 pages re-saved on 2026-12-01/02), so this bounds the cost.
+ANTHROPIC_MAX_PAGES = 6

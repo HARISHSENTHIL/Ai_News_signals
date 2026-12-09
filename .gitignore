@@ -8,3 +8,8 @@ venv/
 .DS_Store
 # dry-run scratch output; real runs commit out/<date>/ explicitly
 out/dry-run/
+# Carousel slide JPEGs: LinkedIn posts the PDF, and Telegram gets the album
+# from the runner's own disk, so these only need to be public (committed) when
+# Instagram - which fetches by URL - is a destination. run.yml force-adds them
+# then. Keeps ~1.3 MB a day out of the repo otherwise.
+out/*/slides/

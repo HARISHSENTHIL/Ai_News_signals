@@ -1,0 +1,69 @@
+name: retract
+
+# Take down a post that should not have gone out.
+#
+# This exists because publishing is on a timer. A wait timer means a draft can
+# go out while nobody is looking, and the honest answer to that is not a longer
+# timer - it is being able to pull the post in one tap and have the day become
+# postable again. `already_published()` reads the last outcome for a date, so a
+# retract re-opens it for a regenerate.
+#
+# Deliberately not gated on the `publish` environment. Approving a takedown
+# wastes the minutes that matter, and typing the date is the confirmation -
+# there is no default and no "today", so this cannot fire by accident.
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Which day's post to delete, YYYY-MM-DD"
+        type: string
+        required: true
+
+# Keyed to the date, so two taps on the same takedown run one after the other
+# and the second finds nothing live, instead of both reading the same history.
+concurrency:
+  group: retract-${{ inputs.date }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  retract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      # No Chromium: nothing is rendered, and no model is called.
+      - name: Install
+        run: pip install -e .
+
+      # The run that published may have pushed after this checkout started.
+      - name: Fetch the latest history
+        run: git pull --ff-only
+
+      - name: Retract
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_PERSON_URN: ${{ secrets.LINKEDIN_PERSON_URN }}
+          LINKEDIN_TOKEN_EXPIRES_AT: ${{ vars.LINKEDIN_TOKEN_EXPIRES_AT }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          DESTINATIONS: ${{ vars.DESTINATIONS }}
+        run: python -m newsletter.pipeline retract --date '${{ inputs.date }}'
+
+      - name: Commit state
+        run: |
+          git config user.name "ai-newsletter[bot]"
+          git config user.email "noreply@github.com"
+          git add state/
+          git diff --staged --quiet || git commit -m "retract ${{ inputs.date }}"
+          sh scripts/push_state.sh

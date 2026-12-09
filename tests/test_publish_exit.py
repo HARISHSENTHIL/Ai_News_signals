@@ -49,6 +49,9 @@ class _Telegram:
     def send_text(self, text):
         self.texts.append(text)
 
+    def send_published(self, run_date, summary, urls=None):
+        self.texts.append(f"Published {run_date} {summary}")
+
 
 class _Publisher:
     name = "linkedin"
@@ -75,6 +78,10 @@ def wired(tmp_path, monkeypatch):
     (out / "draft.json").write_text(json.dumps(DRAFT))
     monkeypatch.setattr(pipeline, "run_dir", lambda d, dry_run=False: out)
     monkeypatch.setattr(pipeline, "append_history", lambda entry: None)
+    # Not just tidiness: publish_now reads this file to refuse a repeat post,
+    # and the repo's real one has RUN_ID in it, so without this every test here
+    # would exercise the already-published branch instead of the one it names.
+    monkeypatch.setattr(pipeline, "POSTED_PATH", tmp_path / "posted.jsonl")
     monkeypatch.setattr(pipeline, "_card", lambda record: object())
     return monkeypatch
 
@@ -131,3 +138,66 @@ def test_publishing_never_consults_telegram_for_a_decision(wired):
 
     assert _run_cli() == 0
     assert not hasattr(telegram, "poll_decision")
+
+
+def test_a_date_is_never_published_twice(tmp_path, monkeypatch):
+    """The catch-up crons can park several jobs on one card; approving two of
+    them must not post twice. Only the history file survives between runs, so
+    that is what the second one has to consult."""
+    monkeypatch.setattr(pipeline, "POSTED_PATH", tmp_path / "posted.jsonl")
+    monkeypatch.setattr(pipeline, "OUT_DIR", tmp_path / "out")
+    day = date(2026, 10, 30)
+    draft_dir = tmp_path / "out" / day.isoformat()
+    draft_dir.mkdir(parents=True)
+    (draft_dir / "draft.json").write_text(json.dumps({"post": {"stories": []}}))
+
+    pipeline.append_history({"date": day.isoformat(), "status": "published", "posts": {}})
+
+    def explode() -> list:
+        raise AssertionError("a second approval tried to publish again")
+
+    monkeypatch.setattr(pipeline, "_publishers", explode)
+    assert "already published" in pipeline.publish_now(day)
+
+
+def test_a_rejected_entry_does_not_count_as_published(tmp_path, monkeypatch):
+    """Guards the status check: regenerating writes a history row for the same
+    date, and reading only the date would make the card unpublishable."""
+    monkeypatch.setattr(pipeline, "POSTED_PATH", tmp_path / "posted.jsonl")
+    day = date(2026, 10, 30)
+    pipeline.append_history({"date": day.isoformat(), "status": "rejected", "headlines": []})
+    assert not pipeline.already_published(day)
+
+
+class _BrokenTelegram(_Telegram):
+    def send_published(self, run_date, summary, urls=None):
+        raise RuntimeError("telegram 502")
+
+
+def test_a_telegram_failure_after_posting_still_records_and_exits_zero(wired):
+    """The post is live; a flaky notification must not leave it unrecorded, or
+    the next approval posts it again."""
+    recorded = []
+    wired.setattr(pipeline, "append_history", recorded.append)
+    wired.setattr(pipeline, "telegram", _BrokenTelegram())
+    wired.setattr(pipeline, "_publishers", lambda: [_Publisher()])
+
+    assert _run_cli() == 0
+    assert [entry["status"] for entry in recorded] == ["published"]
+
+
+def test_a_failed_draft_preview_does_not_raise(monkeypatch):
+    """draft.json is already on disk when the preview is sent; raising here
+    would skip the commit and make a catch-up pay for the LLM again."""
+    sent = []
+
+    class _Flaky:
+        def send_draft(self, *args, **kwargs):
+            raise TimeoutError("album upload timed out")
+
+        def send_text(self, text):
+            sent.append(text)
+
+    monkeypatch.setattr(pipeline, "telegram", _Flaky())
+    pipeline._send_draft("card.jpg", {}, "2026-12-07", 1, approval_url="https://x/run/1")
+    assert sent and "https://x/run/1" in sent[0]

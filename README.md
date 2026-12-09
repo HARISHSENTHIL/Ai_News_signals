@@ -1,33 +1,40 @@
 # AI Signals
 
 An autonomous daily AI-news post for LinkedIn (Instagram when Meta approves it). It
-reads 46 free sources, collapses the same story arriving from several of them, writes
-a card and a caption, renders a 1080×1350 JPEG, and waits for your approval before
-anything goes public.
+reads 76 free sources, collapses the same story arriving from several of them, writes
+a swipeable carousel (and a single-card fallback) with a caption, and waits for you
+to tap **Publish** in Telegram before anything goes public.
 
-Runs entirely on GitHub Actions. Everything except the LLM is free.
+Runs on GitHub Actions plus a free Cloudflare Worker. Everything except the LLM is free.
 
 ```
-sources ──► dedup ──► cluster + rank ──► write ──► render ──► review ──► LinkedIn
- 46 feeds   url/title     LLM call 1    LLM call 2  Playwright  card on      versioned
- + HN       matching     (OpenRouter)  (OpenRouter)             Telegram,       API
-                                                                you approve
-                                                                on GitHub
+sources ──► dedup ──► cluster + rank ──► write ──► render ──────► Telegram ──► LinkedIn
+ 71 feeds   url/title     LLM call 1    LLM call 2  9 slides +     album +      PDF carousel
+ + 3 JSON   matching     (OpenRouter)  (OpenRouter) PDF + card    [Publish]    (or the card)
+ + HN, HF                                                         button
 ```
+
+Each story slide carries a trust badge (Confirmed / Reported / Unconfirmed), a
+coverage meter and facts labelled for its kind of news. The badge and meter are
+computed in code from the source tiers, never by the model.
 
 ## Cost
 
 | | |
 |---|---|
-| LLM | **$6.40/month** all-Opus, or **$1.60** with Haiku curation — measured, not estimated |
-| Sources | $0 — every feed is keyless |
-| Hosting | $0 — GitHub Actions, public repo |
+| LLM | **≈ $4.40/month** (Haiku curation + Opus writing) — measured, not estimated |
+| Sources | $0 — every source is keyless |
+| Hosting | $0 — GitHub Actions (public repo) + Cloudflare Workers free plan |
+| Approval | $0 — Telegram bot + the Worker; ~5 of the free plan's 100,000 requests a day |
 | Images | $0 — keyless Openverse, or a generated gradient |
 
-Measured on a real run (2026-10-23): curation is 21.5k in / 3.9k out, writing is
-2.0k in / 2.0k out. Curation is where the money goes, and it is the mechanical
-step — setting `CURATE_MODEL=anthropic/claude-haiku-5.5` cuts the bill by 75% and
-leaves the quality-sensitive writing call on Opus.
+Measured on a real run (2026-12-07) at OpenRouter's prices: curation on Haiku 5.5
+is 44.2k in / 10.1k out ($0.010), writing on Opus 5.5 is 7.7k in / 5.3k out
+($0.136) - $0.146 a day. The carousel's per-story facts tripled the writing
+call's output (it was 2.0k in / 2.0k out, $0.051). Writing is now where the money
+goes: `WRITE_MODEL=anthropic/claude-sonnet-5.5` halves it, `WRITE_EFFORT=medium`
+trims the reasoning tokens. Keep `CURATE_MODEL` on Haiku - all-Opus curation alone
+would be ~$0.38 a day.
 
 ## Why these sources
 
@@ -60,6 +67,12 @@ to be publicly reachable. Secrets live in Actions secrets, not in the code.
 1. Message [@BotFather](https://t.me/BotFather), `/newbot`, keep the token.
 2. Send your new bot any message.
 3. Open `https://api.telegram.org/bot<TOKEN>/getUpdates` and read `message.chat.id`.
+   Do this first: step 4 sets a webhook, and a webhook switches `getUpdates` off.
+4. Deploy the approval Worker (free, ~10 minutes, once): follow
+   [`worker/README.md`](worker/README.md). It needs one fine-grained token for this
+   repo with **Actions** and **Deployments** read-and-write, and the `publish`
+   environment must keep you as required reviewer with **Prevent self-review off**.
+   Until it is deployed, GitHub's own Approve button keeps working as before.
 
 ### 3. Meta (Instagram publishing)
 
@@ -135,6 +148,10 @@ Repo → Settings → Secrets and variables → Actions.
 printed. Optionally `CURATE_MODEL` / `WRITE_MODEL` to override the default
 `anthropic/claude-opus-5.5`.
 
+`LINKEDIN_FORMAT` / `INSTAGRAM_FORMAT` = `carousel` (default) or `card`. Both are
+rendered every day, so switching takes effect on the next publish with no re-run,
+and a day with no slides falls back to the card on its own.
+
 `DESTINATIONS` is what lets LinkedIn run alone until Instagram is approved. One
 destination failing never costs you the other — both are attempted and the
 Telegram reply says what landed and what did not.
@@ -149,7 +166,10 @@ cp .env.example .env          # then fill it in
 python -m newsletter.pipeline draft --dry-run   # renders to out/dry-run/, sends nothing
 python -m newsletter.pipeline draft             # real run: Telegram, state, commit
 python -m newsletter.pipeline publish           # publishes the day's draft
-pytest                                          # 103 tests, no network, no API key
+python -m newsletter.pipeline retract --date 2026-12-07   # deletes that day's post
+pytest                                          # 301 tests, no network, no API key
+(cd worker && npm test)                         # 28 Worker tests, no network
+python scripts/check_linkedin_document.py       # live: can your token post a PDF carousel?
 ```
 
 `--dry-run` touches no state, so you can run it as often as you like while tuning.
@@ -158,19 +178,64 @@ pytest                                          # 103 tests, no network, no API 
 
 | Workflow | When (UTC) | When (IST) | What |
 |---|---|---|---|
-| `run.yml` | 02:00 daily | 07:30 | Build the post, send it, then wait for your approval |
-| `run.yml` | 04:30 daily | 10:00 | Catch-up — no-ops if the day already has a draft |
+| `run.yml` | 02:13 daily | 07:43 | Build the post, send it, then wait for your approval |
+| `run.yml` | 03:47 daily | 09:17 | Catch-up — no-ops if the day already has a draft |
+| `run.yml` | 05:29 daily | 10:59 | Catch-up |
+| `run.yml` | 08:11 daily | 13:41 | Catch-up, last resort |
 | `refresh-token.yml` | Mondays 04:00 | Mon 09:30 | Refresh the 60-day Instagram token |
+| `retract.yml` | on demand | — | Delete a published post and re-open the day |
+
+**The clock lives on your VPS, not on GitHub.** `scripts/trigger.sh` runs from cron
+there and creates the run through the API. A `workflow_dispatch` is created
+synchronously instead of queued for GitHub's scheduler, so a firing timer is our
+decision rather than somebody else's spare capacity. The four `schedule` entries above
+stay on as a free backup — running both is harmless, because a run that finds the day
+already drafted exits in about twenty seconds. Setup is in the script's header: a
+fine-grained token with `Actions: read and write` on this repo alone, and nothing else.
 
 **One workflow, two jobs.** `draft` builds the post and sends it to Telegram; `publish`
-is a second job in the same run, gated on the `publish` environment's required reviewer,
-so it parks in **Waiting** until you approve — for up to 30 days. GitHub holds the
-decision. Nothing polls for it, and there is no window to miss.
+is a second job in the same run, gated on the `publish` environment. GitHub holds that
+job — for up to 30 days — so nothing polls for a decision and there is no window to
+miss.
 
-Collection runs at 07:30 IST rather than earlier because that is what closes the US
+**Which way the gate faces is a setting, not code.** The `publish` environment takes
+either protection rule, and they are opposites:
+
+| Rule on `publish` | Behaviour | `VETO_MINUTES` |
+|---|---|---|
+| Wait timer, 60 | **Posts by itself** after 60 min unless you cancel the run | set to `60` |
+| Required reviewers | Nothing posts until you approve | leave unset |
+
+Set the repo variable `VETO_MINUTES` to match the timer. It changes nothing about when
+the post goes out — GitHub owns the timer — it only decides whether the last Telegram
+message reads *"POSTS AUTOMATICALLY IN 60 MIN"* or *"APPROVE TO PUBLISH"*. Those
+describe opposite systems, and being told the wrong one is how a post you meant to stop
+goes out.
+
+A wait timer sends no push notification, because it is not a review request. The
+Telegram card is the alert, and the veto is **Cancel workflow run**.
+
+### Taking a post back down
+
+Publishing on a timer means a bad draft can go out while nobody is looking. The answer
+is not a longer timer — it is `retract.yml`: dispatch it with a date and the post is
+deleted, which also re-opens the day so a regenerated card can replace it.
+
+```sh
+python -m newsletter.pipeline retract --date 2026-10-30   # locally
+```
+
+It is driven off `state/posted.jsonl` rather than an argument, so what gets deleted is
+provably what went out, and a takedown that fails is never recorded as done. Verified
+against the live API: a `w_member_social` token **is** accepted for
+`DELETE /rest/posts/{urn}`, which the Posts API permissions table does not say.
+
+Collection runs at 07:43 IST rather than earlier because that is what closes the US
 working day: 02:00 UTC is 7pm Pacific the previous day, where the old 00:45 UTC was
 5:45pm and missed the late-afternoon announcements. The post goes out ~20 seconds after
 you approve, so approving around 09:00 IST lands it in the Indian morning.
+
+Every minute in that table is odd on purpose — see below.
 
 ### Don't trust the clock
 
@@ -183,16 +248,31 @@ high enough, some queued jobs may be dropped."* Measured here, not guessed:
 | 2026-10-28 | `draft`, 00:45 UTC | 06:16 UTC | **5h 31m** |
 | 2026-10-29 | `draft`, 00:45 UTC | 06:26 UTC | **5h 41m** |
 | 2026-10-29 | `publish`, 15 checks 01:30–03:50 UTC | 2 checks, 07:29 and 07:57 UTC | 13 dropped; the 2 that ran were ~4h past the last slot |
+| 2026-10-30 | `run`, 02:00 and 04:30 UTC | **neither** | both dropped; no run was ever created |
 
-Both days lost their post. Not because anything errored — every run was green — but
-because the old `publish.yml` polled Telegram inside a wall-clock window that had
-closed hours *before* the card it was meant to publish existed.
+The first two days lost their post to the polling window, which had closed hours
+*before* the card it was meant to publish existed. That part is fixed by not depending
+on the clock at all: the approval is a GitHub environment review with a 30-day window,
+so a late start costs a late post rather than the day.
 
-**That is fixed, and it is fixed by not depending on the clock at all.** The approval is
-now a GitHub environment review with a 30-day window, so a late start means a late post
-rather than no post. The 10:00 IST catch-up cron covers the other failure mode — a run
-dropped outright — and no-ops when the day already has a draft. The schedule is still
-only a convenience; the difference is that missing it no longer costs the day.
+2026-10-30 is the other failure mode, and it is the one that still bites — not a late
+run but **no run**. Nothing was queued, so there was nothing for the gate to hold. The
+fix is the rest of that same doc sentence, which the first version of this schedule
+ignored: *"High load times include the start of every hour... To decrease the chance of
+delay, schedule your workflow to run at a different time of the hour."* The crons were
+`0 2` and `30 4` — the top and the half hour. They are now four odd minutes spread
+across the morning, so a drop has to happen four times to cost a day, and adjacent
+slots do not share a load window.
+
+Four slots are affordable because a catch-up that finds the day already drafted decides
+so from `git` and the standard library *before* the install step, and exits in about
+twenty seconds without building Chromium.
+
+But four odd minutes only lower the odds; they cannot make a timer we do not own fire.
+Three days of measurements against three failures is not a basis for calling this
+automatic, so the primary trigger is `scripts/trigger.sh` on the VPS and GitHub's
+schedule is demoted to a backup. If both somehow fail the fallback is one tap on **Run
+workflow** — or the local commands below.
 
 ## When automation fails — run it by hand
 

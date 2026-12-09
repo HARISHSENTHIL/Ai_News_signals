@@ -1,0 +1,3 @@
+# Append-only history: concurrent runs each add lines at the end, and a union
+# merge keeps both sides instead of conflicting. See scripts/push_state.sh.
+state/posted.jsonl merge=union

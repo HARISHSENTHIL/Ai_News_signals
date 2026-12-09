@@ -11,15 +11,26 @@ name: run
 # past the last slot, after the card had arrived - so the day was unrecoverable.
 on:
   schedule:
-    # 02:00 UTC = 07:30 IST. Collecting this late closes the US working day:
-    # 02:00 UTC is 7pm Pacific the previous day, where the old 00:45 UTC was
-    # 5:45pm and missed the late-afternoon announcements. It also leaves ~90
-    # minutes to approve before a 09:00 IST post.
-    - cron: "0 2 * * *"
-    # 04:30 UTC = 10:00 IST. Scheduled runs get dropped outright under load and
-    # this is the only thing that recovers from that. It no-ops if the day
-    # already has a draft, so running it every day is free.
-    - cron: "30 4 * * *"
+    # Every minute here is deliberately odd. GitHub's docs: "High load times
+    # include the start of every hour... some queued jobs may be dropped. To
+    # decrease the chance of delay, schedule your workflow to run at a
+    # different time of the hour." The first version of this file used "0 2"
+    # and "30 4" - the top and the half hour - and on 2026-10-30 GitHub
+    # delivered neither. Zero runs were created; there was nothing to be late.
+    #
+    # The primary start is now the Cloudflare Worker's cron at 02:13 UTC = 07:43
+    # IST (worker/wrangler.toml): a timer we control, not GitHub's queue.
+    # Collecting this late closes the US working day: 02:00 UTC is 7pm Pacific.
+    # GitHub's first slot sits 28 minutes later so the two never race to draft
+    # the same day; it becomes the primary only if the Worker is not deployed.
+    - cron: "41 2 * * *"    # 08:11 IST
+    # Three catch-ups, spread across the morning rather than bunched, because a
+    # drop takes out a whole slot and adjacent slots share a load window. Each
+    # re-reads the repo and skips drafting if the day already has a card, so a
+    # redundant one costs about twenty seconds of free runner time.
+    - cron: "47 3 * * *"    # 09:17 IST
+    - cron: "29 5 * * *"    # 10:59 IST
+    - cron: "11 8 * * *"    # 13:41 IST, last resort
   workflow_dispatch:
     inputs:
       dry_run:
@@ -28,6 +39,10 @@ on:
         default: false
       regen:
         description: "Reject the standing draft and rebuild it"
+        type: boolean
+        default: false
+      scheduled:
+        description: "Set by the Worker's daily cron; leave off for a manual run"
         type: boolean
         default: false
 
@@ -45,6 +60,13 @@ jobs:
   draft:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    # One draft job at a time across all runs. The Worker's cron and GitHub's
+    # can land minutes apart; without this both see "no draft yet", both pay
+    # for the LLM, both send a card, and the second push conflicts. Queued, the
+    # second one starts after the first has pushed, syncs, and skips.
+    concurrency:
+      group: draft-job
+      cancel-in-progress: false
     outputs:
       ready: ${{ steps.gate.outputs.ready }}
       date: ${{ steps.plan.outputs.date }}
@@ -56,43 +78,57 @@ jobs:
           python-version: "3.12"
           cache: pip
 
-      - name: Install
-        run: |
-          pip install -e .
-          playwright install --with-deps chromium
+      # A run that waited in the draft-job queue checked out the commit it was
+      # triggered at; the plan must read the repo as it is now.
+      - name: Sync to latest
+        run: git pull --ff-only
 
-      # Read before anything is written, so the catch-up cron can tell "today
+      # Before Install, and on nothing but the standard library, because most
+      # runs of this workflow are catch-ups that will decide to do nothing.
+      # Deciding that costs seconds; building Chromium to decide it costs two
+      # minutes. Read before anything is written, so a catch-up can tell "today
       # was never drafted" from "today was drafted and is awaiting approval".
       - name: Plan this run
         id: plan
+        env:
+          REGEN: ${{ inputs.regen }}
+          DRY_RUN: ${{ inputs.dry_run }}
         run: |
           python - <<'PY' >> "$GITHUB_OUTPUT"
-          import json, os
+          import os, sys
           from datetime import datetime, timezone
+
+          # history.py is stdlib-only for exactly this step, which runs before
+          # the package is installed. It used to carry its own copy of the
+          # check, counting any "published" row as live - so after a retract
+          # the day never got a publish job again. Same function as the code.
+          sys.path.insert(0, "src")
+          from newsletter.history import is_live
 
           day = datetime.now(timezone.utc).date().isoformat()
           drafted = os.path.exists(f"out/{day}/draft.json")
-          published = False
-          try:
-              with open("state/posted.jsonl") as handle:
-                  for line in handle:
-                      if not line.strip():
-                          continue
-                      entry = json.loads(line)
-                      if entry.get("date") == day and entry.get("status") == "published":
-                          published = True
-          except FileNotFoundError:
-              pass
+          published = is_live("state/posted.jsonl", day)
+
+          # A regenerate is asking for a new card over the top of an existing
+          # one, and a dry run writes to out/dry-run so it never looks drafted
+          # - without this it would skip and render nothing.
+          regen = os.environ.get("REGEN") == "true"
+          dry_run = os.environ.get("DRY_RUN") == "true"
 
           print(f"date={day}")
           print(f"drafted={str(drafted).lower()}")
           print(f"published={str(published).lower()}")
+          print(f"draft={str(regen or dry_run or not drafted).lower()}")
           PY
 
+      - name: Install
+        if: ${{ steps.plan.outputs.draft == 'true' }}
+        run: |
+          pip install -e .
+          playwright install --with-deps chromium
+
       - name: Draft
-        # Skipped when the day already has a draft, which is what makes the
-        # 10:00 catch-up safe. A regenerate overrides that on purpose.
-        if: ${{ inputs.regen || steps.plan.outputs.drafted != 'true' }}
+        if: ${{ steps.plan.outputs.draft == 'true' }}
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           CURATE_MODEL: ${{ vars.CURATE_MODEL }}
@@ -108,23 +144,42 @@ jobs:
           LEADS_MAX: ${{ vars.LEADS_MAX }}
           BRIEFS_MAX: ${{ vars.BRIEFS_MAX }}
           DESTINATIONS: ${{ vars.DESTINATIONS }}
+          # Only wording: set it to the publish environment's wait timer so the
+          # Telegram message says "posts automatically" rather than "approve".
+          # Leave it unset while a reviewer is what gates the publish job.
+          VETO_MINUTES: ${{ vars.VETO_MINUTES }}
+          # The run's own free token, read-only here. The new-repos source
+          # searches GitHub, and unauthenticated search is 10 calls a minute
+          # per IP - shared by every job on the same runner pool.
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           python -m newsletter.pipeline draft \
             ${{ inputs.dry_run && '--dry-run' || '' }} \
             ${{ inputs.regen && '--regen' || '' }}
 
       - name: Commit card and state
-        if: ${{ !inputs.dry_run }}
+        if: ${{ steps.plan.outputs.draft == 'true' && !inputs.dry_run }}
+        env:
+          DESTINATIONS: ${{ vars.DESTINATIONS }}
         run: |
           git config user.name "ai-newsletter[bot]"
           git config user.email "noreply@github.com"
           git add out/ state/
+          # Instagram fetches each slide by public URL, so only then do the
+          # (gitignored) slide JPEGs need to be in the repo.
+          # Only if the carousel rendered: a carousel failure must not lose the
+          # day, and `git add` of a missing path would fail this step.
+          slides="out/${{ steps.plan.outputs.date }}/slides"
+          case ",${DESTINATIONS}," in
+            *,instagram,*) if [ -d "$slides" ]; then git add -f "$slides"; fi ;;
+          esac
           git diff --staged --quiet || git commit -m "draft ${{ steps.plan.outputs.date }}"
-          git pull --rebase --autostash || true
-          git push
+          sh scripts/push_state.sh
 
       - name: Upload card
-        if: always()
+        # always(), so a card survives a failure in the step that commits it -
+        # but only on a run that actually rendered one.
+        if: ${{ always() && steps.plan.outputs.draft == 'true' }}
         uses: actions/upload-artifact@v4
         with:
           name: card-${{ github.run_id }}
@@ -135,6 +190,13 @@ jobs:
       # Whether the publish job should exist at all. A draft that was never
       # published still needs it, which is how a dispatch rescues a card that
       # got stranded on an earlier day.
+      #
+      # A catch-up that finds yesterday's pattern - card on disk, nothing
+      # published - asks for approval too, so you can get more than one job
+      # waiting on the same card. That is deliberate: the catch-up cannot see
+      # whether the primary's job really parked, so it assumes it did not.
+      # publish_now() refuses to post a date twice, which is what makes the
+      # spare gates harmless.
       - name: Decide whether to ask for approval
         id: gate
         run: |
@@ -147,10 +209,38 @@ jobs:
           elif [ '${{ steps.plan.outputs.published }}' = 'true' ]; then
             echo "${{ steps.plan.outputs.date }} was already published"
             echo "ready=false" >> "$GITHUB_OUTPUT"
+          elif [ '${{ steps.plan.outputs.draft }}' != 'true' ] && \
+               { [ '${{ github.event_name }}' = 'schedule' ] || [ '${{ inputs.scheduled }}' = 'true' ]; }; then
+            # A scheduled catch-up on a day that already has a draft. The run
+            # that drafted it asked for approval; asking again is how a Skip or
+            # a Retract came undone - every later catch-up re-parked the same
+            # card, and under a wait timer re-posted it. A stranded card is
+            # rescued by dispatching this workflow by hand instead.
+            echo "already drafted by an earlier run - not asking again"
+            echo "ready=false" >> "$GITHUB_OUTPUT"
           else
             echo "awaiting your review"
             echo "ready=true" >> "$GITHUB_OUTPUT"
           fi
+
+      # The Telegram buttons name a run. A manual dispatch that rescues a
+      # stranded card parks its own publish job without re-sending the card, so
+      # without this the only buttons in the chat would point at a run with
+      # nothing waiting. Scheduled runs never reach here (see the gate above).
+      - name: Send approval buttons for this run
+        if: ${{ steps.gate.outputs.ready == 'true' && steps.plan.outputs.draft != 'true' }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RUN: ${{ github.run_id }}
+          DAY: ${{ steps.plan.outputs.date }}
+        run: |
+          kb='{"inline_keyboard":[[{"text":"✅ Publish","callback_data":"ap:'"$RUN"'"},{"text":"🔁 Regenerate","callback_data":"rg:'"$RUN"'"},{"text":"✖ Skip","callback_data":"sk:'"$RUN"'"}]]}'
+          curl -s -o /dev/null -w 'telegram %{http_code}\n' -X POST \
+            "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode chat_id="$TELEGRAM_CHAT_ID" \
+            --data-urlencode text="The draft for $DAY is still waiting. These buttons act on run $RUN." \
+            --data-urlencode reply_markup="$kb"
 
   publish:
     needs: draft
@@ -190,6 +280,10 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           PUBLIC_BASE_URL: ${{ vars.PUBLIC_BASE_URL }}
           DESTINATIONS: ${{ vars.DESTINATIONS }}
+          # "carousel" (default) or "card", per destination. Both are rendered
+          # every day, so switching needs no re-run.
+          LINKEDIN_FORMAT: ${{ vars.LINKEDIN_FORMAT }}
+          INSTAGRAM_FORMAT: ${{ vars.INSTAGRAM_FORMAT }}
         run: python -m newsletter.pipeline publish --date '${{ needs.draft.outputs.date }}'
 
       - name: Commit state
@@ -198,5 +292,4 @@ jobs:
           git config user.email "noreply@github.com"
           git add out/ state/
           git diff --staged --quiet || git commit -m "publish ${{ needs.draft.outputs.date }}"
-          git pull --rebase --autostash || true
-          git push
+          sh scripts/push_state.sh

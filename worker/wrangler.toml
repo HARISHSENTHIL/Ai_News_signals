@@ -1,0 +1,18 @@
+# Cloudflare Worker that turns Telegram button taps into GitHub API calls.
+# Free plan only. Setup: worker/README.md.
+name = "ai-signals-bot"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[vars]
+GH_REPO = "HARISHSENTHIL/Ai_News_signals"
+GH_REF = "main"
+# Secrets, set with `npx wrangler secret put <NAME>` - never in this file:
+#   GH_TOKEN, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, WEBHOOK_SECRET
+
+[triggers]
+# 02:13 UTC = 07:43 IST, the same minute as run.yml's primary schedule. The
+# GitHub cron stays as a backup; a second start the same day is skipped by the
+# workflow's plan step.
+crons = ["13 2 * * *"]

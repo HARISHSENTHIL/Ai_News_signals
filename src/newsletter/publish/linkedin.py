@@ -14,16 +14,30 @@ partners, which a self-serve app is not, so the 60-day access token has to be
 re-minted by hand with scripts/linkedin_auth.py. preflight() warns while there
 is still time, so an expiry is never discovered on a morning the post is due.
 
-Three calls per post: register the upload, PUT the bytes, create the post.
+Two post formats, picked by LINKEDIN_FORMAT (see config.FORMATS):
+
+- "card": the single image. Three calls - register the upload, PUT the JPEG,
+  create the post referencing the image URN.
+- "carousel": the slide deck as a PDF document post, which the feed renders as a
+  swipeable page viewer. Same three calls against /rest/documents, plus a wait in
+  between, because LinkedIn processes documents asynchronously. Not
+  `content.carousel` (sponsored content only) and not `content.multiImage` (a
+  grid, not a deck).
+
+A carousel asked for on a day that has no deck falls back to the card with a
+warning; posting something beats posting nothing over a missing PDF.
 """
 
 from __future__ import annotations
 
 import logging
+import time
+import urllib.parse
 from datetime import date, datetime, timezone
 
 import httpx
 
+from .. import config
 from ..config import (
     LINKEDIN_API_VERSION,
     LINKEDIN_COMMENTARY_LIMIT,
@@ -43,8 +57,50 @@ API = "https://api.linkedin.com"
 RESERVED = set(r"\|{}@[]()<>#*_~")
 
 
+# LinkedIn's documented ceiling for a document upload. The daily deck is a few
+# MB; this only guards against a render gone wrong.
+DOCUMENT_MAX_BYTES = 100 * 1024 * 1024
+# Total time a document post may spend waiting for LinkedIn to finish processing
+# the PDF, polling included. Uploads are never synchronous for documents.
+DOCUMENT_BUDGET_S = 60.0
+DOCUMENT_POLL_S = 3.0
+# Used only when the token may not read document status (see _await_document):
+# a fixed pause before the first post attempt, then backoff between attempts.
+DOCUMENT_BLIND_WAIT_S = 10.0
+# What a post referencing a still-processing document is assumed to be rejected
+# with. 401/403/429/5xx are deliberately absent: those are not "not ready yet",
+# and a 5xx may mean the post was in fact created, so retrying could double-post.
+NOT_READY_CODES = {400, 409, 422}
+
+
 class LinkedInError(RuntimeError):
     pass
+
+
+class _CarouselNotPosted(LinkedInError):
+    """The deck failed at a point where LinkedIn has certainly NOT created a post.
+
+    Only this exception lets publish() fall back to the single card, because a
+    fallback after a post may exist would put two posts up. It is raised from
+    exactly two places: anything before the first POST /rest/posts (upload,
+    PUT, status, PROCESSING_FAILED - no post call has been made), and a 4xx
+    answer to POST /rest/posts, which is LinkedIn saying it refused the post.
+    A 5xx, a timeout or a dropped connection on POST /rest/posts stays a plain
+    LinkedInError or httpx error: the post may have gone through, so the day
+    fails loudly instead and the owner checks the profile.
+    """
+
+
+def _format() -> str:
+    """LINKEDIN_FORMAT, validated. Read from config on every call, not imported
+    once, so a test (or a long-lived process) sees the current value."""
+    value = (config.LINKEDIN_FORMAT or "").strip().lower()
+    if value not in config.FORMATS:
+        raise LinkedInError(
+            f"LINKEDIN_FORMAT is {config.LINKEDIN_FORMAT!r}; "
+            f"allowed values are {', '.join(config.FORMATS)}"
+        )
+    return value
 
 
 def escape_little(text: str) -> str:
@@ -60,6 +116,25 @@ def escape_little(text: str) -> str:
             out.append("\\")
         out.append(char)
     return "".join(out)
+
+
+def safe_cut(text: str, limit: int) -> str:
+    """Cut already-escaped little text without leaving broken markup behind.
+
+    A plain slice can strand a backslash whose character was cut off, or open a
+    `{hashtag|...` template it never closes; LinkedIn rejects both.
+    """
+    if len(text) <= limit:
+        return text
+    cut = text[:limit]
+    # An unclosed template: drop it whole.
+    if cut.rfind("{") > cut.rfind("}"):
+        cut = cut[: cut.rfind("{")]
+    # An odd run of trailing backslashes means the last one escapes nothing.
+    trailing = len(cut) - len(cut.rstrip("\\"))
+    if trailing % 2:
+        cut = cut[:-1]
+    return cut.rstrip()
 
 
 def hashtag(tag: str) -> str:
@@ -83,6 +158,9 @@ class LinkedInPublisher:
                 f"got {self.person_urn!r} - run scripts/linkedin_auth.py"
             )
         self.expires_at = env("LINKEDIN_TOKEN_EXPIRES_AT")
+        # A typo in the variable should stop the run here, before preflight or
+        # any upload, rather than halfway through a publish.
+        _format()
 
     @property
     def _headers(self) -> dict[str, str]:
@@ -101,6 +179,34 @@ class LinkedInPublisher:
         if response.status_code >= 400:
             raise LinkedInError(f"POST {path} -> {response.status_code}: {response.text[:400]}")
         return response
+
+    def retract(self, post_id: str) -> str:
+        """Delete a published post. Returns a one-line status.
+
+        The counterweight to posting without being asked each morning: a draft
+        that slips through unattended is a 30-second embarrassment rather than a
+        permanent one. Verified against the live API before this was written -
+        a `w_member_social` token is accepted for DELETE, which the Posts API
+        permissions table does not actually say.
+
+        The URN goes in the path, so it has to be percent-encoded; LinkedIn
+        reads a bare `urn:li:share:123` as three path segments. Deletes are
+        idempotent and a second one answers 204, so retrying is safe.
+        """
+        encoded = urllib.parse.quote(post_id, safe="")
+        with httpx.Client(timeout=30.0) as client:
+            response = client.request(
+                "DELETE", f"{API}/rest/posts/{encoded}", headers=self._headers
+            )
+        if response.status_code == 404:
+            # Already gone, or deleted by hand in the app. Nothing to undo, and
+            # failing here would only block the history entry that records it.
+            return f"{post_id} was already gone"
+        if response.status_code >= 400:
+            raise LinkedInError(
+                f"DELETE /rest/posts -> {response.status_code}: {response.text[:400]}"
+            )
+        return f"{post_id} deleted"
 
     # --- token ------------------------------------------------------------
 
@@ -177,8 +283,143 @@ class LinkedInPublisher:
         log.info("uploaded card to linkedin as %s", image_urn)
         return image_urn
 
+    def _upload_document(self, client: httpx.Client, data: bytes) -> str:
+        """Register, upload, and return the document URN.
+
+        Kept separate from the post so scripts/check_linkedin_document.py can
+        exercise exactly this code against the live API without posting.
+        """
+        registered = self._post(
+            client,
+            "/rest/documents?action=initializeUpload",
+            {"initializeUploadRequest": {"owner": self.person_urn}},
+        ).json()["value"]
+        upload_url, document_urn = registered["uploadUrl"], registered["document"]
+
+        response = client.put(
+            upload_url,
+            content=data,
+            headers={
+                "Authorization": f"Bearer {self.token}",
+                "Content-Type": "application/pdf",
+            },
+        )
+        if response.status_code >= 400:
+            raise LinkedInError(
+                f"document upload -> {response.status_code}: {response.text[:200]}"
+            )
+        log.info("uploaded deck to linkedin as %s", document_urn)
+        return document_urn
+
+    def _document_status(self, client: httpx.Client, document_urn: str) -> tuple[int, str]:
+        """(HTTP status, processing status) for one GET of the document.
+
+        The processing status is PROCESSING, AVAILABLE, PROCESSING_FAILED or
+        WAITING_UPLOAD when the read succeeds, and "" when it does not.
+        """
+        encoded = urllib.parse.quote(document_urn, safe="")
+        response = client.get(f"{API}/rest/documents/{encoded}", headers=self._headers)
+        if response.status_code >= 400:
+            return response.status_code, ""
+        return response.status_code, str(response.json().get("status", ""))
+
+    def _await_document(self, client: httpx.Client, document_urn: str, deadline: float) -> bool:
+        """Wait for the PDF to finish processing. True if confirmed AVAILABLE.
+
+        False means "could not tell", not "failed": GET on /rest/images is
+        forbidden to a write-only `w_member_social` token and the docs do not
+        say whether /rest/documents is any different, so a refused read hands
+        over to the blind path in publish() instead of failing the post.
+        scripts/check_linkedin_document.py settles which path the live API takes.
+        """
+        last = ""
+        while time.monotonic() < deadline:
+            code, last = self._document_status(client, document_urn)
+            if code >= 400:
+                log.info("document status unreadable (HTTP %d) - waiting blind", code)
+                return False
+            if last == "AVAILABLE":
+                return True
+            if last == "PROCESSING_FAILED":
+                raise LinkedInError(f"LinkedIn could not process the deck PDF ({document_urn})")
+            time.sleep(DOCUMENT_POLL_S)
+        log.warning("document still %s after polling - trying the post anyway", last or "unknown")
+        return False
+
+    def _create_post(
+        self, client: httpx.Client, body: dict, retry_until: float | None = None
+    ) -> httpx.Response:
+        """POST /rest/posts, optionally retrying a not-ready rejection until a deadline.
+
+        Only the document path passes `retry_until`, and only when it could not
+        confirm the document was AVAILABLE. Retries back off 2, 4, 8 s ... and
+        stop at the deadline with LinkedIn's own error. Used only for document
+        posts: a 4xx raises _CarouselNotPosted, a 5xx a plain LinkedInError.
+        """
+        delay = 2.0
+        while True:
+            response = client.post(
+                f"{API}/rest/posts",
+                json=body,
+                headers={**self._headers, "Content-Type": "application/json"},
+            )
+            if response.status_code < 400:
+                return response
+            error = f"POST /rest/posts -> {response.status_code}: {response.text[:400]}"
+            if response.status_code >= 500:
+                # Ambiguous: the post may exist. Never retried, never a fallback.
+                raise LinkedInError(error)
+            if (
+                retry_until is None
+                or response.status_code not in NOT_READY_CODES
+                or time.monotonic() + delay > retry_until
+            ):
+                # A 4xx is a definite refusal, so nothing was posted.
+                raise _CarouselNotPosted(error)
+            log.info("post rejected (%d), document likely still processing - retrying in %.0fs",
+                     response.status_code, delay)
+            time.sleep(delay)
+            delay *= 2
+
+    def _post_body(self, commentary: str, media: dict) -> dict:
+        """The /rest/posts body. Image and document posts differ only in `media`."""
+        return {
+            "author": self.person_urn,
+            "commentary": commentary,
+            "visibility": "PUBLIC",
+            "distribution": {
+                "feedDistribution": "MAIN_FEED",
+                "targetEntities": [],
+                "thirdPartyDistributionChannels": [],
+            },
+            "content": {"media": media},
+            "lifecycleState": "PUBLISHED",
+            "isReshareDisabledByAuthor": False,
+        }
+
+    def _carousel_blocker(self, card: Card) -> str:
+        """Why this card cannot go out as a document post, or "" if it can."""
+        if not card.has_carousel:
+            return f"the day has {len(card.slides)} slide(s), a deck needs 2"
+        if card.pdf is None:
+            return "the card carries no deck PDF"
+        if not card.pdf.exists():
+            return f"deck PDF not found at {card.pdf}"
+        if card.pdf.stat().st_size > DOCUMENT_MAX_BYTES:
+            return f"deck PDF is {card.pdf.stat().st_size} bytes, over LinkedIn's 100 MB"
+        return ""
+
     def publish(self, card: Card, caption: str) -> PublishResult:
-        if not card.path.exists():
+        fmt = _format()
+        use_deck = False
+        if fmt == "carousel":
+            blocker = self._carousel_blocker(card)
+            if blocker:
+                log.warning("linkedin carousel not possible (%s) - posting the card", blocker)
+            else:
+                use_deck = True
+
+        if not use_deck and not card.path.exists():
             raise LinkedInError(f"card not found at {card.path} - LinkedIn uploads the file")
 
         commentary = caption
@@ -188,35 +429,23 @@ class LinkedInPublisher:
                 len(commentary),
                 LINKEDIN_COMMENTARY_LIMIT,
             )
-            commentary = commentary[:LINKEDIN_COMMENTARY_LIMIT]
+            commentary = safe_cut(commentary, LINKEDIN_COMMENTARY_LIMIT)
 
         with httpx.Client(timeout=120.0, follow_redirects=True) as client:
-            image_urn = self._upload_image(client, card)
-
-            response = self._post(
-                client,
-                "/rest/posts",
-                {
-                    "author": self.person_urn,
-                    "commentary": commentary,
-                    "visibility": "PUBLIC",
-                    "distribution": {
-                        "feedDistribution": "MAIN_FEED",
-                        "targetEntities": [],
-                        "thirdPartyDistributionChannels": [],
-                    },
-                    "content": {
-                        "media": {
-                            "id": image_urn,
-                            # Truncated to the length LinkedIn recommends for
-                            # screen readers rather than the 4,086 it allows.
-                            "altText": (card.alt or "Daily AI news card")[:300],
-                        }
-                    },
-                    "lifecycleState": "PUBLISHED",
-                    "isReshareDisabledByAuthor": False,
-                },
-            )
+            response = None
+            if use_deck:
+                try:
+                    response = self._publish_document(client, card, commentary)
+                except _CarouselNotPosted as exc:
+                    # Safe by construction: nothing is on the profile yet. A
+                    # carousel failure must not cost the day its post.
+                    if not card.path.exists():
+                        raise LinkedInError(
+                            f"carousel failed ({exc}) and no card to fall back to at {card.path}"
+                        ) from exc
+                    log.warning("linkedin carousel failed before posting (%s) - posting the card", exc)
+            if response is None:
+                response = self._publish_image(client, card, commentary)
 
         # The id comes back in a header, not the body.
         post_id = response.headers.get("x-restli-id", "")
@@ -228,3 +457,46 @@ class LinkedInPublisher:
             post_id=post_id,
             url=f"https://www.linkedin.com/feed/update/{post_id}/",
         )
+
+    def _publish_image(self, client: httpx.Client, card: Card, commentary: str) -> httpx.Response:
+        """The single-card post: register, PUT the JPEG, create the post."""
+        image_urn = self._upload_image(client, card)
+        return self._post(
+            client,
+            "/rest/posts",
+            self._post_body(
+                commentary,
+                {
+                    "id": image_urn,
+                    # Truncated to the length LinkedIn recommends for
+                    # screen readers rather than the 4,086 it allows.
+                    "altText": (card.alt or "Daily AI news card")[:300],
+                },
+            ),
+        )
+
+    def _publish_document(self, client: httpx.Client, card: Card, commentary: str) -> httpx.Response:
+        """Upload the deck PDF, wait for processing, create the document post.
+
+        Documents take no altText; the title is what the viewer shows on top.
+        Every failure before the first POST /rest/posts is _CarouselNotPosted -
+        no post call has been made, so the card can safely go instead.
+        """
+        assert card.pdf is not None  # guaranteed by _carousel_blocker
+        try:
+            document_urn = self._upload_document(client, card.pdf.read_bytes())
+            deadline = time.monotonic() + DOCUMENT_BUDGET_S
+            confirmed = self._await_document(client, document_urn, deadline)
+        except _CarouselNotPosted:
+            raise
+        except (LinkedInError, httpx.HTTPError, OSError, KeyError, ValueError) as exc:
+            raise _CarouselNotPosted(f"{type(exc).__name__}: {exc}") from exc
+
+        body = self._post_body(commentary, {"title": card.title or "AI Signals", "id": document_urn})
+        # From here on only _create_post decides what is safe to fall back from.
+        if confirmed:
+            return self._create_post(client, body)
+        # Status unknown: give processing a head start, then let the post
+        # itself be the readiness check, retried until the budget runs out.
+        time.sleep(min(DOCUMENT_BLIND_WAIT_S, max(0.0, deadline - time.monotonic())))
+        return self._create_post(client, body, retry_until=deadline)

@@ -73,7 +73,7 @@ def _entities(text: str) -> list[tuple[str, bool]]:
     return found
 
 
-def _corpus(items: list[Item]) -> str:
+def corpus(items: list[Item]) -> str:
     """Everything a claim is allowed to be grounded in.
 
     Signal-tier items are excluded deliberately. A subreddit or forum title is
@@ -88,15 +88,20 @@ def _corpus(items: list[Item]) -> str:
 
 def unsupported_terms(post: Post, items: list[Item]) -> list[str]:
     """Entities in the post that never appear in the source material."""
-    corpus = _corpus(items)
-    corpus_lower = corpus.lower()
-    known = {token.lower() for token, _ in _entities(corpus)}
+    text = corpus(items)
+    corpus_lower = text.lower()
+    known = {token.lower() for token, _ in _entities(text)}
 
     # Joined with ". " so each fragment's first word counts as sentence-initial;
     # these are independent pieces of prose, not one running sentence.
+    # Facts, numbers and the question reach the slides just as the card copy
+    # does, so they are held to the same corpus. Fact labels are not scanned:
+    # they come from a closed vocabulary in write.py, not from the model.
     generated = ". ".join(
-        [post.hook, post.subhook, post.caption]
+        [post.hook, post.subhook, post.caption, post.question]
         + [part for s in post.stories for part in (s.headline, s.detail)]
+        + [fact.text for s in post.stories for fact in s.facts]
+        + [part for n in post.numbers for part in (n.figure, n.what)]
     )
 
     suspect: set[str] = set()

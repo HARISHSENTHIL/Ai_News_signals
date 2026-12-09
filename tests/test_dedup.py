@@ -152,3 +152,53 @@ class TestSeenStore:
         pruned = prune_seen(seen, window_days=30)
         assert "https://e.com/ancient" not in pruned
         assert "https://e.com/broken" not in pruned
+
+# --- GitHub pre-release filter -------------------------------------------
+
+import pytest  # noqa: E402
+
+from newsletter.sources.rss import is_prerelease  # noqa: E402
+
+
+@pytest.mark.parametrize("title", [
+    "v0.35.0rc0", "v0.40.20-rc3", "0.176.0-alpha.4", "v1.2.0-beta", "nightly",
+    "v2.0.0.dev1", "b13044", "viable/strict/1733", "trunk/3f2a9c", "v4.0 preview",
+])
+def test_prereleases_are_filtered(title):
+    assert is_prerelease(title)
+
+
+@pytest.mark.parametrize("title", [
+    "v0.40.12", "v1.0.0", "Transformers v5.3.0", "Qwen4 is here!", "Release 2026.12",
+    "Beta testers welcome to LFM3", "Devstral support",
+])
+def test_real_releases_are_kept(title):
+    assert not is_prerelease(title)
+
+
+# --- day-precision feed dates ----------------------------------------------
+
+from datetime import datetime, timezone  # noqa: E402
+import time  # noqa: E402
+
+from newsletter.sources.rss import _is_recent  # noqa: E402
+
+NOW = datetime(2026, 12, 7, 11, 0, tzinfo=timezone.utc)
+
+
+def _entry(y, mo, d, h=0, mi=0, s=0):
+    return {"published_parsed": time.struct_time((y, mo, d, h, mi, s, 0, 0, 0))}
+
+
+def test_a_date_only_stamp_gets_the_rest_of_its_day():
+    """12-05 00:00 is 59h before NOW, but the post could be from 23:59 that day."""
+    assert _is_recent(_entry(2026, 12, 5), NOW)
+
+
+def test_a_real_time_stamp_gets_no_grace():
+    assert not _is_recent(_entry(2026, 12, 5, 0, 0, 1), NOW)
+    assert _is_recent(_entry(2026, 12, 5, 12, 0, 0), NOW)
+
+
+def test_old_date_only_stamps_still_drop():
+    assert not _is_recent(_entry(2026, 12, 4), NOW)

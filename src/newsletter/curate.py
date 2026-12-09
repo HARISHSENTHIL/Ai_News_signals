@@ -9,10 +9,12 @@ from __future__ import annotations
 
 import json
 import logging
+import os
+from datetime import date
 
-from .config import CURATE_EFFORT, CURATE_MODEL, MAX_CANDIDATES
+from .config import CURATE_EFFORT, CURATE_MAX_TOKENS, CURATE_MODEL, MAX_CANDIDATES
 from .llm import ask
-from .models import Curation, Item, RankedCluster
+from .models import Cluster, Curation, Item, RankedCluster
 
 log = logging.getLogger(__name__)
 
@@ -54,14 +56,94 @@ announcement over coverage of it.
 given. If you do not know the consequence, describe what happened instead. Never \
 invent a number, a date, a price or a benchmark result.
 - If a cluster covers a story that already appeared in a recent post, give it \
-importance 1 so it drops out."""
+importance 1 so it drops out.
+
+`previously` links a story to an earlier post. Fill it only when the cluster is a \
+NEW development of a story in RECENTLY PUBLISHED - a follow-up, a response, a \
+ruling on something we covered, the next step - and copy that headline exactly, \
+character for character, without the date. A repeat of the same news is not a \
+development: it gets importance 1 and an empty `previously`. Never link to a \
+headline from RECENTLY REJECTED, and use "" whenever you are unsure."""
+
+
+def _posted_indices(history: list[dict]) -> set[int]:
+    """Positions of the rows for posts that went out and are still up.
+
+    Only these may be linked from a slide as "previously": a rejected row is a
+    draft nobody saw, and a published row followed by a retraction for the same
+    date points at a post that has been taken down. Walking backwards means a
+    re-publish after a retraction still counts.
+    """
+    posted: set[int] = set()
+    retracted_dates: set[str] = set()
+    for index in range(len(history) - 1, -1, -1):
+        entry = history[index]
+        if entry.get("status") == "retracted":
+            retracted_dates.add(entry.get("date", ""))
+        elif entry.get("status") == "published" and entry.get("date", "") not in retracted_dates:
+            posted.add(index)
+    return posted
+
+
+def _posted_rows(history: list[dict]) -> list[dict]:
+    posted = _posted_indices(history)
+    return [entry for index, entry in enumerate(history) if index in posted]
 
 
 def _history_block(history: list[dict]) -> str:
-    if not history:
-        return "No recent posts."
-    lines = [f"- {entry.get('date', '?')}: {h}" for entry in history for h in entry.get("headlines", [])]
-    return "\n".join(lines[:40]) or "No recent posts."
+    posted_at = _posted_indices(history)
+    posted = [e for i, e in enumerate(history) if i in posted_at]
+    # Everything else still counts as "do not repeat" - a rejected draft's
+    # stories are exactly what a regenerate must not hand back - but none of it
+    # may be linked as `previously`, so it is listed separately.
+    other = [e for i, e in enumerate(history) if i not in posted_at]
+
+    def lines(entries: list[dict]) -> list[str]:
+        return [f"- {e.get('date', '?')}: {h}" for e in entries for h in e.get("headlines", [])]
+
+    published = lines(posted)[:40]
+    rejected = lines(other)[:40]
+    block = "RECENTLY PUBLISHED (do not repeat these):\n"
+    block += "\n".join(published) if published else "No recent posts."
+    if rejected:
+        block += "\n\nRECENTLY REJECTED (do not repeat these either):\n" + "\n".join(rejected)
+    return block
+
+
+def _norm(headline: str) -> str:
+    return " ".join(headline.split()).casefold()
+
+
+def previously_links(history: list[dict]) -> dict[str, str]:
+    """Normalised posted headline -> the "28 Oct: headline" a slide shows.
+
+    History is oldest first, so a headline posted twice links to the latest.
+    """
+    links: dict[str, str] = {}
+    for entry in _posted_rows(history):
+        try:
+            day = date.fromisoformat(entry.get("date", ""))
+        except ValueError:
+            continue
+        for headline in entry.get("headlines", []):
+            if headline.strip():
+                links[_norm(headline)] = f"{day.day} {day:%b}: {headline.strip()}"
+    return links
+
+
+def resolve_previously(value: str, links: dict[str, str]) -> str:
+    """The display link for a model-supplied headline, or "" if it is not ours.
+
+    The schema cannot say "copied from the history", so an invented or
+    paraphrased headline - or one from a rejected draft - is dropped here
+    rather than shown to readers as something we posted. Already-resolved
+    values pass through, so this is safe to apply twice.
+    """
+    if not value.strip():
+        return ""
+    if value in links.values():
+        return value
+    return links.get(_norm(value), "")
 
 
 def _priority(item: Item) -> tuple[float, int]:
@@ -72,13 +154,62 @@ def _priority(item: Item) -> tuple[float, int]:
     return (item.weight, item.points or 0)
 
 
+def _candidates(items: list[Item]) -> list[Item]:
+    """What the model sees, in the order its member_ids index into."""
+    return sorted(items, key=_priority, reverse=True)[:MAX_CANDIDATES]
+
+
+def members_of(cluster: Cluster, items: list[Item]) -> list[Item]:
+    """The feed items behind a cluster.
+
+    Normally the list curate() attached. For a cluster built anywhere else, the
+    ids are re-resolved against the same candidate ordering - but only trusted
+    if the cited url is among them, because ids resolved against a different
+    item list would silently attach another story's sources.
+    """
+    if cluster._members:
+        return list(cluster._members)
+    pool = _candidates(items)
+    members = [pool[i] for i in cluster.member_ids if 0 <= i < len(pool)]
+    if not any(m.citation == cluster.primary_url for m in members):
+        return []
+    return members
+
+
+# Shorter than this and two different Google News redirects still look alike:
+# they all open "https://news.google.com/rss/articles/CBMi" (41 characters).
+REPAIR_MIN_PREFIX = 60
+
+
+def _repair_url(url: str, members: list[Item]) -> str | None:
+    """The cluster member the model meant, when it miscopied that member's URL.
+
+    Google News hands out opaque 250-660 character redirects, and the model
+    copies them imperfectly - two clusters were dropped for it on 2026-12-07.
+    A repair is still code-enforced grounding: the answer must be one of the
+    cluster's own members, sharing a long prefix with what the model wrote, and
+    the best match must be unique. Anything less stays dropped.
+    """
+    scored = sorted(
+        ((len(os.path.commonprefix([url, key])), key)
+         for key in {m.canonical or m.url for m in members}),
+        reverse=True,
+    )
+    if not scored or scored[0][0] < REPAIR_MIN_PREFIX:
+        return None
+    if len(scored) > 1 and scored[1][0] == scored[0][0]:
+        return None
+    return scored[0][1]
+
+
 def curate(items: list[Item], history: list[dict]) -> list[RankedCluster]:
     """Cluster and rank candidates. Returns clusters sorted by blended score."""
-    candidates = sorted(items, key=_priority, reverse=True)[:MAX_CANDIDATES]
+    candidates = _candidates(items)
     payload = [item.for_prompt(i) for i, item in enumerate(candidates)]
+    links = previously_links(history)
 
     prompt = (
-        f"RECENTLY PUBLISHED (do not repeat these):\n{_history_block(history)}\n\n"
+        f"{_history_block(history)}\n\n"
         f"TODAY'S CANDIDATES ({len(payload)}):\n"
         f"{json.dumps(payload, ensure_ascii=False, indent=1)}"
     )
@@ -89,6 +220,7 @@ def curate(items: list[Item], history: list[dict]) -> list[RankedCluster]:
         schema=Curation,
         effort=CURATE_EFFORT,
         model=CURATE_MODEL,
+        max_tokens=CURATE_MAX_TOKENS,
     )
 
     by_url = {item.canonical or item.url: item for item in candidates}
@@ -97,15 +229,19 @@ def curate(items: list[Item], history: list[dict]) -> list[RankedCluster]:
     domain_only = 0
 
     for cluster in result.clusters:
+        members = [candidates[i] for i in cluster.member_ids if 0 <= i < len(candidates)]
+
         # The schema cannot enforce "copied verbatim from the candidates", so we do.
         if cluster.primary_url not in by_url:
-            log.warning("dropping cluster with invented url: %s", cluster.primary_url)
-            continue
+            repaired = _repair_url(cluster.primary_url, members)
+            if repaired is None:
+                log.warning("dropping cluster with invented url: %s", cluster.primary_url[:120])
+                continue
+            log.info("repaired a miscopied url to its member's: %s", repaired[:80])
+            cluster.primary_url = repaired
         # The schema can no longer bound this (strict mode rejects numeric
         # bounds), so clamp it here rather than trusting the model.
         cluster.importance = max(1, min(10, cluster.importance))
-
-        members = [candidates[i] for i in cluster.member_ids if 0 <= i < len(candidates)]
 
         primary = by_url[cluster.primary_url]
 
@@ -135,6 +271,12 @@ def curate(items: list[Item], history: list[dict]) -> list[RankedCluster]:
                 domain_only += 1
 
         cluster.primary_url = primary.citation
+        cluster._members = members
+
+        linked = resolve_previously(cluster.previously, links)
+        if cluster.previously and not linked:
+            log.info("dropping previously link not in history: %r", cluster.previously[:60])
+        cluster.previously = linked
 
         # Every distinct source counts, signal included: telling us a story has
         # attention is exactly what a signal source is for. See RankedCluster.

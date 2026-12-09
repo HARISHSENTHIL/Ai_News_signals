@@ -1,11 +1,19 @@
 # Architecture
 
 One daily LinkedIn post about AI news, drafted by two LLM calls and published
-only after you approve it. No server, no database, no agent framework — a
-linear pipeline run once a day by GitHub Actions cron.
+only after you approve it with a tap in Telegram. No server, no database, no
+agent framework — a linear pipeline run once a day by GitHub Actions, plus a
+stateless Cloudflare Worker (free plan) that turns the tap into a GitHub API call.
+
+**December 2026:** the single card became a carousel (cover, one slide per top
+story with a code-computed trust badge, "Also today", "By the numbers", close),
+posted to LinkedIn as a PDF document; approval moved to Telegram buttons; the
+daily start moved to a Cloudflare cron with GitHub's cron as backup; sources
+grew from 48 to 76. Sections below describe the parts that did not change in
+their original detail; the new parts are summarised in section 5.
 
 ```
-                               07:30 IST   run.yml · job: draft
+                               07:43 IST   run.yml · job: draft
   ┌──────────┐   ┌───────┐   ┌─────────┐   ┌───────┐   ┌────────┐   ┌──────────┐
   │ 48 srcs  │──▶│ dedup │──▶│ curate  │──▶│ write │──▶│ render │──▶│ Telegram │
   │ keyless  │   │ 3 way │   │ LLM #1  │   │ LLM#2 │   │ JPEG   │   │ card+link│
@@ -150,7 +158,7 @@ cost for quality without a code change.
 
 ## 2. How it runs, with real times
 
-### 07:30 IST — `run.yml` · job `draft`
+### 07:43 IST — `run.yml` · job `draft`
 
 **Step 1 · Collect (~32 seconds, measured)**
 
@@ -248,10 +256,12 @@ reliably, and the brand drifts between runs.
 text, then a link to the run that is waiting for your review. No buttons: the
 decision is not Telegram's to take.
 
-**Card on your phone by about 07:35.** Collection sits this late on purpose —
+**Card on your phone by about 07:48.** Collection sits this late on purpose —
 02:00 UTC is 7pm US Pacific the previous day, so it closes the US working day.
 The old 00:45 UTC cut off at 5:45pm Pacific and missed the late-afternoon
-announcements.
+announcements. The `:13` is not cosmetic: GitHub's docs name the start of the
+hour as a high-load window where scheduled runs get dropped, and on 2026-10-30
+a `0 2` primary and a `30 4` catch-up were both dropped outright.
 
 ### What's on the card vs. in the caption
 
@@ -292,8 +302,9 @@ using the model's own 160-char detail lines):
 
 A lead costs ~6 points of scale, a brief 1–2. That asymmetry is the point:
 **3 leads + 3 briefs puts 6 stories on the card at 90%, more legible than 5
-leads alone at 76%.** Nothing can fall below `MIN_SCALE`, where the render is
-rejected outright.
+leads alone at 76%.** Nothing ships below `MIN_SCALE`: a card that still
+overflows there loses its weakest brief, then lead (down to `LEADS_MIN`), and
+is measured again. Only the card loses them - the caption keeps every story.
 
 **The left column is a category, not a number.** `01 02 03` carried no
 information; `MODEL` / `SECURITY` / `POLICY` uses the same pixels to tell the
@@ -333,15 +344,39 @@ because cron ran late is still publishable at noon, and one you ignore until
 tomorrow is still there tomorrow. The only thing that expires is the run
 itself, after 30 days, at which point the job fails.
 
+The gate faces whichever way the `publish` environment is configured, and the two
+rules are opposites: **required reviewers** means nothing posts until you act,
+**wait timer** means everything posts unless you act. The repo variable
+`VETO_MINUTES` exists only so the Telegram message describes the right one - it
+cannot change the timer, which GitHub owns. Under a wait timer there is no push
+notification, since nothing is requesting a review; the card is the alert and
+the veto is cancelling the run.
+
+Unattended posting is only reasonable because it can be undone. `retract.yml`
+takes a date, deletes that day's post, and records the takedown so
+`already_published()` reports the day as open again - so a bad card can be
+pulled and a regenerated one posted in its place. It is driven off the history
+file rather than an argument, and a failed takedown is never written as done,
+because history saying "gone" while the post is still up would let a
+replacement be stacked on top of it.
+
 Rejecting instead of approving fails the run — that is how a day gets skipped,
 and the red entry in the Actions tab is cosmetic. Regenerating is a
 `workflow_dispatch` of `run.yml` with `regen: true`: it records the standing
 draft's headlines as rejected, so the ranker will not serve them back, then
 rebuilds.
 
-A second cron at 10:00 IST exists only to recover a run GitHub dropped
-outright. It checks whether the day already has a draft and exits if so, so it
-costs nothing to leave running every day.
+Three further crons — 09:17, 10:59 and 13:41 IST — exist only to recover a run
+GitHub dropped outright. Each decides from `git` and the standard library,
+before the install step, whether the day already has a draft, and exits in
+about twenty seconds if it does, so they cost nothing to leave running. They
+are spread rather than bunched because a load window takes out neighbours.
+
+Each catch-up that finds a card with nothing published also parks its own
+publish job for review, since it cannot see whether the primary's job made it.
+So more than one approval can be waiting on one card. `publish_now()` reads the
+history file and refuses to post a date twice, which is what keeps the spares
+harmless — approve any one of them.
 
 ---
 
@@ -424,13 +459,90 @@ Telegram permanently while the run reported success.
 | Rendering | Playwright + Jinja2 | Full CSS control, any webfont, ~2s. |
 | Approval | GitHub environment review | Free on public repos, 30-day window, approvable from the mobile app with push notifications. Environment secrets stay off the runner until approval. |
 | Notification | Telegram bot | Free, instant, shows the card where you actually look. Send-only. |
-| Tests | pytest, 103 passing | Dedup, canonicalisation, LinkedIn escaping, citation fallback, card shelving, publish exit codes. |
+| Tests | pytest, 301 passing; Worker: node --test, 28 passing | Dedup, canonicalisation, LinkedIn escaping, citation fallback, card shelving, publish exit codes. |
 
 **Known rough edges:** Actions cron is best-effort and badly so — measured here
-at 5h41m late, with 13 of 15 scheduled checks dropped in a single day. No head
+at 5h41m late, with 13 of 15 scheduled checks dropped in one day, and on
+2026-10-30 both of that day's slots dropped with no run created at all. No head
 start absorbs that, which is why the approval window is 30 days rather than
-timed, and why a 10:00 IST catch-up run exists. Google News hands out opaque redirects, so we
+timed, and why there are four odd-minute slots instead of one round-numbered
+one. If every slot is dropped the schedule has simply failed, and the recovery
+is a manual dispatch; removing GitHub's cron from the critical path entirely
+would mean triggering the workflow from somewhere else, which costs a stored
+token. Google News hands out opaque redirects, so we
 cite the publisher domain from the feed's `<source>` element instead — and
 prefer a sibling feed's deep link when one exists. Meta's docs contradict
 themselves on the daily publish cap, so we read `content_publishing_limit` live
 rather than hardcoding it.
+
+
+---
+
+## 5. The carousel and Telegram approval (December 2026)
+
+### Approval: a tap, not a web page
+
+```
+draft job ─► Telegram: slide album, caption, [✅ Publish] [🔁 Regenerate] [✖ Skip]
+                │ tap
+                ▼
+     Cloudflare Worker (worker/src/index.js, free plan)
+       checks X-Telegram-Bot-Api-Secret-Token and that the tap is yours
+       ap:<run> ─► POST /actions/runs/<run>/pending_deployments  (approve "publish")
+       sk:<run> ─► reject it, or cancel the run under a wait timer
+       rg:<run> ─► reject, then dispatch run.yml with regen=true
+       rt:<date> ─► confirm, then dispatch retract.yml
+                ▼
+publish job (unchanged gate) ─► LinkedIn ─► Telegram "Published ✓" [🗑 Retract]
+```
+
+The GitHub environment review is still the gate - the Worker only presses its
+button - so the 30-day window, the environment's secrets staying off the runner,
+and GitHub's own Approve button all still hold. Buttons are removed before the
+GitHub call, so a double tap cannot approve twice; `publish_now()` refusing a
+published date is the second line. A catch-up run that parks its own publish job
+sends buttons for *its* run, so Publish never points at a run with nothing waiting.
+The Worker's cron (02:13 UTC) dispatches run.yml; GitHub's own crons stay as the
+backup and no-op when the day is drafted.
+
+### What a slide says, and who decides it
+
+| Element | Source | Model involved? |
+|---|---|---|
+| Trust badge: Confirmed / Reported / Unconfirmed | `deck.py`: a PRIMARY member → Confirmed; report language in the sources → Unconfirmed; else Reported | **No** |
+| Coverage meter | Distinct quotable outlets in the cluster | **No** |
+| "Also reported by" | Other quotable outlets | **No** |
+| Previously on AI Signals | Curate names a past headline; code accepts it only if it matches `posted.jsonl` exactly | Proposes, code verifies |
+| Facts (1-3, labels by category) | Writer, from member titles and summaries; labels from a closed vocabulary, repaired in code | Yes, grounded |
+| By the numbers | Writer proposes; code drops any figure whose digits are not in a quotable source | Yes, verified |
+| Closing question | Writer; must end in "?", no claims | Yes |
+
+`verify.py` scans facts, numbers and the question as well as the caption.
+
+### Rendering and publishing
+
+`render/slides.py` renders each slide in Chromium, measures it, shrinks to 72%
+and then drops the weakest item before it would ever clip; the PDF embeds the
+same JPEGs. The single card is still rendered every day, so `LINKEDIN_FORMAT` /
+`INSTAGRAM_FORMAT` (`carousel` or `card`) switch with no re-run, and any carousel
+failure - at render or publish time - falls back to the card. LinkedIn takes the
+PDF through the Documents API (`content.media` = `urn:li:document`); whether a
+member token may read the processing status is unconfirmed, so the publisher
+falls back to a blind wait and retries only on 400/409/422, never on 5xx, to
+avoid a double post. `scripts/check_linkedin_document.py` settles it live.
+Slide JPEGs are gitignored and committed only when Instagram (which fetches by
+URL) is a destination; the PDF is committed for the publish job.
+
+### Sources added
+
+26 feeds (Anthropic's Claude blog and news mirror, Apple ML, Microsoft Source,
+Gemini, Amazon, Google Cloud AI, IBM, Together, Databricks, Salesforce, PyTorch,
+Cursor, SGLang, Unsloth, ComfyUI, The Batch, The Rundown, SemiAnalysis,
+ChinaTalk, CNBC, Analytics India Magazine, ET Tech AI, Google News for India AI
+and xAI) and three keyless fetchers: Anthropic's own sitemap (first-party, with
+publish dates read from each page), OpenRouter's model list (a model available
+by API today, with its price) and new repos from 22 lab GitHub orgs (the only
+first-party route to DeepSeek, Qwen, Moonshot and MiniMax). GitHub release
+feeds now skip pre-releases, and day-precision feed dates get the rest of their
+day before the 48h cut. Feeds are fetched one task per feed - they had been
+running serially in a single pool task: 71 feeds now take ~8.5s.

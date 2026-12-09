@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  /* One 1080x1350 carousel slide ("Night" look). slides.py renders this once
+     per slide. The category colour (--cat) changes per story so swiping has a
+     rhythm and the reader knows what kind of news a slide is before reading.
+
+     Every size that can overflow is multiplied by --s; slides.py measures the
+     real DOM and steps --s down until the content fits, then drops the weakest
+     item if it still does not. The progress bar and top bar are fixed chrome
+     and never scale. */
+  :root {
+    --s: 1;
+    --bg: #070b16; --ink: #ffffff; --dim: rgba(255,255,255,.68); --faint: rgba(255,255,255,.14);
+    --brand: #7dd3fc; --cat: {{ cat }};
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; }
+  body {
+    font-family: 'Inter', system-ui, sans-serif; color: var(--ink); background: var(--bg);
+    position: relative; overflow: hidden; -webkit-font-smoothing: antialiased;
+    overflow-wrap: break-word;
+  }
+  .wash { position: absolute; inset: 0;
+    background:
+      radial-gradient(70% 45% at 100% 0%, color-mix(in srgb, var(--cat) 30%, transparent) 0%, transparent 70%),
+      radial-gradient(60% 40% at 0% 100%, color-mix(in srgb, var(--cat) 16%, transparent) 0%, transparent 70%);
+  }
+  .photo { position: absolute; inset: 0; background-size: cover; background-position: center;
+           filter: saturate(.75); }
+  .scrim { position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(4,6,14,.80) 0%, rgba(4,6,14,.55) 30%, rgba(4,6,14,.92) 62%, rgba(4,6,14,.98) 100%); }
+
+  .page { position: relative; height: 100%; padding: 64px 76px 60px; display: flex; flex-direction: column; }
+  /* Measuring mode: natural height, with the auto margins replaced by the
+     least breathing room we accept. */
+  .page.measuring { height: auto; }
+  .page.measuring .inside, .page.measuring .source, .page.measuring .srcs { margin-top: calc(40px * var(--s)); }
+
+  /* Progress: one segment per slide, filled up to this one. */
+  .progress { display: flex; gap: 8px; }
+  .progress i { flex: 1; height: 6px; border-radius: 3px; background: var(--faint); }
+  .progress i.on { background: var(--brand); }
+
+  .top { display: flex; align-items: center; margin-top: 30px; font-size: 23px; font-weight: 800;
+         letter-spacing: .16em; text-transform: uppercase; color: var(--brand); gap: 12px; }
+  .top .dot { width: 11px; height: 11px; border-radius: 50%; background: var(--brand); }
+  .top .right { margin-left: auto; color: var(--dim); font-weight: 600; letter-spacing: .08em; }
+
+  .tag { display: inline-flex; align-items: center; gap: calc(12px * var(--s)); font-size: calc(22px * var(--s)); font-weight: 800;
+         letter-spacing: .14em; color: var(--cat); text-transform: uppercase; }
+  .tag::before { content: ""; flex: none; width: calc(16px * var(--s)); height: calc(16px * var(--s)); border-radius: 4px; background: var(--cat); }
+  .tag .n { color: var(--dim); font-weight: 600; letter-spacing: .1em; }
+
+  /* --- cover --- */
+  .hook { margin-top: calc(70px * var(--s)); font-size: calc({{ hook_px }}px * var(--s)); font-weight: 900; line-height: 1.0; letter-spacing: -.035em; text-wrap: balance; }
+  .sub { margin-top: calc(26px * var(--s)); font-size: calc(34px * var(--s)); line-height: 1.3; color: var(--dim); font-weight: 500; max-width: 90%; }
+  .inside { margin-top: auto; }
+  .label { font-size: calc(21px * var(--s)); font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--dim); }
+  .toc { margin-top: calc(22px * var(--s)); display: flex; flex-direction: column; gap: calc(20px * var(--s)); }
+  .toc .row { display: grid; grid-template-columns: calc(170px * var(--s)) minmax(0, 1fr); align-items: baseline; gap: 18px; }
+  .toc .c { font-size: calc(19px * var(--s)); font-weight: 800; letter-spacing: .12em; }
+  .toc .h { font-size: calc(31px * var(--s)); font-weight: 700; line-height: 1.22; }
+  .more { margin-top: calc(22px * var(--s)); font-size: calc(26px * var(--s)); color: var(--dim); }
+
+  /* --- lead --- */
+  .meta-row { margin-top: calc(64px * var(--s)); display: flex; align-items: center; gap: calc(18px * var(--s)); flex-wrap: wrap; }
+  .badge { font-size: calc(19px * var(--s)); font-weight: 800; letter-spacing: .12em; text-transform: uppercase;
+           padding: calc(9px * var(--s)) calc(16px * var(--s)); border-radius: 8px; border: 2px solid currentColor; }
+  .badge.confirmed { color: #86efac; } .badge.reported { color: #7dd3fc; } .badge.unconfirmed { color: #fcd34d; }
+  .headline { margin-top: calc(24px * var(--s)); font-size: calc(70px * var(--s)); font-weight: 800; line-height: 1.04; letter-spacing: -.03em; text-wrap: balance; }
+  .meter { margin-top: calc(18px * var(--s)); display: flex; align-items: center; gap: 14px; font-size: calc(22px * var(--s)); color: var(--dim); font-weight: 600; }
+  .meter .dots { display: flex; gap: 7px; }
+  .meter .dots i { width: 14px; height: 14px; border-radius: 50%; background: var(--faint); }
+  .meter .dots i.on { background: var(--cat); }
+  .facts { margin-top: calc(44px * var(--s)); display: flex; flex-direction: column; gap: calc(32px * var(--s)); }
+  .fact { display: grid; grid-template-columns: 6px minmax(0, 1fr); gap: 28px; }
+  .fact .bar { background: var(--cat); border-radius: 3px; opacity: .85; }
+  .fact .k { font-size: calc(20px * var(--s)); font-weight: 800; letter-spacing: .15em; text-transform: uppercase; color: var(--cat); }
+  .fact .v { margin-top: calc(8px * var(--s)); font-size: calc(35px * var(--s)); line-height: 1.32; font-weight: 500; }
+  .prev { margin-top: calc(34px * var(--s)); padding: calc(20px * var(--s)) 24px; border-radius: 14px; background: rgba(255,255,255,.06);
+          font-size: calc(25px * var(--s)); line-height: 1.4; color: var(--dim); }
+  .prev b { color: var(--ink); font-size: calc(18px * var(--s)); letter-spacing: .14em; text-transform: uppercase; display: block; margin-bottom: 6px; }
+  .source { margin-top: auto; padding-top: calc(30px * var(--s)); border-top: 2px solid var(--faint); display: flex; align-items: flex-end; gap: 24px; }
+  .source.bare { border: 0; }
+  .source .who { min-width: 0; }
+  .source .name { font-size: calc(32px * var(--s)); font-weight: 800; }
+  .source .domain { font-size: calc(24px * var(--s)); color: var(--dim); margin-top: 4px; }
+  .source .also { font-size: calc(23px * var(--s)); color: var(--dim); margin-top: calc(10px * var(--s)); line-height: 1.35; }
+  .swipe { margin-left: auto; font-size: 24px; font-weight: 700; color: var(--brand); white-space: nowrap; }
+
+  /* --- also today / by the numbers --- */
+  .title { margin-top: calc(44px * var(--s)); font-size: calc(76px * var(--s)); font-weight: 900; letter-spacing: -.03em; }
+  .briefs { margin-top: calc(40px * var(--s)); display: flex; flex-direction: column; gap: calc(34px * var(--s)); }
+  .brief .h { margin-top: calc(10px * var(--s)); font-size: calc(37px * var(--s)); font-weight: 700; line-height: 1.18; text-wrap: balance; }
+  .brief .d { margin-top: calc(8px * var(--s)); font-size: calc(27px * var(--s)); line-height: 1.35; color: var(--dim); }
+  .brief .s { color: var(--dim); font-weight: 600; letter-spacing: .1em; }
+  .nums { margin-top: calc(50px * var(--s)); display: flex; flex-direction: column; gap: calc(44px * var(--s)); }
+  .num .big { font-size: calc(128px * var(--s)); font-weight: 900; letter-spacing: -.04em; line-height: .95; color: var(--brand); }
+  .num .what { margin-top: calc(10px * var(--s)); font-size: calc(32px * var(--s)); line-height: 1.3; font-weight: 500; }
+  .num .src { margin-top: 6px; font-size: calc(20px * var(--s)); letter-spacing: .1em; text-transform: uppercase; color: var(--dim); font-weight: 700; }
+
+  /* --- close --- */
+  .close-h { margin-top: calc(70px * var(--s)); font-size: calc(84px * var(--s)); font-weight: 900; line-height: 1.0; letter-spacing: -.035em; }
+  .q { margin-top: calc(40px * var(--s)); padding: calc(30px * var(--s)) 34px; border-radius: 18px; background: rgba(125,211,252,.12); border: 2px solid rgba(125,211,252,.4); }
+  .q .k { font-size: calc(19px * var(--s)); font-weight: 800; letter-spacing: .15em; text-transform: uppercase; color: var(--brand); }
+  .q .v { margin-top: calc(12px * var(--s)); font-size: calc(42px * var(--s)); font-weight: 800; line-height: 1.2; letter-spacing: -.01em; }
+  .q .r { margin-top: calc(12px * var(--s)); font-size: calc(24px * var(--s)); color: var(--dim); }
+  .cta { margin-top: calc(48px * var(--s)); align-self: flex-start; padding: calc(26px * var(--s)) 40px; border-radius: 999px; background: var(--brand);
+         color: var(--bg); font-size: calc(34px * var(--s)); font-weight: 800; }
+  .srcs { margin-top: auto; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: calc(14px * var(--s)) 40px; }
+  .srcs div { font-size: calc(24px * var(--s)); color: var(--dim); }
+  .srcs b { color: var(--ink); font-weight: 700; }
+  .foot { margin-top: calc(34px * var(--s)); display: flex; gap: 24px; font-size: 23px; color: var(--dim); }
+  .foot b { color: var(--ink); }
+  .foot span:last-child { margin-left: auto; }
+  .credit { margin-top: 12px; font-size: 16px; color: var(--dim); opacity: .75;
+            white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+</style>
+</head>
+<body>
+{% if slide.kind in ('cover', 'close') %}
+  {%- if photo %}<div class="photo" style="background-image:url('{{ photo }}')"></div>
+  {%- else %}<div class="photo" style="background: radial-gradient(80% 60% at 85% 10%, {{ palette[2] }} 0%, transparent 70%), radial-gradient(70% 55% at 10% 85%, {{ palette[1] }} 0%, transparent 70%), {{ palette[0] }}"></div>
+  {%- endif %}<div class="scrim"></div>
+{%- else %}<div class="wash"></div>{% endif %}
+<div class="page">
+  <div class="progress">{% for i in range(total) %}<i class="{{ 'on' if i < index else '' }}"></i>{% endfor %}</div>
+  <div class="top"><span class="dot"></span>{{ brand }}<span class="right">{{ date_label }}</span></div>
+
+  {% if slide.kind == 'cover' %}
+    <div class="hook">{{ deck.hook }}</div>
+    {% if deck.subhook %}<div class="sub">{{ deck.subhook }}</div>{% endif %}
+    <div class="inside">
+      {% if slide.toc %}
+      <div class="label">Today's top {{ slide.of }}</div>
+      <div class="toc">
+        {% for s in slide.toc %}<div class="row"><span class="c" style="color: {{ color(s.category) }}">{{ s.category }}</span><span class="h">{{ s.headline }}</span></div>{% endfor %}
+      </div>
+      {% endif %}
+      <div class="more">{{ more }}</div>
+    </div>
+
+  {% elif slide.kind == 'lead' %}
+    {% set s = slide.story %}
+    <div class="meta-row"><span class="tag">{{ s.category }} <span class="n">· Story {{ slide.n }} of {{ slide.of }}</span></span>{% if s.badge %}<span class="badge {{ s.badge[0] }}">{{ s.badge[1] }}</span>{% endif %}</div>
+    <div class="headline">{{ s.headline }}</div>
+    {% if s.outlets > 0 %}<div class="meter"><span class="dots">{% for k in range(5) %}<i class="{{ 'on' if k < s.outlets else '' }}"></i>{% endfor %}</span>Covered by {{ s.outlets }} outlet{{ 's' if s.outlets != 1 else '' }}</div>{% endif %}
+    <div class="facts">
+      {% for k, v in slide.facts %}<div class="fact"><div class="bar"></div><div><div class="k">{{ k }}</div><div class="v">{{ v }}</div></div></div>{% endfor %}
+    </div>
+    {% if s.previously %}<div class="prev"><b>Previously on {{ brand }}</b>{{ s.previously }}</div>{% endif %}
+    <div class="source">
+      <div class="who">
+        <div class="name">{{ s.source_name }}</div>
+        {% if s.source_domain %}<div class="domain">{{ s.source_domain }}</div>{% endif %}
+        {% if also %}<div class="also">Also reported by {{ also }}</div>{% endif %}
+      </div>
+      <div class="swipe">swipe →</div>
+    </div>
+
+  {% elif slide.kind == 'briefs' %}
+    <div class="title">Also today</div>
+    <div class="briefs">
+      {% for s in slide.briefs %}<div class="brief" style="--cat: {{ color(s.category) }}"><span class="tag">{{ s.category }} <span class="s">· {{ s.source_name }}</span></span><div class="h">{{ s.headline }}</div>{% if s.detail %}<div class="d">{{ s.detail }}</div>{% endif %}</div>{% endfor %}
+    </div>
+    <div class="source bare"><div></div><div class="swipe">swipe →</div></div>
+
+  {% elif slide.kind == 'numbers' %}
+    <div class="title">By the numbers</div>
+    <div class="nums">
+      {% for big, what, src in slide.numbers %}<div class="num"><div class="big">{{ big }}</div><div class="what">{{ what }}</div>{% if src %}<div class="src">{{ src }}</div>{% endif %}</div>{% endfor %}
+    </div>
+    <div class="source bare"><div></div><div class="swipe">swipe →</div></div>
+
+  {% else %}
+    <div class="close-h">That's the signal for {{ short_date }}.</div>
+    {% if deck.question %}<div class="q"><div class="k">Today's question</div><div class="v">{{ deck.question }}</div><div class="r">Tell me in the comments.</div></div>{% endif %}
+    <div class="cta">Follow {{ brand }}</div>
+    <div class="srcs">{% for name, dom in slide.sources %}<div><b>{{ name }}</b>{% if dom %} · {{ dom }}{% endif %}</div>{% endfor %}</div>
+    <div class="foot"><b>{{ handle }}</b><span>Full links in the caption</span></div>
+    {% if credit %}<div class="credit">Background: {{ credit }}</div>{% endif %}
+  {% endif %}
+</div>
+</body>
+</html>
