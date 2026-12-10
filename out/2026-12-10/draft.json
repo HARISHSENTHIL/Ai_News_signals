@@ -1,0 +1,701 @@
+{
+  "date": "2026-12-10",
+  "post": {
+    "hook": "Nvidia under probe; AI attacks hit 17 states",
+    "subhook": "Plus ChatGPT violence safeguards, CIA intel sharing, Gemini agents",
+    "stories": [
+      {
+        "headline": "Nvidia 10-Q discloses SEC, DOJ and Commerce probes",
+        "detail": "Nvidia is reviewing deliveries of export-controlled chips in Taiwan tied to one unidentified customer and says fines \"could be material\".",
+        "source_name": "CNBC Tech",
+        "source_url": "https://cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+        "category": "POLICY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "Status",
+            "text": "SEC, DOJ, Commerce and multiple state probes cover Megaspeed, export controls and board decisions"
+          },
+          {
+            "label": "Who it hits",
+            "text": "Nvidia, over export-controlled chip deliveries in Taiwan involving an unidentified customer"
+          },
+          {
+            "label": "When",
+            "text": "Filed before the SEC's final deadline, after Nvidia cited \"material weaknesses\" in reporting safeguards"
+          }
+        ]
+      },
+      {
+        "headline": "AI attacks hit at least 17 US states' unemployment systems",
+        "detail": "Over six days, at least seven states took their portals offline after spikes in claims by deceased people and changes to claimants' details.",
+        "source_name": "The Guardian",
+        "source_url": "https://theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+        "category": "SECURITY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "AI attacks hit at least 17 states' unemployment systems over the last six days"
+          },
+          {
+            "label": "Who's affected",
+            "text": "At least seven states took their unemployment websites offline"
+          },
+          {
+            "label": "What was exposed",
+            "text": "Spikes in claims by deceased people and changes to claimants' details"
+          }
+        ]
+      },
+      {
+        "headline": "ChatGPT adds warnings and account pauses for violence risk",
+        "detail": "Chats showing persistent interest in violence can now trigger in-chat warnings, ended conversations or paused account access.",
+        "source_name": "OpenAI",
+        "source_url": "https://openai.com/index/violence-interventions-in-chatgpt",
+        "category": "POLICY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The rule",
+            "text": "Persistent, concerning interest in violence triggers warnings, ended chats or paused accounts"
+          },
+          {
+            "label": "Who it hits",
+            "text": "ChatGPT users whose conversations show a risk of violence to others"
+          },
+          {
+            "label": "Status",
+            "text": "Built with Moonshot; OpenAI says risky messages fell 43 percent in testing"
+          }
+        ]
+      },
+      {
+        "headline": "CIA reportedly shares China AI intel with US AI labs",
+        "detail": "Per The Washington Post, a new CIA unit shares top-secret findings on China's AI research with OpenAI, Anthropic and Google.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time",
+        "category": "POLICY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The rule",
+            "text": "Breaks a longstanding rule against sharing espionage findings with private companies"
+          },
+          {
+            "label": "Who it hits",
+            "text": "OpenAI, Anthropic and Google receive intelligence on China's AI research"
+          },
+          {
+            "label": "Status",
+            "text": "Reported by The Washington Post; a new unit was created for the effort"
+          }
+        ]
+      },
+      {
+        "headline": "Google's Gemini business agent now runs Claude and OpenAI models",
+        "detail": "Google is rolling out its Gemini agent to businesses worldwide and launching Minis, AI teammates with their own company email addresses.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates",
+        "category": "TOOLS",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What it does",
+            "text": "Gemini agent can use Anthropic's Claude and OpenAI models alongside Google's own"
+          },
+          {
+            "label": "Who it's for",
+            "text": "Businesses worldwide"
+          },
+          {
+            "label": "Also announced",
+            "text": "Minis, AI teammates with their own company email addresses"
+          }
+        ]
+      },
+      {
+        "headline": "OpenAI tests Dots agents that make phone calls for users",
+        "detail": "A small group is testing Dots agents placing outbound calls on users' behalf, with the agents disclosing that they are AI.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261209/p51",
+        "category": "TOOLS",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What it does",
+            "text": "Dots agents place outbound phone calls on users' behalf and disclose they're AI"
+          },
+          {
+            "label": "How to get it",
+            "text": "Being tested with a small group"
+          }
+        ]
+      },
+      {
+        "headline": "Unsealed texts detail alleged Nvidia chip smuggling to China",
+        "detail": "Texts show Alice Huang's alleged role; Megaspeed denies authorising Shuwei Shao, accused by the DOJ of diverting Nvidia tech, to act for it.",
+        "source_name": "Ars Technica",
+        "source_url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china",
+        "category": "NEWS",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Unsealed texts show Alice Huang's alleged role in smuggling Nvidia chips to China"
+          },
+          {
+            "label": "The claim",
+            "text": "DOJ accuses Shuwei Shao of working with Megaspeed to divert Nvidia technology to China"
+          },
+          {
+            "label": "Status",
+            "text": "Megaspeed says it never authorised Shao to act on its behalf in any capacity"
+          }
+        ]
+      },
+      {
+        "headline": "Broadcom AI chip revenue up 245% to $22.3B",
+        "detail": "Q4 revenue rose 97% YoY to $35.4B, beating estimates, and Broadcom forecast Q1 revenue above estimates.",
+        "source_name": "CNBC Tech",
+        "source_url": "https://cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+        "category": "BUSINESS",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "Why it matters",
+            "text": "AI chip revenue hit $22.3B vs. $21.3B est., amid an extended AI buildout selloff"
+          },
+          {
+            "label": "What changes",
+            "text": "Broadcom forecasts Q1 revenue above estimates"
+          }
+        ]
+      },
+      {
+        "headline": "OpenAI estimates water and energy per ChatGPT query",
+        "detail": "New research estimates energy, water and emissions per ChatGPT and Codex query; OpenAI still hasn't disclosed overall totals.",
+        "source_name": "OpenAI",
+        "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+        "category": "RESEARCH",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "The finding",
+            "text": "Estimates of energy, water and emissions used to answer ChatGPT and Codex queries"
+          },
+          {
+            "label": "Why it matters",
+            "text": "WIRED reports OpenAI power users are driving up water and energy use"
+          },
+          {
+            "label": "Caveat",
+            "text": "OpenAI still hasn't disclosed its overall water or energy use"
+          }
+        ]
+      }
+    ],
+    "caption": "Nvidia's delayed 10-Q reveals federal and state investigations, and AI-driven attacks knocked state benefit portals offline.\n\nLeads:\n- Nvidia discloses SEC, DOJ, Commerce and state probes, with possible material fines over export-controlled chips (CNBC Tech)\n- AI attacks hit at least 17 US states' unemployment systems; at least seven took portals offline (The Guardian)\n- ChatGPT adds warnings, ended chats and account pauses for violence risk, built with Moonshot (OpenAI)\n- CIA reportedly shares top-secret China AI intelligence with OpenAI, Anthropic and Google (The Decoder)\n- Google's Gemini business agent now uses Claude and OpenAI models, plus new Minis teammates (The Decoder)\n\nBriefs:\n- OpenAI tests Dots agents placing phone calls for users (Techmeme, via Bloomberg)\n- Unsealed texts detail alleged Nvidia chip smuggling; Megaspeed denies involvement (Ars Technica)\n- Broadcom AI chip revenue up 245% to $22.3B (CNBC Tech)\n- OpenAI publishes per-query water and energy estimates (OpenAI)\n\nExport controls had a busy day.",
+    "hashtags": [
+      "AI",
+      "ArtificialIntelligence",
+      "Nvidia",
+      "ExportControls",
+      "Cybersecurity",
+      "OpenAI",
+      "ChatGPT",
+      "GoogleGemini",
+      "Broadcom",
+      "AISafety",
+      "Semiconductors"
+    ],
+    "image_query": "computer chips",
+    "numbers": [
+      {
+        "figure": "17",
+        "what": "US states whose unemployment systems were hit by AI attacks, at least",
+        "source_name": "The Guardian"
+      },
+      {
+        "figure": "245%",
+        "what": "Rise in Broadcom's AI chip revenue",
+        "source_name": "CNBC Tech"
+      },
+      {
+        "figure": "43 percent",
+        "what": "Drop in risky messages OpenAI reports in testing of new safeguards",
+        "source_name": "OpenAI"
+      }
+    ],
+    "question": "How should AI chipmakers be held accountable on export controls?"
+  },
+  "clusters": [
+    {
+      "headline": "Nvidia discloses SEC, DOJ and Commerce probes in delayed 10-Q, and cuts Huang's salary to $1",
+      "member_ids": [
+        44,
+        45,
+        52,
+        71,
+        87,
+        88,
+        89,
+        51,
+        70,
+        117
+      ],
+      "primary_url": "https://cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+      "importance": 6,
+      "why_it_matters": "Nvidia's filing discloses government investigations and possible material fines tied to export-controlled chip deliveries, which bears on AI chip supply and export compliance.",
+      "previously": "14 Nov: Jensen Huang resigns as Nvidia CEO",
+      "sources": [
+        "Techmeme",
+        "TechCrunch",
+        "WIRED",
+        "CNBC Tech",
+        "Lemmy"
+      ],
+      "corroboration": 5
+    },
+    {
+      "headline": "AI attacks hit at least 17 US states' unemployment systems",
+      "member_ids": [
+        105
+      ],
+      "primary_url": "https://theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+      "importance": 7,
+      "why_it_matters": "AI-driven attacks have taken at least seven state unemployment portals offline, affecting benefit access for residents.",
+      "previously": "",
+      "sources": [
+        "The Guardian"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "OpenAI adds in-chat warnings, conversation endings and account pauses for violence-related harm",
+      "member_ids": [
+        2,
+        53,
+        72,
+        91
+      ],
+      "primary_url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "importance": 5,
+      "why_it_matters": "ChatGPT users showing persistent interest in violence will face new interventions, which OpenAI says cut risky messages by 43 percent in testing.",
+      "previously": "",
+      "sources": [
+        "OpenAI",
+        "Techmeme",
+        "The Verge",
+        "CNBC Tech"
+      ],
+      "corroboration": 4
+    },
+    {
+      "headline": "CIA reportedly shares top-secret China AI intelligence with private US AI companies",
+      "member_ids": [
+        100
+      ],
+      "primary_url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time",
+      "importance": 6,
+      "why_it_matters": "Per The Washington Post, a new unit shares espionage findings on China's AI research with OpenAI, Anthropic and Google, breaking a longstanding rule.",
+      "previously": "",
+      "sources": [
+        "The Decoder"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "OpenAI tests Dots agents placing outbound phone calls for users",
+      "member_ids": [
+        54
+      ],
+      "primary_url": "https://techmeme.com/261209/p51",
+      "importance": 5,
+      "why_it_matters": "In a small test, AI agents would place outbound calls on users' behalf and disclose that they are AI.",
+      "previously": "",
+      "sources": [
+        "Techmeme"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Google brings Claude and OpenAI models into its Gemini business agent, with new Minis AI teammates",
+      "member_ids": [
+        84
+      ],
+      "primary_url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates",
+      "importance": 5,
+      "why_it_matters": "Businesses worldwide can use Anthropic and OpenAI models inside Google's Gemini agent, which also gets Minis with their own email addresses.",
+      "previously": "",
+      "sources": [
+        "The Decoder"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Unsealed texts show Alice Huang's alleged role in smuggling Nvidia chips to China; Megaspeed denies involvement",
+      "member_ids": [
+        90,
+        103
+      ],
+      "primary_url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china",
+      "importance": 4,
+      "why_it_matters": "Court documents describe an alleged route for diverting Nvidia AI chips to China, and the company denies its role.",
+      "previously": "",
+      "sources": [
+        "SCMP Tech",
+        "Ars Technica"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "Broadcom reports AI chip revenue up 245% and forecasts above estimates",
+      "member_ids": [
+        48,
+        80
+      ],
+      "primary_url": "https://cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "importance": 4,
+      "why_it_matters": "Broadcom's AI chip revenue rose to $22.3B and its guidance topped estimates, signaling continued demand for AI chips.",
+      "previously": "",
+      "sources": [
+        "Techmeme",
+        "CNBC Tech"
+      ],
+      "corroboration": 2
+    }
+  ],
+  "card_path": "out/2026-12-10/card.jpg",
+  "slides": [
+    "out/2026-12-10/slides/01.jpg",
+    "out/2026-12-10/slides/02.jpg",
+    "out/2026-12-10/slides/03.jpg",
+    "out/2026-12-10/slides/04.jpg",
+    "out/2026-12-10/slides/05.jpg",
+    "out/2026-12-10/slides/06.jpg",
+    "out/2026-12-10/slides/07.jpg",
+    "out/2026-12-10/slides/08.jpg",
+    "out/2026-12-10/slides/09.jpg"
+  ],
+  "pdf_path": "out/2026-12-10/carousel.pdf",
+  "deck": {
+    "run_date": "2026-12-10",
+    "hook": "Nvidia under probe; AI attacks hit 17 states",
+    "subhook": "Plus ChatGPT violence safeguards, CIA intel sharing, Gemini agents",
+    "leads": [
+      {
+        "category": "POLICY",
+        "headline": "Nvidia 10-Q discloses SEC, DOJ and Commerce probes",
+        "detail": "Nvidia is reviewing deliveries of export-controlled chips in Taiwan tied to one unidentified customer and says fines \"could be material\".",
+        "source_name": "CNBC Tech",
+        "source_domain": "cnbc.com",
+        "facts": [
+          [
+            "Status",
+            "SEC, DOJ, Commerce and multiple state probes cover Megaspeed, export controls and board decisions"
+          ],
+          [
+            "Who it hits",
+            "Nvidia, over export-controlled chip deliveries in Taiwan involving an unidentified customer"
+          ],
+          [
+            "When",
+            "Filed before the SEC's final deadline, after Nvidia cited \"material weaknesses\" in reporting safeguards"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 4 outlets"
+        ],
+        "outlets": 4,
+        "also": [
+          "Techmeme",
+          "TechCrunch",
+          "WIRED"
+        ],
+        "previously": "14 Nov: Jensen Huang resigns as Nvidia CEO"
+      },
+      {
+        "category": "SECURITY",
+        "headline": "AI attacks hit at least 17 US states' unemployment systems",
+        "detail": "Over six days, at least seven states took their portals offline after spikes in claims by deceased people and changes to claimants' details.",
+        "source_name": "The Guardian",
+        "source_domain": "theguardian.com",
+        "facts": [
+          [
+            "What happened",
+            "AI attacks hit at least 17 states' unemployment systems over the last six days"
+          ],
+          [
+            "Who's affected",
+            "At least seven states took their unemployment websites offline"
+          ],
+          [
+            "What was exposed",
+            "Spikes in claims by deceased people and changes to claimants' details"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "POLICY",
+        "headline": "ChatGPT adds warnings and account pauses for violence risk",
+        "detail": "Chats showing persistent interest in violence can now trigger in-chat warnings, ended conversations or paused account access.",
+        "source_name": "OpenAI",
+        "source_domain": "openai.com",
+        "facts": [
+          [
+            "The rule",
+            "Persistent, concerning interest in violence triggers warnings, ended chats or paused accounts"
+          ],
+          [
+            "Who it hits",
+            "ChatGPT users whose conversations show a risk of violence to others"
+          ],
+          [
+            "Status",
+            "Built with Moonshot; OpenAI says risky messages fell 43 percent in testing"
+          ]
+        ],
+        "badge": [
+          "confirmed",
+          "Confirmed · OpenAI"
+        ],
+        "outlets": 4,
+        "also": [
+          "Techmeme",
+          "The Verge",
+          "CNBC Tech"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "POLICY",
+        "headline": "CIA reportedly shares China AI intel with US AI labs",
+        "detail": "Per The Washington Post, a new CIA unit shares top-secret findings on China's AI research with OpenAI, Anthropic and Google.",
+        "source_name": "The Decoder",
+        "source_domain": "the-decoder.com",
+        "facts": [
+          [
+            "The rule",
+            "Breaks a longstanding rule against sharing espionage findings with private companies"
+          ],
+          [
+            "Who it hits",
+            "OpenAI, Anthropic and Google receive intelligence on China's AI research"
+          ],
+          [
+            "Status",
+            "Reported by The Washington Post; a new unit was created for the effort"
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "TOOLS",
+        "headline": "Google's Gemini business agent now runs Claude and OpenAI models",
+        "detail": "Google is rolling out its Gemini agent to businesses worldwide and launching Minis, AI teammates with their own company email addresses.",
+        "source_name": "The Decoder",
+        "source_domain": "the-decoder.com",
+        "facts": [
+          [
+            "What it does",
+            "Gemini agent can use Anthropic's Claude and OpenAI models alongside Google's own"
+          ],
+          [
+            "Who it's for",
+            "Businesses worldwide"
+          ],
+          [
+            "Also announced",
+            "Minis, AI teammates with their own company email addresses"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      }
+    ],
+    "briefs": [
+      {
+        "category": "TOOLS",
+        "headline": "OpenAI tests Dots agents that make phone calls for users",
+        "detail": "A small group is testing Dots agents placing outbound calls on users' behalf, with the agents disclosing that they are AI.",
+        "source_name": "Techmeme",
+        "source_domain": "techmeme.com",
+        "facts": [
+          [
+            "What it does",
+            "Dots agents place outbound phone calls on users' behalf and disclose they're AI"
+          ],
+          [
+            "How to get it",
+            "Being tested with a small group"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "NEWS",
+        "headline": "Unsealed texts detail alleged Nvidia chip smuggling to China",
+        "detail": "Texts show Alice Huang's alleged role; Megaspeed denies authorising Shuwei Shao, accused by the DOJ of diverting Nvidia tech, to act for it.",
+        "source_name": "Ars Technica",
+        "source_domain": "arstechnica.com",
+        "facts": [
+          [
+            "What happened",
+            "Unsealed texts show Alice Huang's alleged role in smuggling Nvidia chips to China"
+          ],
+          [
+            "The claim",
+            "DOJ accuses Shuwei Shao of working with Megaspeed to divert Nvidia technology to China"
+          ],
+          [
+            "Status",
+            "Megaspeed says it never authorised Shao to act on its behalf in any capacity"
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 2,
+        "also": [
+          "SCMP Tech"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "BUSINESS",
+        "headline": "Broadcom AI chip revenue up 245% to $22.3B",
+        "detail": "Q4 revenue rose 97% YoY to $35.4B, beating estimates, and Broadcom forecast Q1 revenue above estimates.",
+        "source_name": "CNBC Tech",
+        "source_domain": "cnbc.com",
+        "facts": [
+          [
+            "Why it matters",
+            "AI chip revenue hit $22.3B vs. $21.3B est., amid an extended AI buildout selloff"
+          ],
+          [
+            "What changes",
+            "Broadcom forecasts Q1 revenue above estimates"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 2 outlets"
+        ],
+        "outlets": 2,
+        "also": [
+          "Techmeme"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "RESEARCH",
+        "headline": "OpenAI estimates water and energy per ChatGPT query",
+        "detail": "New research estimates energy, water and emissions per ChatGPT and Codex query; OpenAI still hasn't disclosed overall totals.",
+        "source_name": "OpenAI",
+        "source_domain": "openai.com",
+        "facts": [
+          [
+            "The finding",
+            "Estimates of energy, water and emissions used to answer ChatGPT and Codex queries"
+          ],
+          [
+            "Why it matters",
+            "WIRED reports OpenAI power users are driving up water and energy use"
+          ],
+          [
+            "Caveat",
+            "OpenAI still hasn't disclosed its overall water or energy use"
+          ]
+        ],
+        "badge": [
+          "confirmed",
+          "Confirmed · OpenAI"
+        ],
+        "outlets": 2,
+        "also": [
+          "WIRED"
+        ],
+        "previously": ""
+      }
+    ],
+    "numbers": [
+      [
+        "17",
+        "US states whose unemployment systems were hit by AI attacks, at least",
+        "The Guardian"
+      ],
+      [
+        "245%",
+        "Rise in Broadcom's AI chip revenue",
+        "CNBC Tech"
+      ],
+      [
+        "43 percent",
+        "Drop in risky messages OpenAI reports in testing of new safeguards",
+        "OpenAI"
+      ]
+    ],
+    "question": "How should AI chipmakers be held accountable on export controls?",
+    "sources": [
+      [
+        "CNBC Tech",
+        "cnbc.com"
+      ],
+      [
+        "The Guardian",
+        "theguardian.com"
+      ],
+      [
+        "OpenAI",
+        "openai.com"
+      ],
+      [
+        "The Decoder",
+        "the-decoder.com"
+      ],
+      [
+        "Techmeme",
+        "techmeme.com"
+      ],
+      [
+        "Ars Technica",
+        "arstechnica.com"
+      ]
+    ],
+    "image_query": "computer chips"
+  },
+  "candidate_count": 119,
+  "unsupported_terms": [
+    "AI-driven",
+    "Briefs",
+    "Chats",
+    "Leads"
+  ]
+}
