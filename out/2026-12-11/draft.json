@@ -1,0 +1,699 @@
+{
+  "date": "2026-12-11",
+  "post": {
+    "hook": "Nvidia's answer to chip smuggling",
+    "subhook": "Plus Claude Duet drops its waitlist and DeepSeek weighs an IPO",
+    "stories": [
+      {
+        "headline": "Nvidia to keep ownership of cloud systems to curb chip diversion",
+        "detail": "In remarks for a closed-door House Intelligence hearing, Jensen Huang outlined a new compliance policy for regional cloud providers.",
+        "source_name": "The Verge",
+        "source_url": "https://theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+        "category": "POLICY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The rule",
+            "text": "Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers"
+          },
+          {
+            "label": "Who it hits",
+            "text": "Regional cloud providers that receive Nvidia systems"
+          },
+          {
+            "label": "Status",
+            "text": "Huang's third time testifying in Congress this month; some committee members were angered"
+          }
+        ]
+      },
+      {
+        "headline": "Anthropic's Claude Duet leaves preview in 150+ countries",
+        "detail": "Anthropic's AI agent for work is out of research preview and available in more than 150 countries with no waitlist.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com",
+        "category": "TOOLS",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What it does",
+            "text": "Claude Duet is Anthropic's AI agent for work"
+          },
+          {
+            "label": "How to get it",
+            "text": "Available in more than 150 countries, no waitlist"
+          },
+          {
+            "label": "Also announced",
+            "text": "The app has left research preview"
+          }
+        ]
+      },
+      {
+        "headline": "DeepSeek reportedly weighs Shanghai IPO at $250B valuation",
+        "detail": "Reuters sources say DeepSeek is weighing a $250 billion valuation, with a filing by early February; the plans are not confirmed.",
+        "source_name": "Reuters",
+        "source_url": "https://www.reuters.com",
+        "category": "BUSINESS",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The deal",
+            "text": "DeepSeek weighs a Shanghai IPO at a $250 billion valuation, sources say"
+          },
+          {
+            "label": "What changes",
+            "text": "Filing reportedly by early February, on China's STAR Market per 36kr"
+          },
+          {
+            "label": "Why it matters",
+            "text": "Would make DeepSeek a major public AI company; plans are reported, not confirmed"
+          }
+        ]
+      },
+      {
+        "headline": "Meta's Muse agent gains users and privacy scrutiny",
+        "detail": "Meta's personal AI agent launched in Hong Kong as reviewers and experts question how much personal data users hand over.",
+        "source_name": "SCMP Tech",
+        "source_url": "https://scmp.com/tech/big-tech/article/3377622/day-metas-muse-personal-ai-agent-has-promise-privacy-price",
+        "category": "NEWS",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Muse, Meta's personal AI agent, launched in Hong Kong on Thursday"
+          },
+          {
+            "label": "The claim",
+            "text": "Numbers shared by an investor put Muse at ~30M MAU with 32% D14 retention"
+          },
+          {
+            "label": "Why it matters",
+            "text": "Experts warn of privacy risks and changing cybercrime threats"
+          }
+        ]
+      },
+      {
+        "headline": "New Mexico sues Musk and xAI over Grok-generated abuse material",
+        "detail": "A state lawsuit alleges Grok produced child sexual abuse material, raising questions about generative AI liability.",
+        "source_name": "Focus on the Family",
+        "source_url": "https://dailycitizen.focusonthefamily.com",
+        "category": "POLICY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "Who it hits",
+            "text": "Elon Musk and xAI, maker of Grok"
+          },
+          {
+            "label": "Status",
+            "text": "Allegations made in a lawsuit filed by New Mexico"
+          }
+        ]
+      },
+      {
+        "headline": "Chip export control bills stall in the House",
+        "detail": "Bills to block Nvidia and AMD AI chip sales to China are stuck as Congress struggles to pass the defense bill.",
+        "source_name": "CNBC Tech",
+        "source_url": "https://cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+        "category": "POLICY",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "The rule",
+            "text": "Bills would block AI chips from Nvidia and AMD being sold to China"
+          },
+          {
+            "label": "Status",
+            "text": "Stuck after the House failed to advance the defense authorization measure"
+          }
+        ]
+      },
+      {
+        "headline": "Alibaba's Qwen-SVG puts images, video and audio in one code format",
+        "detail": "Alibaba's Qwen-SVG represents images, video, text and audio in a single code format.",
+        "source_name": "MLQ.ai",
+        "source_url": "https://mlq.ai",
+        "category": "MODEL",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What's new",
+            "text": "Unifies images, video, text and audio in a single code file"
+          }
+        ]
+      },
+      {
+        "headline": "Virginia governor unveils AI regulation and safety package",
+        "detail": "Gov. Abigail Spanberger announced AI regulation and safety proposals for Virginia.",
+        "source_name": "C-SPAN",
+        "source_url": "https://www.c-span.org",
+        "category": "POLICY",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "The rule",
+            "text": "A legislation package on AI regulation and safety"
+          },
+          {
+            "label": "Status",
+            "text": "Proposals announced by Gov. Abigail Spanberger"
+          }
+        ]
+      },
+      {
+        "headline": "Gemini in Chrome can now apply saved skills automatically",
+        "detail": "Chrome can now apply saved skills automatically, and users can create skills by chatting with Gemini.",
+        "source_name": "Gemini",
+        "source_url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update",
+        "category": "TOOLS",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What it does",
+            "text": "Chrome can automatically apply saved Gemini skills"
+          },
+          {
+            "label": "Also announced",
+            "text": "Create a skill by chatting with Gemini and add reference files to instructions"
+          }
+        ]
+      }
+    ],
+    "caption": "Nvidia says it will keep ownership of the systems it supplies to regional cloud providers to curb chip diversion. Today's AI news:\n\n- Jensen Huang outlines Nvidia's anti-smuggling policy to the House Intelligence Committee (The Verge)\n- Anthropic's Claude Duet leaves research preview in more than 150 countries, no waitlist (The Decoder)\n- DeepSeek reportedly weighs a Shanghai IPO at a $250 billion valuation (Reuters)\n- Meta's Muse personal agent draws users and privacy scrutiny (SCMP Tech)\n- New Mexico sues Musk and xAI over alleged abuse material generated by Grok (Focus on the Family)\n- Chip export control bills stall in the House (CNBC Tech)\n- Alibaba's Qwen-SVG puts images, video, text and audio in one code format (MLQ.ai)\n- Virginia Gov. Spanberger announces an AI regulation and safety package (C-SPAN)\n- Gemini in Chrome can now apply saved skills automatically (Gemini)\n\nChips and regulators set the pace today.",
+    "hashtags": [
+      "AI",
+      "Nvidia",
+      "ExportControls",
+      "Anthropic",
+      "Claude",
+      "DeepSeek",
+      "Meta",
+      "AIPolicy",
+      "GenerativeAI",
+      "Gemini"
+    ],
+    "image_query": "computer chips",
+    "numbers": [
+      {
+        "figure": "$250 billion",
+        "what": "Valuation DeepSeek is reportedly weighing for its IPO",
+        "source_name": "Reuters"
+      },
+      {
+        "figure": "150",
+        "what": "More than this many countries get Claude Duet with no waitlist",
+        "source_name": "The Decoder"
+      },
+      {
+        "figure": "~30M",
+        "what": "Monthly active users for Meta's Muse, per numbers shared by an investor",
+        "source_name": "SCMP Tech"
+      }
+    ],
+    "question": "Should chipmakers keep ownership of the hardware they supply to curb diversion?"
+  },
+  "clusters": [
+    {
+      "headline": "Jensen Huang testifies to Congress and says Nvidia will retain ownership of cloud systems to curb chip diversion",
+      "member_ids": [
+        109,
+        117,
+        154,
+        159
+      ],
+      "primary_url": "https://theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "importance": 6,
+      "why_it_matters": "Nvidia's new compliance policy for regional cloud providers could change how AI chips are supplied and monitored.",
+      "previously": "13 Nov: Congress asks Huang to testify on Nvidia's China dealings",
+      "sources": [
+        "TechCrunch",
+        "The Verge",
+        "WIRED",
+        "SCMP Tech"
+      ],
+      "corroboration": 4
+    },
+    {
+      "headline": "Anthropic launches Claude Duet in over 150 countries without a waitlist",
+      "member_ids": [
+        9,
+        10,
+        13,
+        14
+      ],
+      "primary_url": "https://the-decoder.com",
+      "importance": 6,
+      "why_it_matters": "Claude Duet is now broadly available with no waitlist, so users in many countries can use the work agent directly.",
+      "previously": "",
+      "sources": [
+        "The Defiant",
+        "The Decoder",
+        "TestingCatalog AI News",
+        "SiliconANGLE"
+      ],
+      "corroboration": 4
+    },
+    {
+      "headline": "DeepSeek reportedly plans a Shanghai IPO at a $250B valuation",
+      "member_ids": [
+        24,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "primary_url": "https://www.reuters.com",
+      "importance": 5,
+      "why_it_matters": "A listing at this valuation would make DeepSeek a major public AI company, though the plans are still reported rather than confirmed.",
+      "previously": "",
+      "sources": [
+        "South China Morning Post",
+        "Bloomberg",
+        "eu.36kr.com",
+        "Fast Company",
+        "CTech",
+        "Reuters"
+      ],
+      "corroboration": 6
+    },
+    {
+      "headline": "Meta's Muse personal agent draws strong adoption and new privacy scrutiny",
+      "member_ids": [
+        60,
+        135,
+        133
+      ],
+      "primary_url": "https://scmp.com/tech/big-tech/article/3377622/day-metas-muse-personal-ai-agent-has-promise-privacy-price",
+      "importance": 5,
+      "why_it_matters": "Muse is reaching a large user base while raising questions about how much personal data people hand to an AI agent.",
+      "previously": "",
+      "sources": [
+        "Digital Journal",
+        "SCMP Tech",
+        "Latent Space"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "New Mexico sues Musk and xAI over alleged child sexual abuse material generated by Grok",
+      "member_ids": [
+        61
+      ],
+      "primary_url": "https://dailycitizen.focusonthefamily.com",
+      "importance": 5,
+      "why_it_matters": "A state lawsuit alleges serious harm from a deployed AI model, which may affect how generative AI providers face liability.",
+      "previously": "",
+      "sources": [
+        "Focus on the Family"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Chip export control bills stall as House fails to advance defense authorization measure",
+      "member_ids": [
+        144
+      ],
+      "primary_url": "https://cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+      "importance": 5,
+      "why_it_matters": "Bills to block AI chip sales to China remain stuck, so the export rules stay unchanged for now.",
+      "previously": "16 Nov: Congress moves to tighten AI chip export rules",
+      "sources": [
+        "CNBC Tech"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Alibaba's Qwen-SVG unifies images, video, text and audio in one code format",
+      "member_ids": [
+        21,
+        22,
+        36
+      ],
+      "primary_url": "https://mlq.ai",
+      "importance": 4,
+      "why_it_matters": "Alibaba's model handles several media types in a single code format, which is a new approach to generative media.",
+      "previously": "",
+      "sources": [
+        "BigGo Finance",
+        "MLQ.ai",
+        "OrcaRouter"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "Gov. Spanberger announces AI regulation and safety package in Virginia",
+      "member_ids": [
+        52,
+        53,
+        54
+      ],
+      "primary_url": "https://www.c-span.org",
+      "importance": 4,
+      "why_it_matters": "Virginia is proposing state-level AI rules, which could set a precedent for other states.",
+      "previously": "",
+      "sources": [
+        "C-SPAN",
+        "WSLS",
+        "WDBJ7"
+      ],
+      "corroboration": 3
+    }
+  ],
+  "card_path": "out/2026-12-11/card.jpg",
+  "slides": [
+    "out/2026-12-11/slides/01.jpg",
+    "out/2026-12-11/slides/02.jpg",
+    "out/2026-12-11/slides/03.jpg",
+    "out/2026-12-11/slides/04.jpg",
+    "out/2026-12-11/slides/05.jpg",
+    "out/2026-12-11/slides/06.jpg",
+    "out/2026-12-11/slides/07.jpg",
+    "out/2026-12-11/slides/08.jpg",
+    "out/2026-12-11/slides/09.jpg"
+  ],
+  "pdf_path": "out/2026-12-11/carousel.pdf",
+  "deck": {
+    "run_date": "2026-12-11",
+    "hook": "Nvidia's answer to chip smuggling",
+    "subhook": "Plus Claude Duet drops its waitlist and DeepSeek weighs an IPO",
+    "leads": [
+      {
+        "category": "POLICY",
+        "headline": "Nvidia to keep ownership of cloud systems to curb chip diversion",
+        "detail": "In remarks for a closed-door House Intelligence hearing, Jensen Huang outlined a new compliance policy for regional cloud providers.",
+        "source_name": "The Verge",
+        "source_domain": "theverge.com",
+        "facts": [
+          [
+            "The rule",
+            "Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers"
+          ],
+          [
+            "Who it hits",
+            "Regional cloud providers that receive Nvidia systems"
+          ],
+          [
+            "Status",
+            "Huang's third time testifying in Congress this month; some committee members were angered"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 4 outlets"
+        ],
+        "outlets": 4,
+        "also": [
+          "TechCrunch",
+          "WIRED",
+          "SCMP Tech"
+        ],
+        "previously": "13 Nov: Congress asks Huang to testify on Nvidia's China dealings"
+      },
+      {
+        "category": "TOOLS",
+        "headline": "Anthropic's Claude Duet leaves preview in 150+ countries",
+        "detail": "Anthropic's AI agent for work is out of research preview and available in more than 150 countries with no waitlist.",
+        "source_name": "The Decoder",
+        "source_domain": "the-decoder.com",
+        "facts": [
+          [
+            "What it does",
+            "Claude Duet is Anthropic's AI agent for work"
+          ],
+          [
+            "How to get it",
+            "Available in more than 150 countries, no waitlist"
+          ],
+          [
+            "Also announced",
+            "The app has left research preview"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 4 outlets"
+        ],
+        "outlets": 4,
+        "also": [
+          "The Defiant",
+          "TestingCatalog AI News",
+          "SiliconANGLE"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "BUSINESS",
+        "headline": "DeepSeek reportedly weighs Shanghai IPO at $250B valuation",
+        "detail": "Reuters sources say DeepSeek is weighing a $250 billion valuation, with a filing by early February; the plans are not confirmed.",
+        "source_name": "Reuters",
+        "source_domain": "reuters.com",
+        "facts": [
+          [
+            "The deal",
+            "DeepSeek weighs a Shanghai IPO at a $250 billion valuation, sources say"
+          ],
+          [
+            "What changes",
+            "Filing reportedly by early February, on China's STAR Market per 36kr"
+          ],
+          [
+            "Why it matters",
+            "Would make DeepSeek a major public AI company; plans are reported, not confirmed"
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 6,
+        "also": [
+          "South China Morning Post",
+          "Bloomberg",
+          "eu.36kr.com"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "NEWS",
+        "headline": "Meta's Muse agent gains users and privacy scrutiny",
+        "detail": "Meta's personal AI agent launched in Hong Kong as reviewers and experts question how much personal data users hand over.",
+        "source_name": "SCMP Tech",
+        "source_domain": "scmp.com",
+        "facts": [
+          [
+            "What happened",
+            "Muse, Meta's personal AI agent, launched in Hong Kong on Thursday"
+          ],
+          [
+            "The claim",
+            "Numbers shared by an investor put Muse at ~30M MAU with 32% D14 retention"
+          ],
+          [
+            "Why it matters",
+            "Experts warn of privacy risks and changing cybercrime threats"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 3 outlets"
+        ],
+        "outlets": 3,
+        "also": [
+          "Digital Journal",
+          "Latent Space"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "POLICY",
+        "headline": "New Mexico sues Musk and xAI over Grok-generated abuse material",
+        "detail": "A state lawsuit alleges Grok produced child sexual abuse material, raising questions about generative AI liability.",
+        "source_name": "Focus on the Family",
+        "source_domain": "dailycitizen.focusonthefamily.com",
+        "facts": [
+          [
+            "Who it hits",
+            "Elon Musk and xAI, maker of Grok"
+          ],
+          [
+            "Status",
+            "Allegations made in a lawsuit filed by New Mexico"
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      }
+    ],
+    "briefs": [
+      {
+        "category": "POLICY",
+        "headline": "Chip export control bills stall in the House",
+        "detail": "Bills to block Nvidia and AMD AI chip sales to China are stuck as Congress struggles to pass the defense bill.",
+        "source_name": "CNBC Tech",
+        "source_domain": "cnbc.com",
+        "facts": [
+          [
+            "The rule",
+            "Bills would block AI chips from Nvidia and AMD being sold to China"
+          ],
+          [
+            "Status",
+            "Stuck after the House failed to advance the defense authorization measure"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": "16 Nov: Congress moves to tighten AI chip export rules"
+      },
+      {
+        "category": "MODEL",
+        "headline": "Alibaba's Qwen-SVG puts images, video and audio in one code format",
+        "detail": "Alibaba's Qwen-SVG represents images, video, text and audio in a single code format.",
+        "source_name": "MLQ.ai",
+        "source_domain": "mlq.ai",
+        "facts": [
+          [
+            "What's new",
+            "Unifies images, video, text and audio in a single code file"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 3 outlets"
+        ],
+        "outlets": 3,
+        "also": [
+          "BigGo Finance",
+          "OrcaRouter"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "POLICY",
+        "headline": "Virginia governor unveils AI regulation and safety package",
+        "detail": "Gov. Abigail Spanberger announced AI regulation and safety proposals for Virginia.",
+        "source_name": "C-SPAN",
+        "source_domain": "c-span.org",
+        "facts": [
+          [
+            "The rule",
+            "A legislation package on AI regulation and safety"
+          ],
+          [
+            "Status",
+            "Proposals announced by Gov. Abigail Spanberger"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 3 outlets"
+        ],
+        "outlets": 3,
+        "also": [
+          "WSLS",
+          "WDBJ7"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "TOOLS",
+        "headline": "Gemini in Chrome can now apply saved skills automatically",
+        "detail": "Chrome can now apply saved skills automatically, and users can create skills by chatting with Gemini.",
+        "source_name": "Gemini",
+        "source_domain": "blog.google",
+        "facts": [
+          [
+            "What it does",
+            "Chrome can automatically apply saved Gemini skills"
+          ],
+          [
+            "Also announced",
+            "Create a skill by chatting with Gemini and add reference files to instructions"
+          ]
+        ],
+        "badge": [
+          "confirmed",
+          "Confirmed · Gemini"
+        ],
+        "outlets": 2,
+        "also": [
+          "TechCrunch"
+        ],
+        "previously": ""
+      }
+    ],
+    "numbers": [
+      [
+        "$250 billion",
+        "Valuation DeepSeek is reportedly weighing for its IPO",
+        "Reuters"
+      ],
+      [
+        "150",
+        "More than this many countries get Claude Duet with no waitlist",
+        "The Decoder"
+      ],
+      [
+        "~30M",
+        "Monthly active users for Meta's Muse, per numbers shared by an investor",
+        "SCMP Tech"
+      ]
+    ],
+    "question": "Should chipmakers keep ownership of the hardware they supply to curb diversion?",
+    "sources": [
+      [
+        "The Verge",
+        "theverge.com"
+      ],
+      [
+        "The Decoder",
+        "the-decoder.com"
+      ],
+      [
+        "Reuters",
+        "reuters.com"
+      ],
+      [
+        "SCMP Tech",
+        "scmp.com"
+      ],
+      [
+        "Focus on the Family",
+        "dailycitizen.focusonthefamily.com"
+      ],
+      [
+        "CNBC Tech",
+        "cnbc.com"
+      ],
+      [
+        "MLQ.ai",
+        "mlq.ai"
+      ],
+      [
+        "C-SPAN",
+        "c-span.org"
+      ],
+      [
+        "Gemini",
+        "blog.google"
+      ]
+    ],
+    "image_query": "computer chips"
+  },
+  "candidate_count": 206,
+  "unsupported_terms": [
+    "Allegations",
+    "Grok-generated",
+    "Monthly"
+  ]
+}
