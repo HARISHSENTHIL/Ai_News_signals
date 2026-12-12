@@ -1,0 +1,696 @@
+{
+  "date": "2026-12-12",
+  "post": {
+    "hook": "GPT-6.3 Astra lands with native audio, video",
+    "subhook": "Claude Duet opens up; Maryland declares cyber emergency",
+    "stories": [
+      {
+        "headline": "OpenAI releases GPT-6.3 Astra, its new flagship",
+        "detail": "The model processes audio and video directly, adds a day-long persistent mode, and is on OpenRouter as a batch model.",
+        "source_name": "OpenAI",
+        "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "category": "MODEL",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What's new",
+            "text": "Processes audio and video directly and adds a day-long persistent mode"
+          },
+          {
+            "label": "Claimed performance",
+            "text": "Self-reported: beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1"
+          },
+          {
+            "label": "Price",
+            "text": "$4.00 per million input tokens as a batch model on OpenRouter; 1,050,000-token context"
+          }
+        ]
+      },
+      {
+        "headline": "Claude Duet drops its waitlist in 150+ countries",
+        "detail": "Anthropic's proactive work agent is now open without a waitlist, though the EEA, UK and Switzerland are still excluded.",
+        "source_name": "Claude blog",
+        "source_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+        "category": "TOOLS",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What it does",
+            "text": "A proactive AI work agent from Anthropic"
+          },
+          {
+            "label": "Who it's for",
+            "text": "Users in more than 150 countries; EEA, UK and Switzerland still excluded"
+          },
+          {
+            "label": "How to get it",
+            "text": "No waitlist; it ships as a separate app, which some users dislike"
+          }
+        ]
+      },
+      {
+        "headline": "Anthropic: internal Model 7 crossed its AI research warning line",
+        "detail": "Anthropic moved its automated AI research risk to uncertain and is delaying pretraining for its next flagship model.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold",
+        "category": "RESEARCH",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The finding",
+            "text": "Anthropic says Model 7's progress confirms AI research crossed its warning threshold"
+          },
+          {
+            "label": "Why it matters",
+            "text": "Anthropic is delaying pretraining for its next flagship model"
+          },
+          {
+            "label": "Caveat",
+            "text": "Anthropic says defenses still fall short against well-equipped attackers"
+          }
+        ]
+      },
+      {
+        "headline": "Maryland declares emergency over AI-driven cyberattacks",
+        "detail": "Governor Wes Moore acted after attacks took the state's unemployment portal offline; at least 25 states are reportedly affected.",
+        "source_name": "The Guardian",
+        "source_url": "https://theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+        "category": "SECURITY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Gov. Wes Moore declared an emergency over a \"coordinated, AI driven\" cyberattack"
+          },
+          {
+            "label": "Who's affected",
+            "text": "The number of affected states grew to at least 25, per the New York Times"
+          },
+          {
+            "label": "Status",
+            "text": "Maryland shut down its unemployment insurance portal"
+          }
+        ]
+      },
+      {
+        "headline": "Nvidia will lease, not sell, Vera Rubin systems",
+        "detail": "Regional cloud providers will lease the next-generation AI systems rather than own them, a bid to stop chips being diverted to China.",
+        "source_name": "SCMP Tech",
+        "source_url": "https://scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+        "category": "BUSINESS",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The deal",
+            "text": "Nvidia will effectively lease Vera Rubin AI systems to regional cloud providers"
+          },
+          {
+            "label": "Why it matters",
+            "text": "Aims to stop advanced chips from being diverted to China"
+          },
+          {
+            "label": "What changes",
+            "text": "Cloud providers lease the systems rather than own them"
+          }
+        ]
+      },
+      {
+        "headline": "EU reportedly prepares AI Act cases against OpenAI, Anthropic",
+        "detail": "Bloomberg reports the EU is preparing formal AI Act proceedings against two frontier labs, which would be a first enforcement step.",
+        "source_name": "ActuIA",
+        "source_url": "https://www.actuia.com",
+        "category": "POLICY",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "Who it hits",
+            "text": "OpenAI and Anthropic"
+          },
+          {
+            "label": "Status",
+            "text": "Proceedings reportedly being prepared, per Bloomberg"
+          }
+        ]
+      },
+      {
+        "headline": "Lawmakers grill Jensen Huang on China chip compliance",
+        "detail": "House members questioned whether Nvidia's chips comply with US export controls after Huang's testimony.",
+        "source_name": "CNBC Tech",
+        "source_url": "https://cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
+        "category": "POLICY",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "Who it hits",
+            "text": "Nvidia and CEO Jensen Huang"
+          },
+          {
+            "label": "Status",
+            "text": "Rep. Josh Gottheimer raised concerns about compliance with US export controls"
+          }
+        ]
+      },
+      {
+        "headline": "US KYC proposal for open models draws Chinese pushback",
+        "detail": "A proposed real-name verification rule for downloading Chinese open-weight models in the US is drawing opposition from Chinese labs.",
+        "source_name": "SCMP Tech",
+        "source_url": "https://scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
+        "category": "POLICY",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "The rule",
+            "text": "Real-name KYC verification to download or access Chinese open-weight models in the US"
+          },
+          {
+            "label": "Status",
+            "text": "Proposed; leading figures in China's AI industry oppose it"
+          }
+        ]
+      },
+      {
+        "headline": "Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+        "detail": "Mozilla reported 146 Firefox bugs in about three weeks of testing, with engineers reviewing fixes before they reach users.",
+        "source_name": "OpenAI",
+        "source_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+        "category": "SECURITY",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Mozilla found 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber"
+          },
+          {
+            "label": "Status",
+            "text": "Browser engineers assess findings and review fixes before they reach users"
+          }
+        ]
+      }
+    ],
+    "caption": "OpenAI shipped a new flagship today, and a US state declared an emergency over AI-driven cyberattacks.\n\nLeads:\n- GPT-6.3 Astra processes audio and video natively and adds a day-long persistent mode; batch access on OpenRouter (OpenAI)\n- Claude Duet drops its waitlist in 150+ countries, with the EEA, UK and Switzerland still excluded (Claude blog)\n- Anthropic says internal Model 7 crossed its automated AI research warning threshold and is delaying pretraining (The Decoder)\n- Maryland declares a state of emergency as cyberattacks hit state systems; at least 25 states reportedly affected (The Guardian)\n- Nvidia will lease, not sell, Vera Rubin systems to curb diversion to China (SCMP Tech)\n\nBriefs:\n- EU reportedly prepares AI Act proceedings against OpenAI and Anthropic (ActuIA)\n- Lawmakers question Nvidia's export-control compliance after Huang's testimony (CNBC Tech)\n- US KYC proposal for Chinese open-weight models draws pushback from China's AI sector (SCMP Tech)\n- Mozilla found 146 Firefox bugs with GPT-6 Cyber (OpenAI)\n\nA heavy day on both capability and risk.",
+    "hashtags": [
+      "AI",
+      "OpenAI",
+      "GPT",
+      "Anthropic",
+      "Claude",
+      "Cybersecurity",
+      "Nvidia",
+      "AIPolicy",
+      "AIAct",
+      "MachineLearning",
+      "OpenSource"
+    ],
+    "image_query": "audio waveform screen",
+    "numbers": [
+      {
+        "figure": "146",
+        "what": "Firefox bugs Mozilla found with GPT-6 Cyber in about three weeks",
+        "source_name": "OpenAI"
+      },
+      {
+        "figure": "25",
+        "what": "US states reportedly affected by the cyberattacks, at least",
+        "source_name": "The Guardian"
+      },
+      {
+        "figure": "150",
+        "what": "Countries, more than, where Claude Duet is now open without a waitlist",
+        "source_name": "Claude blog"
+      }
+    ],
+    "question": "Would native audio and video input change how you build with OpenAI's models?"
+  },
+  "clusters": [
+    {
+      "headline": "OpenAI releases GPT-6.3 Astra with native audio and video processing",
+      "member_ids": [
+        1,
+        73,
+        98,
+        132,
+        133,
+        38,
+        48
+      ],
+      "primary_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "importance": 8,
+      "why_it_matters": "OpenAI's new flagship processes audio and video directly and adds a day-long persistent mode, and is available on OpenRouter as a batch model at $4.00 per million input tokens.",
+      "previously": "18 Nov: OpenAI launches GPT-6.2 Astra and Sol",
+      "sources": [
+        "OpenAI",
+        "Simon Willison",
+        "The Verge",
+        "CNBC Tech",
+        "The Decoder",
+        "OrcaRouter",
+        "OpenRouter"
+      ],
+      "corroboration": 7
+    },
+    {
+      "headline": "Anthropic's Claude Duet leaves waitlist and launches in more than 150 countries",
+      "member_ids": [
+        4,
+        6,
+        7,
+        8,
+        28,
+        111
+      ],
+      "primary_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "importance": 7,
+      "why_it_matters": "The proactive work agent is now open to users in more than 150 countries without a waitlist, though the EEA, UK and Switzerland are still excluded.",
+      "previously": "",
+      "sources": [
+        "www.trendingtopics.eu",
+        "TechRadar",
+        "The Rundown AI",
+        "Dataconomy",
+        "Claude blog",
+        "The Decoder"
+      ],
+      "corroboration": 6
+    },
+    {
+      "headline": "Anthropic says internal Model 7 crossed its warning threshold for automated AI research",
+      "member_ids": [
+        10,
+        112
+      ],
+      "primary_url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold",
+      "importance": 7,
+      "why_it_matters": "Anthropic is delaying pretraining for its next flagship model after its risk assessment for automated AI research moved to uncertain.",
+      "previously": "",
+      "sources": [
+        "VentureBeat",
+        "The Decoder"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "Maryland declares state of emergency over AI-driven cyberattacks on state systems",
+      "member_ids": [
+        75,
+        151
+      ],
+      "primary_url": "https://theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+      "importance": 7,
+      "why_it_matters": "Maryland's governor declared an emergency after attacks took its unemployment portal offline, and the number of affected states reportedly grew to at least 25.",
+      "previously": "",
+      "sources": [
+        "Techmeme",
+        "The Guardian"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "Nvidia to lease, not sell, Vera Rubin AI systems to curb chip diversion to China",
+      "member_ids": [
+        129
+      ],
+      "primary_url": "https://scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+      "importance": 6,
+      "why_it_matters": "Cloud providers will lease Vera Rubin systems rather than own them, a change in how the next-generation chips reach customers and a bid to block diversion to China.",
+      "previously": "",
+      "sources": [
+        "SCMP Tech"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "EU reportedly prepares AI Act proceedings against OpenAI and Anthropic",
+      "member_ids": [
+        36
+      ],
+      "primary_url": "https://www.actuia.com",
+      "importance": 6,
+      "why_it_matters": "Bloomberg reports the EU is preparing formal AI Act proceedings against two frontier labs, which would be a first enforcement step.",
+      "previously": "",
+      "sources": [
+        "ActuIA"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Lawmakers criticize Jensen Huang over Nvidia's China chip compliance at hearing",
+      "member_ids": [
+        96,
+        128
+      ],
+      "primary_url": "https://cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
+      "importance": 5,
+      "why_it_matters": "Lawmakers are questioning whether Nvidia's chips comply with US export controls, following Huang's testimony.",
+      "previously": "13 Nov: Congress asks Huang to testify on Nvidia's China dealings",
+      "sources": [
+        "TechCrunch",
+        "CNBC Tech"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "US know-your-customer proposal for open models draws backlash from China's AI sector",
+      "member_ids": [
+        142,
+        61,
+        59
+      ],
+      "primary_url": "https://scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
+      "importance": 5,
+      "why_it_matters": "A proposed real-name verification requirement for downloading Chinese open-weight models in the US is drawing opposition from Chinese labs.",
+      "previously": "",
+      "sources": [
+        "SCMP Tech",
+        "Hacker News"
+      ],
+      "corroboration": 2
+    }
+  ],
+  "card_path": "out/2026-12-12/card.jpg",
+  "slides": [
+    "out/2026-12-12/slides/01.jpg",
+    "out/2026-12-12/slides/02.jpg",
+    "out/2026-12-12/slides/03.jpg",
+    "out/2026-12-12/slides/04.jpg",
+    "out/2026-12-12/slides/05.jpg",
+    "out/2026-12-12/slides/06.jpg",
+    "out/2026-12-12/slides/07.jpg",
+    "out/2026-12-12/slides/08.jpg",
+    "out/2026-12-12/slides/09.jpg"
+  ],
+  "pdf_path": "out/2026-12-12/carousel.pdf",
+  "deck": {
+    "run_date": "2026-12-12",
+    "hook": "GPT-6.3 Astra lands with native audio, video",
+    "subhook": "Claude Duet opens up; Maryland declares cyber emergency",
+    "leads": [
+      {
+        "category": "MODEL",
+        "headline": "OpenAI releases GPT-6.3 Astra, its new flagship",
+        "detail": "The model processes audio and video directly, adds a day-long persistent mode, and is on OpenRouter as a batch model.",
+        "source_name": "OpenAI",
+        "source_domain": "openai.com",
+        "facts": [
+          [
+            "What's new",
+            "Processes audio and video directly and adds a day-long persistent mode"
+          ],
+          [
+            "Claimed performance",
+            "Self-reported: beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1"
+          ],
+          [
+            "Price",
+            "$4.00 per million input tokens as a batch model on OpenRouter; 1,050,000-token context"
+          ]
+        ],
+        "badge": [
+          "confirmed",
+          "Confirmed · OpenAI"
+        ],
+        "outlets": 7,
+        "also": [
+          "OpenRouter",
+          "Simon Willison",
+          "The Verge"
+        ],
+        "previously": "18 Nov: OpenAI launches GPT-6.2 Astra and Sol"
+      },
+      {
+        "category": "TOOLS",
+        "headline": "Claude Duet drops its waitlist in 150+ countries",
+        "detail": "Anthropic's proactive work agent is now open without a waitlist, though the EEA, UK and Switzerland are still excluded.",
+        "source_name": "Claude blog",
+        "source_domain": "claude.com",
+        "facts": [
+          [
+            "What it does",
+            "A proactive AI work agent from Anthropic"
+          ],
+          [
+            "Who it's for",
+            "Users in more than 150 countries; EEA, UK and Switzerland still excluded"
+          ],
+          [
+            "How to get it",
+            "No waitlist; it ships as a separate app, which some users dislike"
+          ]
+        ],
+        "badge": [
+          "confirmed",
+          "Confirmed · Claude blog"
+        ],
+        "outlets": 6,
+        "also": [
+          "www.trendingtopics.eu",
+          "TechRadar",
+          "The Rundown AI"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "RESEARCH",
+        "headline": "Anthropic: internal Model 7 crossed its AI research warning line",
+        "detail": "Anthropic moved its automated AI research risk to uncertain and is delaying pretraining for its next flagship model.",
+        "source_name": "The Decoder",
+        "source_domain": "the-decoder.com",
+        "facts": [
+          [
+            "The finding",
+            "Anthropic says Model 7's progress confirms AI research crossed its warning threshold"
+          ],
+          [
+            "Why it matters",
+            "Anthropic is delaying pretraining for its next flagship model"
+          ],
+          [
+            "Caveat",
+            "Anthropic says defenses still fall short against well-equipped attackers"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 2 outlets"
+        ],
+        "outlets": 2,
+        "also": [
+          "VentureBeat"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "SECURITY",
+        "headline": "Maryland declares emergency over AI-driven cyberattacks",
+        "detail": "Governor Wes Moore acted after attacks took the state's unemployment portal offline; at least 25 states are reportedly affected.",
+        "source_name": "The Guardian",
+        "source_domain": "theguardian.com",
+        "facts": [
+          [
+            "What happened",
+            "Gov. Wes Moore declared an emergency over a \"coordinated, AI driven\" cyberattack"
+          ],
+          [
+            "Who's affected",
+            "The number of affected states grew to at least 25, per the New York Times"
+          ],
+          [
+            "Status",
+            "Maryland shut down its unemployment insurance portal"
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 2,
+        "also": [
+          "Techmeme"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "BUSINESS",
+        "headline": "Nvidia will lease, not sell, Vera Rubin systems",
+        "detail": "Regional cloud providers will lease the next-generation AI systems rather than own them, a bid to stop chips being diverted to China.",
+        "source_name": "SCMP Tech",
+        "source_domain": "scmp.com",
+        "facts": [
+          [
+            "The deal",
+            "Nvidia will effectively lease Vera Rubin AI systems to regional cloud providers"
+          ],
+          [
+            "Why it matters",
+            "Aims to stop advanced chips from being diverted to China"
+          ],
+          [
+            "What changes",
+            "Cloud providers lease the systems rather than own them"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      }
+    ],
+    "briefs": [
+      {
+        "category": "POLICY",
+        "headline": "EU reportedly prepares AI Act cases against OpenAI, Anthropic",
+        "detail": "Bloomberg reports the EU is preparing formal AI Act proceedings against two frontier labs, which would be a first enforcement step.",
+        "source_name": "ActuIA",
+        "source_domain": "actuia.com",
+        "facts": [
+          [
+            "Who it hits",
+            "OpenAI and Anthropic"
+          ],
+          [
+            "Status",
+            "Proceedings reportedly being prepared, per Bloomberg"
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "POLICY",
+        "headline": "Lawmakers grill Jensen Huang on China chip compliance",
+        "detail": "House members questioned whether Nvidia's chips comply with US export controls after Huang's testimony.",
+        "source_name": "CNBC Tech",
+        "source_domain": "cnbc.com",
+        "facts": [
+          [
+            "Who it hits",
+            "Nvidia and CEO Jensen Huang"
+          ],
+          [
+            "Status",
+            "Rep. Josh Gottheimer raised concerns about compliance with US export controls"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 2 outlets"
+        ],
+        "outlets": 2,
+        "also": [
+          "TechCrunch"
+        ],
+        "previously": "13 Nov: Congress asks Huang to testify on Nvidia's China dealings"
+      },
+      {
+        "category": "POLICY",
+        "headline": "US KYC proposal for open models draws Chinese pushback",
+        "detail": "A proposed real-name verification rule for downloading Chinese open-weight models in the US is drawing opposition from Chinese labs.",
+        "source_name": "SCMP Tech",
+        "source_domain": "scmp.com",
+        "facts": [
+          [
+            "The rule",
+            "Real-name KYC verification to download or access Chinese open-weight models in the US"
+          ],
+          [
+            "Status",
+            "Proposed; leading figures in China's AI industry oppose it"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "SECURITY",
+        "headline": "Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+        "detail": "Mozilla reported 146 Firefox bugs in about three weeks of testing, with engineers reviewing fixes before they reach users.",
+        "source_name": "OpenAI",
+        "source_domain": "openai.com",
+        "facts": [
+          [
+            "What happened",
+            "Mozilla found 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber"
+          ],
+          [
+            "Status",
+            "Browser engineers assess findings and review fixes before they reach users"
+          ]
+        ],
+        "badge": [
+          "confirmed",
+          "Confirmed · OpenAI"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      }
+    ],
+    "numbers": [
+      [
+        "146",
+        "Firefox bugs Mozilla found with GPT-6 Cyber in about three weeks",
+        "OpenAI"
+      ],
+      [
+        "25",
+        "US states reportedly affected by the cyberattacks, at least",
+        "The Guardian"
+      ],
+      [
+        "150",
+        "Countries, more than, where Claude Duet is now open without a waitlist",
+        "Claude blog"
+      ]
+    ],
+    "question": "Would native audio and video input change how you build with OpenAI's models?",
+    "sources": [
+      [
+        "OpenAI",
+        "openai.com"
+      ],
+      [
+        "Claude blog",
+        "claude.com"
+      ],
+      [
+        "The Decoder",
+        "the-decoder.com"
+      ],
+      [
+        "The Guardian",
+        "theguardian.com"
+      ],
+      [
+        "SCMP Tech",
+        "scmp.com"
+      ],
+      [
+        "ActuIA",
+        "actuia.com"
+      ],
+      [
+        "CNBC Tech",
+        "cnbc.com"
+      ]
+    ],
+    "image_query": "audio waveform screen"
+  },
+  "candidate_count": 173,
+  "unsupported_terms": [
+    "AI-driven",
+    "Briefs",
+    "EEA"
+  ]
+}
