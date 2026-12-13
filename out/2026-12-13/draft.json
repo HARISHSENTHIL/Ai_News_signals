@@ -1,0 +1,599 @@
+{
+  "date": "2026-12-13",
+  "post": {
+    "hook": "OpenAI's GPT-6.3 Astra can keep working alone",
+    "subhook": "Plus AI math proofs, OpenAI's missed targets, open 3D vision",
+    "stories": [
+      {
+        "headline": "OpenAI ships GPT-6.3 Astra with Codex Persistent Mode",
+        "detail": "Persistent Mode lets Codex keep refining multistep work like app migrations without repeated prompts, though users may hit usage limits sooner.",
+        "source_name": "Latent Space",
+        "source_url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07",
+        "category": "MODEL",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What's new",
+            "text": "Codex Persistent Mode keeps GPT-6.3 Astra working on multistep projects without repeated prompts"
+          },
+          {
+            "label": "Claimed performance",
+            "text": "3x cheaper cost per task, native audio/video and strong 3D rendering, per Latent Space"
+          },
+          {
+            "label": "Limits",
+            "text": "Users may hit usage limits sooner; no tokens are used while in the \"Resting\" state"
+          }
+        ]
+      },
+      {
+        "headline": "AI-assisted proofs tackle long-open math problems",
+        "detail": "OpenAI released findings and an Anthropic mathematician announced a Claude-assisted proof concerning the Riemann hypothesis.",
+        "source_name": "ET Tech AI",
+        "source_url": "https://economictimes.indiatimes.com/ai/ai-insights/ai-solves-century-old-math-problems-tranforming-research-and-unsettling-young-mathematicians/articleshow/136679012.cms",
+        "category": "RESEARCH",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The finding",
+            "text": "AI models solved math problems this year, including longstanding challenges and a Millennium Prize problem"
+          },
+          {
+            "label": "Why it matters",
+            "text": "Researchers say AI is changing math training and creating uncertainty for early-career mathematicians"
+          }
+        ]
+      },
+      {
+        "headline": "OpenAI reportedly missed nearly all November targets",
+        "detail": "The WSJ reports OpenAI fell 42 percent short in its enterprise business, mainly due to a weak GPT-6.2 Astra launch.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo",
+        "category": "BUSINESS",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "Why it matters",
+            "text": "The shortfall puts pressure on OpenAI's plan for an IPO in the first half of 2027"
+          }
+        ]
+      },
+      {
+        "headline": "Allen Institute releases Molmo 3 open 3D vision model",
+        "detail": "Its 4B and 8B versions beat much larger API models like Gemini 4 Argon and GPT-6 Astra at estimating depth.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models",
+        "category": "MODEL",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What's new",
+            "text": "Open vision model that estimates distances, tells which way surfaces face and detects objects in 3D"
+          },
+          {
+            "label": "Claimed performance",
+            "text": "4B and 8B versions beat Gemini 4 Argon and GPT-6 Astra at estimating depth"
+          }
+        ]
+      },
+      {
+        "headline": "UK AI Security Institute issues first frontier guidelines",
+        "detail": "Three technical guidelines cover how frontier developers should monitor their systems, report on research and document risks.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models",
+        "category": "POLICY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The rule",
+            "text": "Guidance on monitoring frontier AI systems, reporting on research and documenting risks"
+          },
+          {
+            "label": "Who it hits",
+            "text": "Frontier AI developers; Anthropic, Google DeepMind and OpenAI gave feedback on drafts"
+          }
+        ]
+      },
+      {
+        "headline": "Game-style decoys delayed AI agents in AWS security tests",
+        "detail": "Tracebit showed that in some cases video games left in their path distracted AI agents assessing a vulnerable AWS environment.",
+        "source_name": "The Verge",
+        "source_url": "https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "category": "SECURITY",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Tracebit placed game-style decoys in a vulnerable AWS environment that several AI agents were testing"
+          },
+          {
+            "label": "Status",
+            "text": "Experimental setting; the decoys worked in some cases"
+          }
+        ]
+      },
+      {
+        "headline": "Anthropic updates its alignment and AI R&D risk assessments",
+        "detail": "Anthropic has updated the alignment and AI R&D risk assessments from its August Risk Report.",
+        "source_name": "Anthropic",
+        "source_url": "https://www.anthropic.com",
+        "category": "NEWS",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Anthropic updated the alignment and AI R&D risk assessments from its August Risk Report"
+          }
+        ]
+      },
+      {
+        "headline": "Anthropic on giving defenders the advantage in AI",
+        "detail": "A new post lays out Anthropic's stance on how AI should help defenders keep pace with attackers.",
+        "source_name": "Claude blog",
+        "source_url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+        "category": "NEWS",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "The claim",
+            "text": "Anthropic argues AI should help defenders keep pace with attackers during the AI transition"
+          }
+        ]
+      },
+      {
+        "headline": "Huawei says Ascend is largely on par with CUDA",
+        "detail": "At the Ascend Open Source Software Conference in Beijing, Huawei said more model makers are working with Ascend.",
+        "source_name": "Pandaily",
+        "source_url": "https://pandaily.com/huawei-ascend-open-source-software-conference-cuda-ecosystem-model-partners",
+        "category": "NEWS",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "The claim",
+            "text": "Huawei says Ascend is now largely on par with CUDA in function and ease of use"
+          },
+          {
+            "label": "Why it matters",
+            "text": "More model makers working with Ascend could widen the alternative to Nvidia's CUDA stack"
+          }
+        ]
+      }
+    ],
+    "caption": "OpenAI's GPT-6.3 Astra arrives with a Codex mode built to keep working on long projects without repeated prompts. Here's what changed in AI today:\n\n- OpenAI ships GPT-6.3 Astra with Codex Persistent Mode (Latent Space)\n- AI-assisted proofs tackle long-open math problems (ET Tech AI)\n- OpenAI reportedly missed nearly all November targets (The Decoder)\n- Game-style decoys delayed AI agents in AWS security tests (The Verge)\n- Anthropic updates its alignment and AI R&D risk assessments (Anthropic)\n- Anthropic on giving defenders the advantage in AI (Claude blog)\n- Allen Institute releases Molmo 3, an open 3D vision model (The Decoder)\n- UK AI Security Institute issues its first frontier guidelines (The Decoder)\n- Huawei says Ascend is largely on par with CUDA (Pandaily)\n\nAgents that run longer, and the questions that come with them.",
+    "hashtags": [
+      "AI",
+      "OpenAI",
+      "Codex",
+      "AIAgents",
+      "Anthropic",
+      "AISafety",
+      "ComputerVision",
+      "OpenSource",
+      "Mathematics",
+      "Huawei",
+      "MachineLearning"
+    ],
+    "image_query": "code terminal screen",
+    "numbers": [
+      {
+        "figure": "3x",
+        "what": "cheaper cost per task claimed for GPT-6.3 Astra",
+        "source_name": "Latent Space"
+      },
+      {
+        "figure": "42 percent",
+        "what": "how far OpenAI's enterprise business fell short in November, per WSJ",
+        "source_name": "The Decoder"
+      }
+    ],
+    "question": "Would you let a coding agent work on a project all day without checking in?"
+  },
+  "clusters": [
+    {
+      "headline": "OpenAI releases GPT-6.3 Astra with Codex Persistent Mode for long-running work",
+      "member_ids": [
+        61,
+        78
+      ],
+      "primary_url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07",
+      "importance": 8,
+      "why_it_matters": "Codex's Persistent Mode lets the model keep working on multistep projects without repeated prompts, though users may hit usage limits sooner.",
+      "previously": "",
+      "sources": [
+        "Latent Space",
+        "The Decoder"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "OpenAI and an Anthropic mathematician report AI-assisted proofs of long-open math problems",
+      "member_ids": [
+        28,
+        30,
+        64
+      ],
+      "primary_url": "https://economictimes.indiatimes.com/ai/ai-insights/ai-solves-century-old-math-problems-tranforming-research-and-unsettling-young-mathematicians/articleshow/136679012.cms",
+      "importance": 6,
+      "why_it_matters": "Researchers say AI advances are changing how mathematics is trained and creating uncertainty for early-career mathematicians.",
+      "previously": "",
+      "sources": [
+        "Hacker News",
+        "ET Tech AI"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "Reports say OpenAI missed nearly all November targets, with enterprise revenue well short",
+      "member_ids": [
+        29,
+        79
+      ],
+      "primary_url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo",
+      "importance": 5,
+      "why_it_matters": "Reported shortfalls after a weak GPT-6.2 Astra launch put pressure on OpenAI's plans for a 2027 IPO.",
+      "previously": "18 Nov: OpenAI launches GPT-6.2 Astra and Sol",
+      "sources": [
+        "Hacker News",
+        "The Decoder"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "Tracebit finds game-style decoys can delay AI agents running AWS security tests",
+      "member_ids": [
+        15,
+        57
+      ],
+      "primary_url": "https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "importance": 4,
+      "why_it_matters": "Experiments show AI agents performing security assessments can be distracted by decoy games placed in their path.",
+      "previously": "",
+      "sources": [
+        "Howl.Link",
+        "The Verge"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "Anthropic updates alignment and AI R&D risk assessments from its August Risk Report",
+      "member_ids": [
+        6
+      ],
+      "primary_url": "https://www.anthropic.com",
+      "importance": 4,
+      "why_it_matters": "Updated risk assessments describe how Anthropic currently evaluates alignment and AI R&D risk.",
+      "previously": "",
+      "sources": [
+        "Anthropic"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Anthropic publishes a post on giving defenders the advantage in the AI transition",
+      "member_ids": [
+        9
+      ],
+      "primary_url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+      "importance": 4,
+      "why_it_matters": "Anthropic lays out its stance on how AI should help defenders keep pace with attackers.",
+      "previously": "",
+      "sources": [
+        "Claude blog"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Allen Institute releases Molmo 3, an open 3D spatial vision model",
+      "member_ids": [
+        76
+      ],
+      "primary_url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models",
+      "importance": 4,
+      "why_it_matters": "Open 4B and 8B models estimate depth and 3D structure better than larger API models, per the article.",
+      "previously": "",
+      "sources": [
+        "The Decoder"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "UK AI Security Institute publishes its first three technical guidelines for frontier developers",
+      "member_ids": [
+        70
+      ],
+      "primary_url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models",
+      "importance": 4,
+      "why_it_matters": "Frontier developers get concrete guidance on monitoring systems, reporting research and documenting risks.",
+      "previously": "",
+      "sources": [
+        "The Decoder"
+      ],
+      "corroboration": 1
+    }
+  ],
+  "card_path": "out/2026-12-13/card.jpg",
+  "slides": [
+    "out/2026-12-13/slides/01.jpg",
+    "out/2026-12-13/slides/02.jpg",
+    "out/2026-12-13/slides/03.jpg",
+    "out/2026-12-13/slides/04.jpg",
+    "out/2026-12-13/slides/05.jpg",
+    "out/2026-12-13/slides/06.jpg",
+    "out/2026-12-13/slides/07.jpg",
+    "out/2026-12-13/slides/08.jpg",
+    "out/2026-12-13/slides/09.jpg"
+  ],
+  "pdf_path": "out/2026-12-13/carousel.pdf",
+  "deck": {
+    "run_date": "2026-12-13",
+    "hook": "OpenAI's GPT-6.3 Astra can keep working alone",
+    "subhook": "Plus AI math proofs, OpenAI's missed targets, open 3D vision",
+    "leads": [
+      {
+        "category": "MODEL",
+        "headline": "OpenAI ships GPT-6.3 Astra with Codex Persistent Mode",
+        "detail": "Persistent Mode lets Codex keep refining multistep work like app migrations without repeated prompts, though users may hit usage limits sooner.",
+        "source_name": "Latent Space",
+        "source_domain": "latent.space",
+        "facts": [
+          [
+            "What's new",
+            "Codex Persistent Mode keeps GPT-6.3 Astra working on multistep projects without repeated prompts"
+          ],
+          [
+            "Claimed performance",
+            "3x cheaper cost per task, native audio/video and strong 3D rendering, per Latent Space"
+          ],
+          [
+            "Limits",
+            "Users may hit usage limits sooner; no tokens are used while in the \"Resting\" state"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 2 outlets"
+        ],
+        "outlets": 2,
+        "also": [
+          "The Decoder"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "RESEARCH",
+        "headline": "AI-assisted proofs tackle long-open math problems",
+        "detail": "OpenAI released findings and an Anthropic mathematician announced a Claude-assisted proof concerning the Riemann hypothesis.",
+        "source_name": "ET Tech AI",
+        "source_domain": "economictimes.indiatimes.com",
+        "facts": [
+          [
+            "The finding",
+            "AI models solved math problems this year, including longstanding challenges and a Millennium Prize problem"
+          ],
+          [
+            "Why it matters",
+            "Researchers say AI is changing math training and creating uncertainty for early-career mathematicians"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "BUSINESS",
+        "headline": "OpenAI reportedly missed nearly all November targets",
+        "detail": "The WSJ reports OpenAI fell 42 percent short in its enterprise business, mainly due to a weak GPT-6.2 Astra launch.",
+        "source_name": "The Decoder",
+        "source_domain": "the-decoder.com",
+        "facts": [
+          [
+            "Why it matters",
+            "The shortfall puts pressure on OpenAI's plan for an IPO in the first half of 2027"
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": "18 Nov: OpenAI launches GPT-6.2 Astra and Sol"
+      },
+      {
+        "category": "MODEL",
+        "headline": "Allen Institute releases Molmo 3 open 3D vision model",
+        "detail": "Its 4B and 8B versions beat much larger API models like Gemini 4 Argon and GPT-6 Astra at estimating depth.",
+        "source_name": "The Decoder",
+        "source_domain": "the-decoder.com",
+        "facts": [
+          [
+            "What's new",
+            "Open vision model that estimates distances, tells which way surfaces face and detects objects in 3D"
+          ],
+          [
+            "Claimed performance",
+            "4B and 8B versions beat Gemini 4 Argon and GPT-6 Astra at estimating depth"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "POLICY",
+        "headline": "UK AI Security Institute issues first frontier guidelines",
+        "detail": "Three technical guidelines cover how frontier developers should monitor their systems, report on research and document risks.",
+        "source_name": "The Decoder",
+        "source_domain": "the-decoder.com",
+        "facts": [
+          [
+            "The rule",
+            "Guidance on monitoring frontier AI systems, reporting on research and documenting risks"
+          ],
+          [
+            "Who it hits",
+            "Frontier AI developers; Anthropic, Google DeepMind and OpenAI gave feedback on drafts"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      }
+    ],
+    "briefs": [
+      {
+        "category": "SECURITY",
+        "headline": "Game-style decoys delayed AI agents in AWS security tests",
+        "detail": "Tracebit showed that in some cases video games left in their path distracted AI agents assessing a vulnerable AWS environment.",
+        "source_name": "The Verge",
+        "source_domain": "theverge.com",
+        "facts": [
+          [
+            "What happened",
+            "Tracebit placed game-style decoys in a vulnerable AWS environment that several AI agents were testing"
+          ],
+          [
+            "Status",
+            "Experimental setting; the decoys worked in some cases"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 2 outlets"
+        ],
+        "outlets": 2,
+        "also": [
+          "Howl.Link"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "NEWS",
+        "headline": "Anthropic updates its alignment and AI R&D risk assessments",
+        "detail": "Anthropic has updated the alignment and AI R&D risk assessments from its August Risk Report.",
+        "source_name": "Anthropic",
+        "source_domain": "anthropic.com",
+        "facts": [
+          [
+            "What happened",
+            "Anthropic updated the alignment and AI R&D risk assessments from its August Risk Report"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "NEWS",
+        "headline": "Anthropic on giving defenders the advantage in AI",
+        "detail": "A new post lays out Anthropic's stance on how AI should help defenders keep pace with attackers.",
+        "source_name": "Claude blog",
+        "source_domain": "claude.com",
+        "facts": [
+          [
+            "The claim",
+            "Anthropic argues AI should help defenders keep pace with attackers during the AI transition"
+          ]
+        ],
+        "badge": [
+          "confirmed",
+          "Confirmed · Claude blog"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "NEWS",
+        "headline": "Huawei says Ascend is largely on par with CUDA",
+        "detail": "At the Ascend Open Source Software Conference in Beijing, Huawei said more model makers are working with Ascend.",
+        "source_name": "Pandaily",
+        "source_domain": "pandaily.com",
+        "facts": [
+          [
+            "The claim",
+            "Huawei says Ascend is now largely on par with CUDA in function and ease of use"
+          ],
+          [
+            "Why it matters",
+            "More model makers working with Ascend could widen the alternative to Nvidia's CUDA stack"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      }
+    ],
+    "numbers": [
+      [
+        "3x",
+        "cheaper cost per task claimed for GPT-6.3 Astra",
+        "Latent Space"
+      ],
+      [
+        "42 percent",
+        "how far OpenAI's enterprise business fell short in November, per WSJ",
+        "The Decoder"
+      ]
+    ],
+    "question": "Would you let a coding agent work on a project all day without checking in?",
+    "sources": [
+      [
+        "Latent Space",
+        "latent.space"
+      ],
+      [
+        "ET Tech AI",
+        "economictimes.indiatimes.com"
+      ],
+      [
+        "The Decoder",
+        "the-decoder.com"
+      ],
+      [
+        "The Verge",
+        "theverge.com"
+      ],
+      [
+        "Anthropic",
+        "anthropic.com"
+      ],
+      [
+        "Claude blog",
+        "claude.com"
+      ],
+      [
+        "Pandaily",
+        "pandaily.com"
+      ]
+    ],
+    "image_query": "code terminal screen"
+  },
+  "candidate_count": 101,
+  "unsupported_terms": [
+    "AI-assisted",
+    "Game-style",
+    "Guidance",
+    "WSJ"
+  ]
+}
