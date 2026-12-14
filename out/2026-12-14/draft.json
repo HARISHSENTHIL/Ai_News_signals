@@ -1,0 +1,655 @@
+{
+  "date": "2026-12-14",
+  "post": {
+    "hook": "OpenAI claims a dozen math proofs",
+    "subhook": "Plus Tetris decoys vs AI attackers and chip export fallout",
+    "stories": [
+      {
+        "headline": "OpenAI claims proofs of abc, Schanuel conjectures in 12 papers",
+        "detail": "OpenAI released twelve manuscripts claiming solutions to long-standing math problems, some with Lean-verified proofs.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261213/p20",
+        "category": "RESEARCH",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The finding",
+            "text": "12 manuscripts claim solutions to long-standing problems, including the abc and Schanuel conjectures."
+          },
+          {
+            "label": "Why it matters",
+            "text": "Some of the claimed proofs come with Lean verification."
+          },
+          {
+            "label": "Caveat",
+            "text": "Prof. Abhishek Saha says the ~150-page extended Riemann proof bears little resemblance to human math."
+          }
+        ]
+      },
+      {
+        "headline": "Tetris decoys cut AI agent attack success by 21%",
+        "detail": "Game lures planted in an AWS environment sidetracked malicious AI agents, reducing achieved attack objectives across seven models.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261213/p14",
+        "category": "SECURITY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Researchers planted game lures like Tetris in an AWS environment to distract attacking AI agents."
+          },
+          {
+            "label": "Who's affected",
+            "text": "Seven AI agent models saw achieved attack objectives drop by 21%."
+          },
+          {
+            "label": "What to do",
+            "text": "Decoys can slow malicious agents and give defenders time to respond."
+          }
+        ]
+      },
+      {
+        "headline": "Six Chinese AI labs now show signs of Blackwell GPU training",
+        "detail": "An analysis says Tencent and Alibaba models carry Blackwell GPU fingerprints, despite US export controls on the chips.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261213/p21",
+        "category": "NEWS",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Tencent and Alibaba models carry Blackwell GPU fingerprints, bringing the total to six Chinese AI labs."
+          },
+          {
+            "label": "The claim",
+            "text": "Alibaba logs point to data center locations in Ulanqab and Shanghai."
+          },
+          {
+            "label": "Why it matters",
+            "text": "Suggests Chinese labs trained on Nvidia Blackwell GPUs despite export controls."
+          }
+        ]
+      },
+      {
+        "headline": "Anthropic survey: Claude users rank AI safety as top request",
+        "detail": "Anthropic asked 490,074 Claude and Claude Code users how AI affected their lives; many worry about losing independent thinking.",
+        "source_name": "TechCrunch",
+        "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+        "category": "RESEARCH",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The finding",
+            "text": "AI safety was the biggest request among 490,074 Claude and Claude Code users surveyed."
+          },
+          {
+            "label": "Why it matters",
+            "text": "About 215,000 raised AI dependence unprompted; 62 percent of them had noticed over-reliance."
+          }
+        ]
+      },
+      {
+        "headline": "US-China AI talks at G20 stall over remote chip access rules",
+        "detail": "Beijing is questioning the value of planned AI talks after the US issued new remote chip access rules without notice, per FT sources.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261213/p16",
+        "category": "POLICY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The rule",
+            "text": "New US rules on remote access to chips, issued with no notice to Beijing."
+          },
+          {
+            "label": "Status",
+            "text": "Planned US-China AI talks at the G20 in Miami have stalled, according to sources."
+          }
+        ]
+      },
+      {
+        "headline": "Hands-on: GPT-6.3 Astra excels at 2D and 3D animation",
+        "detail": "Early experiments suggest OpenAI's new model is unusually strong at 2D and 3D animation and modeling.",
+        "source_name": "Simon Willison",
+        "source_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+        "category": "MODEL",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What's new",
+            "text": "Hands-on tests show strong 2D and 3D animation and modeling output."
+          },
+          {
+            "label": "Who can use it",
+            "text": "Generally available for about 48 hours at the time of writing."
+          }
+        ]
+      },
+      {
+        "headline": "GPT-6.3 Astra learned to run a microfilm scanner in 20 minutes",
+        "detail": "In historian Mark Humphries' test, the model operated a robotic microfilm scanner via Computer Use at 3.7 seconds per page.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes",
+        "category": "MODEL",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What's new",
+            "text": "Operated a microfilm scanner via Computer Use, from focus and zoom to naming files."
+          },
+          {
+            "label": "Claimed performance",
+            "text": "3.7 seconds per page in historian Mark Humphries' test."
+          },
+          {
+            "label": "Price",
+            "text": "About 50 cents per reel."
+          }
+        ]
+      },
+      {
+        "headline": "C4ADS: Megaspeed chip story is 'the tip of the iceberg'",
+        "detail": "The DC nonprofit that aided NYT's Megaspeed reporting flags Foxconn-linked chip transshipment intermediaries.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261213/p18",
+        "category": "NEWS",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "The claim",
+            "text": "C4ADS, which aided NYT's Megaspeed reporting, calls the story \"the tip of the iceberg\"."
+          },
+          {
+            "label": "What happened",
+            "text": "The group flags Foxconn-linked intermediaries in chip transshipment."
+          }
+        ]
+      },
+      {
+        "headline": "G20 leaders press AI firms to curb AI-fueled cyber-attacks",
+        "detail": "Australia's Anthony Albanese will tell tech chiefs they must be \"a solution, not an accelerant\" to cyber-attacks.",
+        "source_name": "The Guardian",
+        "source_url": "https://theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+        "category": "POLICY",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "Who it hits",
+            "text": "AI companies, urged to be a solution to cyber-attacks rather than an accelerant."
+          },
+          {
+            "label": "Status",
+            "text": "Leaders are arriving in Miami for the G20, where AI is expected to dominate the agenda."
+          }
+        ]
+      }
+    ],
+    "caption": "OpenAI dropped twelve math manuscripts claiming solutions to famous problems, and not everyone is convinced. 🧮\n\nLeads:\n- OpenAI claims proofs of the abc and Schanuel conjectures, some Lean-verified; a math professor calls the extended Riemann proof barely recognisable as human mathematics (Techmeme / Business Insider, The Decoder)\n- Tetris-style game lures in an AWS environment cut AI agent attack success by 21% across seven models (Techmeme / BleepingComputer, TechCrunch)\n- Analysis finds Blackwell GPU fingerprints in Tencent and Alibaba models, bringing the total to six Chinese labs (Techmeme / Unemployment Labs)\n- Anthropic surveyed 490,074 Claude users: safety is the top request, and many worry about over-reliance (TechCrunch, The Decoder)\n- US-China AI talks planned for the G20 stall after new US remote chip access rules (Techmeme / Financial Times)\n\nBriefs:\n- GPT-6.3 Astra shows strong 2D and 3D animation in early tests (Simon Willison)\n- GPT-6.3 Astra ran a microfilm scanner at 3.7 seconds per page (The Decoder)\n- C4ADS calls the Megaspeed chip story \"the tip of the iceberg\" (Techmeme / TechCrunch)\n- G20 leaders press AI firms on AI-fueled cyber-attacks (The Guardian)\n\nBig claims in math today; verification will take longer.",
+    "hashtags": [
+      "AI",
+      "ArtificialIntelligence",
+      "OpenAI",
+      "Mathematics",
+      "Cybersecurity",
+      "AIAgents",
+      "Anthropic",
+      "Nvidia",
+      "ExportControls",
+      "G20",
+      "AIPolicy"
+    ],
+    "image_query": "chalkboard equations",
+    "numbers": [
+      {
+        "figure": "12",
+        "what": "math manuscripts OpenAI released claiming solutions to long-standing problems",
+        "source_name": "Techmeme"
+      },
+      {
+        "figure": "21%",
+        "what": "drop in achieved attack objectives when game lures were planted",
+        "source_name": "Techmeme"
+      },
+      {
+        "figure": "490,074",
+        "what": "Claude and Claude Code users Anthropic surveyed",
+        "source_name": "TechCrunch"
+      }
+    ],
+    "question": "Would Lean-verified proofs be enough for you to trust an AI math result?"
+  },
+  "clusters": [
+    {
+      "headline": "OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, some with Lean-verified proofs",
+      "member_ids": [
+        9,
+        29
+      ],
+      "primary_url": "https://techmeme.com/261213/p20",
+      "importance": 7,
+      "why_it_matters": "Claimed solutions to famous conjectures, some Lean-checked, but a mathematician calls the extended Riemann proof hard to recognise as human mathematics.",
+      "previously": "",
+      "sources": [
+        "Techmeme",
+        "The Decoder"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "Researchers find planting game lures like Tetris in an AWS environment slows malicious AI agents",
+      "member_ids": [
+        10,
+        17,
+        48
+      ],
+      "primary_url": "https://techmeme.com/261213/p14",
+      "importance": 5,
+      "why_it_matters": "Fake decoys cut attack objective success by 21 percent across seven AI agent models, giving defenders time to respond.",
+      "previously": "",
+      "sources": [
+        "Techmeme",
+        "TechCrunch",
+        "Lemmy"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs",
+      "member_ids": [
+        5
+      ],
+      "primary_url": "https://techmeme.com/261213/p21",
+      "importance": 5,
+      "why_it_matters": "Suggests Chinese labs trained models on Nvidia Blackwell GPUs despite export controls, with logs pointing to specific data center locations.",
+      "previously": "",
+      "sources": [
+        "Techmeme"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "GPT-6.3 Astra is strong at video creation and 3D modeling",
+      "member_ids": [
+        7
+      ],
+      "primary_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "importance": 5,
+      "why_it_matters": "Early hands-on tests show GPT-6.3 Astra producing strong 2D animation and 3D modeling output after general availability.",
+      "previously": "18 Nov: OpenAI launches GPT-6.2 Astra and Sol",
+      "sources": [
+        "Simon Willison"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Anthropic surveys Claude users: AI safety is the top request, and many worry about losing independent thinking",
+      "member_ids": [
+        15,
+        34
+      ],
+      "primary_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+      "importance": 4,
+      "why_it_matters": "A survey of nearly 500,000 Claude users shows safety is their top request and that many fear over-reliance on AI.",
+      "previously": "",
+      "sources": [
+        "TechCrunch",
+        "The Decoder"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+      "member_ids": [
+        24
+      ],
+      "primary_url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes",
+      "importance": 4,
+      "why_it_matters": "A historian's test shows an agent operating archival scanning hardware via Computer Use at about 3.7 seconds per page.",
+      "previously": "18 Nov: OpenAI launches GPT-6.2 Astra and Sol",
+      "sources": [
+        "The Decoder"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "C4ADS calls Megaspeed story the tip of the iceberg and flags Foxconn-linked chip transshipment intermediaries",
+      "member_ids": [
+        6
+      ],
+      "primary_url": "https://techmeme.com/261213/p18",
+      "importance": 4,
+      "why_it_matters": "Suggests wider Nvidia chip diversion networks beyond Megaspeed, with a monitoring group pointing to new intermediaries.",
+      "previously": "16 Nov: Megaspeed reportedly brokered nearly $12B in Nvidia chip orders",
+      "sources": [
+        "Techmeme"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "World leaders urge AI giants to tackle AI-supercharged cyber-attacks at G20 in Miami",
+      "member_ids": [
+        41,
+        43
+      ],
+      "primary_url": "https://theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+      "importance": 4,
+      "why_it_matters": "G20 middle powers and Australia are pressing AI companies to act as a solution to cyber-attacks rather than an accelerant.",
+      "previously": "",
+      "sources": [
+        "The Guardian"
+      ],
+      "corroboration": 1
+    }
+  ],
+  "card_path": "out/2026-12-14/card.jpg",
+  "slides": [
+    "out/2026-12-14/slides/01.jpg",
+    "out/2026-12-14/slides/02.jpg",
+    "out/2026-12-14/slides/03.jpg",
+    "out/2026-12-14/slides/04.jpg",
+    "out/2026-12-14/slides/05.jpg",
+    "out/2026-12-14/slides/06.jpg",
+    "out/2026-12-14/slides/07.jpg",
+    "out/2026-12-14/slides/08.jpg",
+    "out/2026-12-14/slides/09.jpg"
+  ],
+  "pdf_path": "out/2026-12-14/carousel.pdf",
+  "deck": {
+    "run_date": "2026-12-14",
+    "hook": "OpenAI claims a dozen math proofs",
+    "subhook": "Plus Tetris decoys vs AI attackers and chip export fallout",
+    "leads": [
+      {
+        "category": "RESEARCH",
+        "headline": "OpenAI claims proofs of abc, Schanuel conjectures in 12 papers",
+        "detail": "OpenAI released twelve manuscripts claiming solutions to long-standing math problems, some with Lean-verified proofs.",
+        "source_name": "Techmeme",
+        "source_domain": "techmeme.com",
+        "facts": [
+          [
+            "The finding",
+            "12 manuscripts claim solutions to long-standing problems, including the abc and Schanuel conjectures."
+          ],
+          [
+            "Why it matters",
+            "Some of the claimed proofs come with Lean verification."
+          ],
+          [
+            "Caveat",
+            "Prof. Abhishek Saha says the ~150-page extended Riemann proof bears little resemblance to human math."
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 2,
+        "also": [
+          "The Decoder"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "SECURITY",
+        "headline": "Tetris decoys cut AI agent attack success by 21%",
+        "detail": "Game lures planted in an AWS environment sidetracked malicious AI agents, reducing achieved attack objectives across seven models.",
+        "source_name": "Techmeme",
+        "source_domain": "techmeme.com",
+        "facts": [
+          [
+            "What happened",
+            "Researchers planted game lures like Tetris in an AWS environment to distract attacking AI agents."
+          ],
+          [
+            "Who's affected",
+            "Seven AI agent models saw achieved attack objectives drop by 21%."
+          ],
+          [
+            "What to do",
+            "Decoys can slow malicious agents and give defenders time to respond."
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 2 outlets"
+        ],
+        "outlets": 2,
+        "also": [
+          "TechCrunch"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "NEWS",
+        "headline": "Six Chinese AI labs now show signs of Blackwell GPU training",
+        "detail": "An analysis says Tencent and Alibaba models carry Blackwell GPU fingerprints, despite US export controls on the chips.",
+        "source_name": "Techmeme",
+        "source_domain": "techmeme.com",
+        "facts": [
+          [
+            "What happened",
+            "Tencent and Alibaba models carry Blackwell GPU fingerprints, bringing the total to six Chinese AI labs."
+          ],
+          [
+            "The claim",
+            "Alibaba logs point to data center locations in Ulanqab and Shanghai."
+          ],
+          [
+            "Why it matters",
+            "Suggests Chinese labs trained on Nvidia Blackwell GPUs despite export controls."
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "RESEARCH",
+        "headline": "Anthropic survey: Claude users rank AI safety as top request",
+        "detail": "Anthropic asked 490,074 Claude and Claude Code users how AI affected their lives; many worry about losing independent thinking.",
+        "source_name": "TechCrunch",
+        "source_domain": "techcrunch.com",
+        "facts": [
+          [
+            "The finding",
+            "AI safety was the biggest request among 490,074 Claude and Claude Code users surveyed."
+          ],
+          [
+            "Why it matters",
+            "About 215,000 raised AI dependence unprompted; 62 percent of them had noticed over-reliance."
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 2 outlets"
+        ],
+        "outlets": 2,
+        "also": [
+          "The Decoder"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "POLICY",
+        "headline": "US-China AI talks at G20 stall over remote chip access rules",
+        "detail": "Beijing is questioning the value of planned AI talks after the US issued new remote chip access rules without notice, per FT sources.",
+        "source_name": "Techmeme",
+        "source_domain": "techmeme.com",
+        "facts": [
+          [
+            "The rule",
+            "New US rules on remote access to chips, issued with no notice to Beijing."
+          ],
+          [
+            "Status",
+            "Planned US-China AI talks at the G20 in Miami have stalled, according to sources."
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      }
+    ],
+    "briefs": [
+      {
+        "category": "MODEL",
+        "headline": "Hands-on: GPT-6.3 Astra excels at 2D and 3D animation",
+        "detail": "Early experiments suggest OpenAI's new model is unusually strong at 2D and 3D animation and modeling.",
+        "source_name": "Simon Willison",
+        "source_domain": "simonwillison.net",
+        "facts": [
+          [
+            "What's new",
+            "Hands-on tests show strong 2D and 3D animation and modeling output."
+          ],
+          [
+            "Who can use it",
+            "Generally available for about 48 hours at the time of writing."
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": "18 Nov: OpenAI launches GPT-6.2 Astra and Sol"
+      },
+      {
+        "category": "MODEL",
+        "headline": "GPT-6.3 Astra learned to run a microfilm scanner in 20 minutes",
+        "detail": "In historian Mark Humphries' test, the model operated a robotic microfilm scanner via Computer Use at 3.7 seconds per page.",
+        "source_name": "The Decoder",
+        "source_domain": "the-decoder.com",
+        "facts": [
+          [
+            "What's new",
+            "Operated a microfilm scanner via Computer Use, from focus and zoom to naming files."
+          ],
+          [
+            "Claimed performance",
+            "3.7 seconds per page in historian Mark Humphries' test."
+          ],
+          [
+            "Price",
+            "About 50 cents per reel."
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": "18 Nov: OpenAI launches GPT-6.2 Astra and Sol"
+      },
+      {
+        "category": "NEWS",
+        "headline": "C4ADS: Megaspeed chip story is 'the tip of the iceberg'",
+        "detail": "The DC nonprofit that aided NYT's Megaspeed reporting flags Foxconn-linked chip transshipment intermediaries.",
+        "source_name": "Techmeme",
+        "source_domain": "techmeme.com",
+        "facts": [
+          [
+            "The claim",
+            "C4ADS, which aided NYT's Megaspeed reporting, calls the story \"the tip of the iceberg\"."
+          ],
+          [
+            "What happened",
+            "The group flags Foxconn-linked intermediaries in chip transshipment."
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": "16 Nov: Megaspeed reportedly brokered nearly $12B in Nvidia chip orders"
+      },
+      {
+        "category": "POLICY",
+        "headline": "G20 leaders press AI firms to curb AI-fueled cyber-attacks",
+        "detail": "Australia's Anthony Albanese will tell tech chiefs they must be \"a solution, not an accelerant\" to cyber-attacks.",
+        "source_name": "The Guardian",
+        "source_domain": "theguardian.com",
+        "facts": [
+          [
+            "Who it hits",
+            "AI companies, urged to be a solution to cyber-attacks rather than an accelerant."
+          ],
+          [
+            "Status",
+            "Leaders are arriving in Miami for the G20, where AI is expected to dominate the agenda."
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      }
+    ],
+    "numbers": [
+      [
+        "12",
+        "math manuscripts OpenAI released claiming solutions to long-standing problems",
+        "Techmeme"
+      ],
+      [
+        "21%",
+        "drop in achieved attack objectives when game lures were planted",
+        "Techmeme"
+      ],
+      [
+        "490,074",
+        "Claude and Claude Code users Anthropic surveyed",
+        "TechCrunch"
+      ]
+    ],
+    "question": "Would Lean-verified proofs be enough for you to trust an AI math result?",
+    "sources": [
+      [
+        "Techmeme",
+        "techmeme.com"
+      ],
+      [
+        "TechCrunch",
+        "techcrunch.com"
+      ],
+      [
+        "Simon Willison",
+        "simonwillison.net"
+      ],
+      [
+        "The Decoder",
+        "the-decoder.com"
+      ],
+      [
+        "The Guardian",
+        "theguardian.com"
+      ]
+    ],
+    "image_query": "chalkboard equations"
+  },
+  "candidate_count": 54,
+  "unsupported_terms": [
+    "AI-fueled",
+    "Briefs",
+    "Decoys",
+    "Leads",
+    "Operated",
+    "Suggests",
+    "Tetris-style",
+    "Would"
+  ]
+}
