@@ -1,0 +1,712 @@
+{
+  "date": "2026-12-15",
+  "post": {
+    "hook": "ChatGPT and Gemini now act on your behalf",
+    "subhook": "Skydive drives your Mac; Gemini's new agent works unprompted",
+    "stories": [
+      {
+        "headline": "OpenAI's Skydive lets ChatGPT operate your Mac in real time",
+        "detail": "ChatGPT's macOS app can now see and control your computer from typed or voice instructions while you guide it.",
+        "source_name": "OpenAI",
+        "source_url": "https://openai.com/index/meet-skydive",
+        "category": "TOOLS",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What it does",
+            "text": "Lets ChatGPT see and operate your Mac in real time from typed or voice instructions"
+          },
+          {
+            "label": "How to get it",
+            "text": "Rolling out as an upgrade to ChatGPT's macOS desktop app"
+          },
+          {
+            "label": "Also announced",
+            "text": "Runs on OpenAI's new GPT-6.1 Terra model, per The Verge"
+          }
+        ]
+      },
+      {
+        "headline": "Google's new Gemini agent runs tasks before you ask",
+        "detail": "A free agent in the Gemini app lives in one continuous chat, runs background tasks and prompts you proactively.",
+        "source_name": "Google",
+        "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
+        "category": "TOOLS",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What it does",
+            "text": "Lives in one continuous thread, runs background tasks and taps you on the shoulder before you ask"
+          },
+          {
+            "label": "Who it's for",
+            "text": "Free for Gemini app users"
+          },
+          {
+            "label": "How to get it",
+            "text": "Rolling out in the US, Canada, Australia and South Korea"
+          }
+        ]
+      },
+      {
+        "headline": "DeepSeek V4.1 Flash 1214 adds parallel tool calls",
+        "detail": "The open-weights update targets coding agents and computer use, and is listed on OpenRouter at $0.10 per million input tokens.",
+        "source_name": "OpenRouter",
+        "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+        "category": "MODEL",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What's new",
+            "text": "Parallel tool calls, a 1,048,576-token context and open weights"
+          },
+          {
+            "label": "Price",
+            "text": "$0.10 per million input tokens on OpenRouter"
+          },
+          {
+            "label": "Limits",
+            "text": "Still trails leading proprietary models by a substantial margin, per The Decoder"
+          }
+        ]
+      },
+      {
+        "headline": "OpenAI and Anthropic block crypto features under NSA pressure",
+        "detail": "A cryptographer warns the filters also hit legitimate research, while researchers call the AI encryption findings theoretical.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues",
+        "category": "SECURITY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "OpenAI and Anthropic are blocking cryptography-related model features under NSA pressure"
+          },
+          {
+            "label": "Who's affected",
+            "text": "Legitimate researchers; cryptographer Paul Grubbs warns the filters affect their work"
+          },
+          {
+            "label": "Status",
+            "text": "Researchers call the AI encryption findings a theoretical advance, not an immediate threat"
+          }
+        ]
+      },
+      {
+        "headline": "Cloudflare signs $8.6B+ hardware deal with unnamed AI lab",
+        "detail": "The seven-year contract with a US AI lab includes $7.9B for CPU infrastructure, per Bloomberg.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261214/p52",
+        "category": "BUSINESS",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The deal",
+            "text": "Seven-year deal worth more than $8.6B with an unnamed US AI lab, including $7.9B for CPU infra"
+          },
+          {
+            "label": "What changes",
+            "text": "Cloudflare's first agreement dedicating hardware to a single customer"
+          }
+        ]
+      },
+      {
+        "headline": "Apple delays Siri Recap and Live Rewind",
+        "detail": "The always-listening Apple Watch features won't ship with Apple's latest software update while it addresses feedback.",
+        "source_name": "TechCrunch",
+        "source_url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update",
+        "category": "NEWS",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Apple is delaying the public release of Siri Recap and Live Rewind"
+          },
+          {
+            "label": "The claim",
+            "text": "Apple says it is refining the features and addressing customer feedback"
+          },
+          {
+            "label": "Why it matters",
+            "text": "They would have turned Apple Watch Series 12 and Ultra 4 into always-listening devices"
+          }
+        ]
+      },
+      {
+        "headline": "Grok Bot can now build and deploy hosted web apps",
+        "detail": "Grok Bot can publish hosted web apps with Postgres and sign-in from a single conversation.",
+        "source_name": "TestingCatalog AI News",
+        "source_url": "https://www.testingcatalog.com",
+        "category": "TOOLS",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What it does",
+            "text": "Builds and deploys hosted web apps with Postgres and sign-in from a single conversation"
+          }
+        ]
+      },
+      {
+        "headline": "Alibaba's HappyWan tops six AI video leaderboards",
+        "detail": "Alibaba's new HappyWan video model is reported as ranked first on all six AI video leaderboards.",
+        "source_name": "Dataconomy",
+        "source_url": "https://dataconomy.com",
+        "category": "MODEL",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "Claimed performance",
+            "text": "Ranked first on all six AI video leaderboards, per Dataconomy"
+          }
+        ]
+      },
+      {
+        "headline": "Meta planned to scan millions of books for AI training",
+        "detail": "Documents from copyright lawsuits describe Project Vellum, a plan to buy physical books and run them through industrial scanners.",
+        "source_name": "The Verge",
+        "source_url": "https://theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+        "category": "NEWS",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Meta planned to buy millions of physical books and scan them to train AI, per a Politico report"
+          },
+          {
+            "label": "The claim",
+            "text": "Meta briefly bought up the world's supply of scanners, focusing on STEM textbooks, per The Decoder"
+          },
+          {
+            "label": "Why it matters",
+            "text": "Details come from internal documents revealed in copyright lawsuits against Meta"
+          }
+        ]
+      }
+    ],
+    "caption": "AI assistants moved from answering to acting today.\n\nOpenAI launched Skydive, letting ChatGPT see and operate your Mac in real time by voice or text (OpenAI).\nGoogle released a free Gemini agent that runs background tasks in one continuous chat, rolling out in the US, Canada, Australia and South Korea (Google).\nDeepSeek V4.1 Flash 1214 adds parallel tool calls with open weights and a 1,048,576-token context (OpenRouter).\nOpenAI and Anthropic are blocking cryptography features under NSA pressure, and a cryptographer warns it hurts legitimate research (The Decoder).\nCloudflare signed a seven-year, $8.6B+ dedicated-hardware deal with an unnamed US AI lab (Techmeme, via Bloomberg).\n\nIn brief:\nApple delays Siri Recap and Live Rewind for Apple Watch (TechCrunch).\nGrok Bot can now build and deploy hosted web apps with Postgres and sign-in (TestingCatalog AI News).\nAlibaba's HappyWan tops all six AI video leaderboards (Dataconomy).\nMeta planned a book-scanning operation to train AI on millions of titles (The Verge).\n\nThe desktop is the new agent battleground.",
+    "hashtags": [
+      "AI",
+      "ArtificialIntelligence",
+      "OpenAI",
+      "ChatGPT",
+      "Gemini",
+      "AIAgents",
+      "DeepSeek",
+      "Cloudflare",
+      "OpenSource",
+      "MachineLearning"
+    ],
+    "image_query": "laptop desk voice",
+    "numbers": [
+      {
+        "figure": "$8.6B+",
+        "what": "Cloudflare's seven-year dedicated-hardware deal with a US AI lab",
+        "source_name": "Techmeme"
+      },
+      {
+        "figure": "1,048,576",
+        "what": "Token context window of DeepSeek V4.1 Flash 1214",
+        "source_name": "OpenRouter"
+      },
+      {
+        "figure": "$0.10",
+        "what": "Price per million input tokens for DeepSeek V4.1 Flash 1214",
+        "source_name": "OpenRouter"
+      }
+    ],
+    "question": "Would you let an AI agent operate your computer while you only guide it?"
+  },
+  "clusters": [
+    {
+      "headline": "OpenAI launches Skydive, letting ChatGPT see and operate a Mac in real time via voice or typed instructions",
+      "member_ids": [
+        3,
+        70,
+        103,
+        104,
+        141,
+        142
+      ],
+      "primary_url": "https://openai.com/index/meet-skydive",
+      "importance": 7,
+      "why_it_matters": "ChatGPT's macOS app can now control the user's computer by live video and voice, which changes how people delegate desktop tasks.",
+      "previously": "",
+      "sources": [
+        "OpenAI",
+        "Techmeme",
+        "The Verge",
+        "TechCrunch",
+        "The Decoder",
+        "CNBC Tech"
+      ],
+      "corroboration": 6
+    },
+    {
+      "headline": "Google releases the new Gemini agent, which lives in one continuous chat and runs background tasks, rolling out in the US, Canada, Australia and South Korea",
+      "member_ids": [
+        14,
+        93,
+        94,
+        133,
+        134,
+        156
+      ],
+      "primary_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
+      "importance": 7,
+      "why_it_matters": "A free agent in the Gemini app that acts without being asked is a direct availability change for a large consumer user base.",
+      "previously": "",
+      "sources": [
+        "Gemini",
+        "The Verge",
+        "TechCrunch",
+        "WIRED",
+        "The Decoder",
+        "Ars Technica"
+      ],
+      "corroboration": 6
+    },
+    {
+      "headline": "DeepSeek V4.1 Flash 1214 update adds parallel tool calls and is available on OpenRouter as open weights",
+      "member_ids": [
+        38,
+        129,
+        34
+      ],
+      "primary_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "importance": 6,
+      "why_it_matters": "Open weights with parallel tool calling and a 1,048,576-token context make it usable now for coding agents, at a listed price of $0.10 per million input tokens.",
+      "previously": "",
+      "sources": [
+        "OpenRouter",
+        "The Decoder",
+        "HF Models"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "AI models could not find a shortcut through classic encryption, but researchers say the findings are a theoretical advance rather than a threat; OpenAI and Anthropic block crypto features under NSA pressure",
+      "member_ids": [
+        119,
+        124
+      ],
+      "primary_url": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues",
+      "importance": 5,
+      "why_it_matters": "Labs are blocking cryptography-related features in their models, which affects legitimate security research.",
+      "previously": "",
+      "sources": [
+        "Analytics India Magazine",
+        "The Decoder"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "Cloudflare signs a seven-year deal worth over $8.6B with an unnamed US AI lab for dedicated hardware",
+      "member_ids": [
+        71
+      ],
+      "primary_url": "https://techmeme.com/261214/p52",
+      "importance": 5,
+      "why_it_matters": "A dedicated-hardware infrastructure contract of this size signals heavy spending on AI compute capacity.",
+      "previously": "",
+      "sources": [
+        "Techmeme"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Apple delays Siri Recap and Live Rewind, which won't ship with its latest software update",
+      "member_ids": [
+        89,
+        90,
+        123
+      ],
+      "primary_url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update",
+      "importance": 4,
+      "why_it_matters": "Apple's always-listening Watch AI features are postponed while it refines them after customer feedback.",
+      "previously": "",
+      "sources": [
+        "The Verge",
+        "TechCrunch",
+        "CNBC Tech"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "Grok Bot can now build and deploy hosted web apps",
+      "member_ids": [
+        44,
+        45,
+        57
+      ],
+      "primary_url": "https://www.testingcatalog.com",
+      "importance": 4,
+      "why_it_matters": "Grok can host web apps with Postgres and sign-in from a single conversation, lowering the barrier to shipping apps.",
+      "previously": "",
+      "sources": [
+        "explainx.ai",
+        "TestingCatalog AI News",
+        "Startup Fortune"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "Alibaba's HappyWan tops all six AI video leaderboards",
+      "member_ids": [
+        19,
+        20,
+        31
+      ],
+      "primary_url": "https://dataconomy.com",
+      "importance": 4,
+      "why_it_matters": "A leading video model from Alibaba is ranked first on all six leaderboards, which may draw users away from rivals.",
+      "previously": "",
+      "sources": [
+        "Cryptopolitan",
+        "Dataconomy",
+        "TradingView"
+      ],
+      "corroboration": 3
+    }
+  ],
+  "card_path": "out/2026-12-15/card.jpg",
+  "slides": [
+    "out/2026-12-15/slides/01.jpg",
+    "out/2026-12-15/slides/02.jpg",
+    "out/2026-12-15/slides/03.jpg",
+    "out/2026-12-15/slides/04.jpg",
+    "out/2026-12-15/slides/05.jpg",
+    "out/2026-12-15/slides/06.jpg",
+    "out/2026-12-15/slides/07.jpg",
+    "out/2026-12-15/slides/08.jpg",
+    "out/2026-12-15/slides/09.jpg"
+  ],
+  "pdf_path": "out/2026-12-15/carousel.pdf",
+  "deck": {
+    "run_date": "2026-12-15",
+    "hook": "ChatGPT and Gemini now act on your behalf",
+    "subhook": "Skydive drives your Mac; Gemini's new agent works unprompted",
+    "leads": [
+      {
+        "category": "TOOLS",
+        "headline": "OpenAI's Skydive lets ChatGPT operate your Mac in real time",
+        "detail": "ChatGPT's macOS app can now see and control your computer from typed or voice instructions while you guide it.",
+        "source_name": "OpenAI",
+        "source_domain": "openai.com",
+        "facts": [
+          [
+            "What it does",
+            "Lets ChatGPT see and operate your Mac in real time from typed or voice instructions"
+          ],
+          [
+            "How to get it",
+            "Rolling out as an upgrade to ChatGPT's macOS desktop app"
+          ],
+          [
+            "Also announced",
+            "Runs on OpenAI's new GPT-6.1 Terra model, per The Verge"
+          ]
+        ],
+        "badge": [
+          "confirmed",
+          "Confirmed · OpenAI"
+        ],
+        "outlets": 6,
+        "also": [
+          "Techmeme",
+          "The Verge",
+          "TechCrunch"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "TOOLS",
+        "headline": "Google's new Gemini agent runs tasks before you ask",
+        "detail": "A free agent in the Gemini app lives in one continuous chat, runs background tasks and prompts you proactively.",
+        "source_name": "Google",
+        "source_domain": "blog.google",
+        "facts": [
+          [
+            "What it does",
+            "Lives in one continuous thread, runs background tasks and taps you on the shoulder before you ask"
+          ],
+          [
+            "Who it's for",
+            "Free for Gemini app users"
+          ],
+          [
+            "How to get it",
+            "Rolling out in the US, Canada, Australia and South Korea"
+          ]
+        ],
+        "badge": [
+          "confirmed",
+          "Confirmed · Gemini"
+        ],
+        "outlets": 6,
+        "also": [
+          "The Verge",
+          "TechCrunch",
+          "WIRED"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "MODEL",
+        "headline": "DeepSeek V4.1 Flash 1214 adds parallel tool calls",
+        "detail": "The open-weights update targets coding agents and computer use, and is listed on OpenRouter at $0.10 per million input tokens.",
+        "source_name": "OpenRouter",
+        "source_domain": "openrouter.ai",
+        "facts": [
+          [
+            "What's new",
+            "Parallel tool calls, a 1,048,576-token context and open weights"
+          ],
+          [
+            "Price",
+            "$0.10 per million input tokens on OpenRouter"
+          ],
+          [
+            "Limits",
+            "Still trails leading proprietary models by a substantial margin, per The Decoder"
+          ]
+        ],
+        "badge": [
+          "confirmed",
+          "Confirmed · OpenRouter"
+        ],
+        "outlets": 3,
+        "also": [
+          "HF Models",
+          "The Decoder"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "SECURITY",
+        "headline": "OpenAI and Anthropic block crypto features under NSA pressure",
+        "detail": "A cryptographer warns the filters also hit legitimate research, while researchers call the AI encryption findings theoretical.",
+        "source_name": "The Decoder",
+        "source_domain": "the-decoder.com",
+        "facts": [
+          [
+            "What happened",
+            "OpenAI and Anthropic are blocking cryptography-related model features under NSA pressure"
+          ],
+          [
+            "Who's affected",
+            "Legitimate researchers; cryptographer Paul Grubbs warns the filters affect their work"
+          ],
+          [
+            "Status",
+            "Researchers call the AI encryption findings a theoretical advance, not an immediate threat"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 2 outlets"
+        ],
+        "outlets": 2,
+        "also": [
+          "Analytics India Magazine"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "BUSINESS",
+        "headline": "Cloudflare signs $8.6B+ hardware deal with unnamed AI lab",
+        "detail": "The seven-year contract with a US AI lab includes $7.9B for CPU infrastructure, per Bloomberg.",
+        "source_name": "Techmeme",
+        "source_domain": "techmeme.com",
+        "facts": [
+          [
+            "The deal",
+            "Seven-year deal worth more than $8.6B with an unnamed US AI lab, including $7.9B for CPU infra"
+          ],
+          [
+            "What changes",
+            "Cloudflare's first agreement dedicating hardware to a single customer"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      }
+    ],
+    "briefs": [
+      {
+        "category": "NEWS",
+        "headline": "Apple delays Siri Recap and Live Rewind",
+        "detail": "The always-listening Apple Watch features won't ship with Apple's latest software update while it addresses feedback.",
+        "source_name": "TechCrunch",
+        "source_domain": "techcrunch.com",
+        "facts": [
+          [
+            "What happened",
+            "Apple is delaying the public release of Siri Recap and Live Rewind"
+          ],
+          [
+            "The claim",
+            "Apple says it is refining the features and addressing customer feedback"
+          ],
+          [
+            "Why it matters",
+            "They would have turned Apple Watch Series 12 and Ultra 4 into always-listening devices"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 3 outlets"
+        ],
+        "outlets": 3,
+        "also": [
+          "The Verge",
+          "CNBC Tech"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "TOOLS",
+        "headline": "Grok Bot can now build and deploy hosted web apps",
+        "detail": "Grok Bot can publish hosted web apps with Postgres and sign-in from a single conversation.",
+        "source_name": "TestingCatalog AI News",
+        "source_domain": "testingcatalog.com",
+        "facts": [
+          [
+            "What it does",
+            "Builds and deploys hosted web apps with Postgres and sign-in from a single conversation"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 3 outlets"
+        ],
+        "outlets": 3,
+        "also": [
+          "explainx.ai",
+          "Startup Fortune"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "MODEL",
+        "headline": "Alibaba's HappyWan tops six AI video leaderboards",
+        "detail": "Alibaba's new HappyWan video model is reported as ranked first on all six AI video leaderboards.",
+        "source_name": "Dataconomy",
+        "source_domain": "dataconomy.com",
+        "facts": [
+          [
+            "Claimed performance",
+            "Ranked first on all six AI video leaderboards, per Dataconomy"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 3 outlets"
+        ],
+        "outlets": 3,
+        "also": [
+          "Cryptopolitan",
+          "TradingView"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "NEWS",
+        "headline": "Meta planned to scan millions of books for AI training",
+        "detail": "Documents from copyright lawsuits describe Project Vellum, a plan to buy physical books and run them through industrial scanners.",
+        "source_name": "The Verge",
+        "source_domain": "theverge.com",
+        "facts": [
+          [
+            "What happened",
+            "Meta planned to buy millions of physical books and scan them to train AI, per a Politico report"
+          ],
+          [
+            "The claim",
+            "Meta briefly bought up the world's supply of scanners, focusing on STEM textbooks, per The Decoder"
+          ],
+          [
+            "Why it matters",
+            "Details come from internal documents revealed in copyright lawsuits against Meta"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 2 outlets"
+        ],
+        "outlets": 2,
+        "also": [
+          "The Decoder"
+        ],
+        "previously": ""
+      }
+    ],
+    "numbers": [
+      [
+        "$8.6B+",
+        "Cloudflare's seven-year dedicated-hardware deal with a US AI lab",
+        "Techmeme"
+      ],
+      [
+        "1,048,576",
+        "Token context window of DeepSeek V4.1 Flash 1214",
+        "OpenRouter"
+      ],
+      [
+        "$0.10",
+        "Price per million input tokens for DeepSeek V4.1 Flash 1214",
+        "OpenRouter"
+      ]
+    ],
+    "question": "Would you let an AI agent operate your computer while you only guide it?",
+    "sources": [
+      [
+        "OpenAI",
+        "openai.com"
+      ],
+      [
+        "Google",
+        "blog.google"
+      ],
+      [
+        "OpenRouter",
+        "openrouter.ai"
+      ],
+      [
+        "The Decoder",
+        "the-decoder.com"
+      ],
+      [
+        "Techmeme",
+        "techmeme.com"
+      ],
+      [
+        "TechCrunch",
+        "techcrunch.com"
+      ],
+      [
+        "TestingCatalog AI News",
+        "testingcatalog.com"
+      ],
+      [
+        "Dataconomy",
+        "dataconomy.com"
+      ],
+      [
+        "The Verge",
+        "theverge.com"
+      ]
+    ],
+    "image_query": "laptop desk voice"
+  },
+  "candidate_count": 187,
+  "unsupported_terms": [
+    "Builds",
+    "Ranked",
+    "Runs"
+  ]
+}
