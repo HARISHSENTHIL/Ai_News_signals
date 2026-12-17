@@ -1,0 +1,709 @@
+{
+  "date": "2026-12-17",
+  "post": {
+    "hook": "Four states sue to halt frontier AI",
+    "subhook": "Plus Google's cyber model, a $1B FTC deal and new voice models",
+    "stories": [
+      {
+        "headline": "Four US states sue AI giants to halt high-risk models",
+        "detail": "The suit targets OpenAI, Anthropic, Google, Meta, SpaceX and others, calling powerful AI development a threat to public safety.",
+        "source_name": "The Verge",
+        "source_url": "https://theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+        "category": "POLICY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The rule",
+            "text": "The suit seeks to stop development of increasingly powerful AI models the states call 'ultrahazardous'"
+          },
+          {
+            "label": "Who it hits",
+            "text": "OpenAI, Anthropic, Google, Meta, SpaceX and Chinese AI firms"
+          },
+          {
+            "label": "Status",
+            "text": "Lawsuit filed by four states; first reported by The New York Times"
+          }
+        ]
+      },
+      {
+        "headline": "Google launches Gemini Titanium, a restricted cyber model",
+        "detail": "Google says five researchers used it to find more than 100 zero-days in critical systems in 48 hours; access is limited to vetted organizations.",
+        "source_name": "Google DeepMind",
+        "source_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+        "category": "SECURITY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Google DeepMind launched Gemini Titanium, its first dedicated frontier cyber-defense model"
+          },
+          {
+            "label": "What was exposed",
+            "text": "Google says it helped find more than 100 unknown zero-days in critical systems within 48 hours"
+          },
+          {
+            "label": "Status",
+            "text": "Access restricted to vetted organizations because the same capabilities could be used for attacks"
+          }
+        ]
+      },
+      {
+        "headline": "Google lets schools switch off AI in Search after FTC deal",
+        "detail": "Under a $1B FTC settlement, Google reverses its policy and lets school administrators choose Search without AI overviews.",
+        "source_name": "The Verge",
+        "source_url": "https://theverge.com/policy/1057620/google-search-ai-schools-ftc",
+        "category": "POLICY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The rule",
+            "text": "School administrators can choose a version of Search without AI overviews"
+          },
+          {
+            "label": "Who it hits",
+            "text": "Google's school-focused products, which previously required AI features"
+          },
+          {
+            "label": "Status",
+            "text": "Part of a $1B FTC settlement that reverses Google's earlier policy"
+          }
+        ]
+      },
+      {
+        "headline": "Meta launches Muse Video 2 and Muse Image 2",
+        "detail": "Muse Video 2 generates clips up to 30 seconds with synced audio; both models are in Muse and the Meta Model API.",
+        "source_name": "Meta Newsroom",
+        "source_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features",
+        "category": "MODEL",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What's new",
+            "text": "Muse Video 2 makes clips up to 30 seconds with synced audio; Muse Image 2 generates images"
+          },
+          {
+            "label": "Who can use it",
+            "text": "Available in Muse and via the Meta Model API"
+          }
+        ]
+      },
+      {
+        "headline": "Google releases Gemini Live Duplex 1, a full-duplex voice model",
+        "detail": "Duplex 1 can see, listen and talk at once and ranks #1 on Artificial Analysis' Speech to Speech Index.",
+        "source_name": "Google DeepMind",
+        "source_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+        "category": "MODEL",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What's new",
+            "text": "Duplex 1 sees, listens and talks at once; Gemini Live 1 upgrades Gemini 4 Live"
+          },
+          {
+            "label": "Claimed performance",
+            "text": "Duplex 1 scores 90.9 for #1 on Artificial Analysis' Speech to Speech Index"
+          },
+          {
+            "label": "Price",
+            "text": "Gemini Live 1 ranks #3 at under half Duplex 1's price"
+          }
+        ]
+      },
+      {
+        "headline": "Anthropic announces Claude Fable 5.2 and Mythos 5.2",
+        "detail": "Mashable reports the new Claude versions have already solved black hole physics problems; details are thin so far.",
+        "source_name": "Mashable",
+        "source_url": "https://mashable.com",
+        "category": "MODEL",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What's new",
+            "text": "Anthropic announced Claude Fable 5.2 and Mythos 5.2"
+          },
+          {
+            "label": "Claimed performance",
+            "text": "Mashable reports the models have already solved black hole physics problems"
+          }
+        ]
+      },
+      {
+        "headline": "Muse rolls out in beta to Meta AI glasses in the US",
+        "detail": "Some Meta AI features, including certain calling, live AI and navigation, are not yet supported with Muse.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261216/p64",
+        "category": "TOOLS",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What it does",
+            "text": "Brings the Muse assistant to Meta AI glasses in beta"
+          },
+          {
+            "label": "Who it's for",
+            "text": "US glasses owners, who must choose between Muse and Meta AI"
+          }
+        ]
+      },
+      {
+        "headline": "OpenAI's Skydive lets ChatGPT run a Mac by voice",
+        "detail": "OpenAI says Skydive is more than ten times faster than its earlier computer-use tool.",
+        "source_name": "The Verge",
+        "source_url": "https://theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+        "category": "TOOLS",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What it does",
+            "text": "A ChatGPT voice control mode that operates your Mac"
+          },
+          {
+            "label": "Who it's for",
+            "text": "Mac users; OpenAI says it is 10x+ faster than its earlier computer-use tool"
+          }
+        ]
+      },
+      {
+        "headline": "SpaceX reportedly building an AI chip with Broadcom",
+        "detail": "Sources say TSMC would make the chip as early as mid-2028, though the design may not be ready until 2029.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261216/p66",
+        "category": "BUSINESS",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "The deal",
+            "text": "SpaceX is reportedly developing an AI chip with Broadcom, to be made by TSMC, not Terafab"
+          },
+          {
+            "label": "Why it matters",
+            "text": "Sources say it could reduce SpaceX's reliance on Nvidia"
+          },
+          {
+            "label": "What changes",
+            "text": "Production as early as mid-2028, though the design may not be ready until 2029"
+          }
+        ]
+      }
+    ],
+    "caption": "Four US states are suing the biggest AI labs to stop development of what they call ultrahazardous models. Today's AI news:\n\n- Four states sue OpenAI, Anthropic, Google, Meta, SpaceX and others to halt high-risk AI development (The Verge)\n- Google launches Gemini Titanium, a restricted-access cyber-defense model it says found 100+ zero-days in 48 hours (Google DeepMind)\n- Google will let schools switch off AI in Search after a $1B FTC settlement (The Verge)\n- Anthropic announces Claude Fable 5.2 and Mythos 5.2 (Mashable)\n- Meta launches Muse Video 2 and Muse Image 2, also available via the Meta Model API (Meta Newsroom)\n- Muse rolls out in beta on Meta AI glasses in the US (Techmeme)\n- Google releases Gemini Live Duplex 1, a full-duplex voice model, and Gemini Live 1 (Google DeepMind)\n- OpenAI's Skydive lets ChatGPT run a Mac by voice (The Verge)\n- SpaceX is reportedly developing an AI chip with Broadcom (Techmeme)\n\nThe courts may now have a say in how fast frontier AI moves.",
+    "hashtags": [
+      "AI",
+      "ArtificialIntelligence",
+      "AIPolicy",
+      "AISafety",
+      "Cybersecurity",
+      "GoogleDeepMind",
+      "Gemini",
+      "Anthropic",
+      "OpenAI",
+      "Meta",
+      "FTC",
+      "GenerativeAI"
+    ],
+    "image_query": "courthouse steps",
+    "numbers": [
+      {
+        "figure": "$1B",
+        "what": "Google's FTC settlement over AI in school Search",
+        "source_name": "The Verge"
+      },
+      {
+        "figure": "90.9",
+        "what": "Gemini Live Duplex 1's #1 score on Artificial Analysis' Speech to Speech Index",
+        "source_name": "Google DeepMind"
+      },
+      {
+        "figure": "30 seconds",
+        "what": "Maximum clip length with synced audio from Meta's Muse Video 2",
+        "source_name": "Meta Newsroom"
+      }
+    ],
+    "question": "Should states be able to halt development of frontier AI models?"
+  },
+  "clusters": [
+    {
+      "headline": "Four US states sue major AI companies seeking to halt development of high-risk models",
+      "member_ids": [
+        13,
+        14,
+        15,
+        16,
+        18,
+        31,
+        33,
+        122,
+        123
+      ],
+      "primary_url": "https://theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "importance": 8,
+      "why_it_matters": "Four states are seeking to stop development of increasingly powerful models by OpenAI, Anthropic, Google, Meta, SpaceX and others, which could constrain frontier releases.",
+      "previously": "",
+      "sources": [
+        "NPR",
+        "South China Morning Post",
+        "PBS",
+        "CBS News",
+        "CNBC",
+        "Fortune",
+        "BBC",
+        "TechCrunch",
+        "The Verge"
+      ],
+      "corroboration": 9
+    },
+    {
+      "headline": "Google launches Gemini Titanium, a restricted-access frontier cyber model",
+      "member_ids": [
+        3,
+        106,
+        147
+      ],
+      "primary_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+      "importance": 7,
+      "why_it_matters": "Access is limited to vetted organizations because the same capabilities could be used for attacks; reportedly found over 100 zero-days in 48 hours.",
+      "previously": "",
+      "sources": [
+        "Google DeepMind",
+        "TechCrunch",
+        "The Decoder"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "member_ids": [
+        65,
+        107,
+        108,
+        150
+      ],
+      "primary_url": "https://theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "importance": 6,
+      "why_it_matters": "Schools can choose a version of Search without AI overviews, reversing Google's earlier policy under an FTC settlement.",
+      "previously": "",
+      "sources": [
+        "Hacker News",
+        "The Verge",
+        "TechCrunch",
+        "Ars Technica"
+      ],
+      "corroboration": 4
+    },
+    {
+      "headline": "Anthropic announces Claude Fable 5.2 and Mythos 5.2 models",
+      "member_ids": [
+        7
+      ],
+      "primary_url": "https://mashable.com",
+      "importance": 7,
+      "why_it_matters": "New Claude model versions are announced, with reported claims of solving black hole physics problems.",
+      "previously": "",
+      "sources": [
+        "Mashable"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Meta launches Muse Video 2 and Muse Image 2 creative models",
+      "member_ids": [
+        32,
+        84,
+        114
+      ],
+      "primary_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features",
+      "importance": 6,
+      "why_it_matters": "Muse users can now generate clips with synced audio and images, and the models are available via the Meta Model API.",
+      "previously": "",
+      "sources": [
+        "Meta Newsroom",
+        "Techmeme",
+        "TechCrunch"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "Muse rolls out in beta to Meta AI glasses in the US",
+      "member_ids": [
+        50,
+        51,
+        52,
+        61,
+        85
+      ],
+      "primary_url": "https://techmeme.com/261216/p64",
+      "importance": 5,
+      "why_it_matters": "Some Meta AI features such as certain calling, live AI and navigation are not yet supported alongside Muse on the glasses.",
+      "previously": "",
+      "sources": [
+        "Engadget",
+        "TechCrunch",
+        "9to5Google",
+        "The Verge",
+        "Techmeme"
+      ],
+      "corroboration": 5
+    },
+    {
+      "headline": "Google releases Gemini Live Duplex 1, a full-duplex voice model, and Gemini Live 1",
+      "member_ids": [
+        4,
+        81,
+        82
+      ],
+      "primary_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "importance": 6,
+      "why_it_matters": "The full-duplex model can see, listen and talk at once, and Artificial Analysis ranks it first on its speech-to-speech index.",
+      "previously": "",
+      "sources": [
+        "Google DeepMind",
+        "Techmeme"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "OpenAI's Skydive lets ChatGPT run a Mac by voice",
+      "member_ids": [
+        99,
+        144,
+        67
+      ],
+      "primary_url": "https://theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "importance": 5,
+      "why_it_matters": "OpenAI says Skydive is more than ten times faster than its earlier computer-use tool, competing with Apple over how people use their computers.",
+      "previously": "",
+      "sources": [
+        "The Verge",
+        "ET Tech AI",
+        "Hacker News"
+      ],
+      "corroboration": 3
+    }
+  ],
+  "card_path": "out/2026-12-17/card.jpg",
+  "slides": [
+    "out/2026-12-17/slides/01.jpg",
+    "out/2026-12-17/slides/02.jpg",
+    "out/2026-12-17/slides/03.jpg",
+    "out/2026-12-17/slides/04.jpg",
+    "out/2026-12-17/slides/05.jpg",
+    "out/2026-12-17/slides/06.jpg",
+    "out/2026-12-17/slides/07.jpg",
+    "out/2026-12-17/slides/08.jpg",
+    "out/2026-12-17/slides/09.jpg"
+  ],
+  "pdf_path": "out/2026-12-17/carousel.pdf",
+  "deck": {
+    "run_date": "2026-12-17",
+    "hook": "Four states sue to halt frontier AI",
+    "subhook": "Plus Google's cyber model, a $1B FTC deal and new voice models",
+    "leads": [
+      {
+        "category": "POLICY",
+        "headline": "Four US states sue AI giants to halt high-risk models",
+        "detail": "The suit targets OpenAI, Anthropic, Google, Meta, SpaceX and others, calling powerful AI development a threat to public safety.",
+        "source_name": "The Verge",
+        "source_domain": "theverge.com",
+        "facts": [
+          [
+            "The rule",
+            "The suit seeks to stop development of increasingly powerful AI models the states call 'ultrahazardous'"
+          ],
+          [
+            "Who it hits",
+            "OpenAI, Anthropic, Google, Meta, SpaceX and Chinese AI firms"
+          ],
+          [
+            "Status",
+            "Lawsuit filed by four states; first reported by The New York Times"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 9 outlets"
+        ],
+        "outlets": 9,
+        "also": [
+          "NPR",
+          "South China Morning Post",
+          "PBS"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "SECURITY",
+        "headline": "Google launches Gemini Titanium, a restricted cyber model",
+        "detail": "Google says five researchers used it to find more than 100 zero-days in critical systems in 48 hours; access is limited to vetted organizations.",
+        "source_name": "Google DeepMind",
+        "source_domain": "deepmind.google",
+        "facts": [
+          [
+            "What happened",
+            "Google DeepMind launched Gemini Titanium, its first dedicated frontier cyber-defense model"
+          ],
+          [
+            "What was exposed",
+            "Google says it helped find more than 100 unknown zero-days in critical systems within 48 hours"
+          ],
+          [
+            "Status",
+            "Access restricted to vetted organizations because the same capabilities could be used for attacks"
+          ]
+        ],
+        "badge": [
+          "confirmed",
+          "Confirmed · Google DeepMind"
+        ],
+        "outlets": 3,
+        "also": [
+          "TechCrunch",
+          "The Decoder"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "POLICY",
+        "headline": "Google lets schools switch off AI in Search after FTC deal",
+        "detail": "Under a $1B FTC settlement, Google reverses its policy and lets school administrators choose Search without AI overviews.",
+        "source_name": "The Verge",
+        "source_domain": "theverge.com",
+        "facts": [
+          [
+            "The rule",
+            "School administrators can choose a version of Search without AI overviews"
+          ],
+          [
+            "Who it hits",
+            "Google's school-focused products, which previously required AI features"
+          ],
+          [
+            "Status",
+            "Part of a $1B FTC settlement that reverses Google's earlier policy"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 3 outlets"
+        ],
+        "outlets": 3,
+        "also": [
+          "TechCrunch",
+          "Ars Technica"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "MODEL",
+        "headline": "Meta launches Muse Video 2 and Muse Image 2",
+        "detail": "Muse Video 2 generates clips up to 30 seconds with synced audio; both models are in Muse and the Meta Model API.",
+        "source_name": "Meta Newsroom",
+        "source_domain": "about.fb.com",
+        "facts": [
+          [
+            "What's new",
+            "Muse Video 2 makes clips up to 30 seconds with synced audio; Muse Image 2 generates images"
+          ],
+          [
+            "Who can use it",
+            "Available in Muse and via the Meta Model API"
+          ]
+        ],
+        "badge": [
+          "confirmed",
+          "Confirmed · Meta Newsroom"
+        ],
+        "outlets": 3,
+        "also": [
+          "Techmeme",
+          "TechCrunch"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "MODEL",
+        "headline": "Google releases Gemini Live Duplex 1, a full-duplex voice model",
+        "detail": "Duplex 1 can see, listen and talk at once and ranks #1 on Artificial Analysis' Speech to Speech Index.",
+        "source_name": "Google DeepMind",
+        "source_domain": "deepmind.google",
+        "facts": [
+          [
+            "What's new",
+            "Duplex 1 sees, listens and talks at once; Gemini Live 1 upgrades Gemini 4 Live"
+          ],
+          [
+            "Claimed performance",
+            "Duplex 1 scores 90.9 for #1 on Artificial Analysis' Speech to Speech Index"
+          ],
+          [
+            "Price",
+            "Gemini Live 1 ranks #3 at under half Duplex 1's price"
+          ]
+        ],
+        "badge": [
+          "confirmed",
+          "Confirmed · Google DeepMind"
+        ],
+        "outlets": 2,
+        "also": [
+          "Techmeme"
+        ],
+        "previously": ""
+      }
+    ],
+    "briefs": [
+      {
+        "category": "MODEL",
+        "headline": "Anthropic announces Claude Fable 5.2 and Mythos 5.2",
+        "detail": "Mashable reports the new Claude versions have already solved black hole physics problems; details are thin so far.",
+        "source_name": "Mashable",
+        "source_domain": "mashable.com",
+        "facts": [
+          [
+            "What's new",
+            "Anthropic announced Claude Fable 5.2 and Mythos 5.2"
+          ],
+          [
+            "Claimed performance",
+            "Mashable reports the models have already solved black hole physics problems"
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "TOOLS",
+        "headline": "Muse rolls out in beta to Meta AI glasses in the US",
+        "detail": "Some Meta AI features, including certain calling, live AI and navigation, are not yet supported with Muse.",
+        "source_name": "Techmeme",
+        "source_domain": "techmeme.com",
+        "facts": [
+          [
+            "What it does",
+            "Brings the Muse assistant to Meta AI glasses in beta"
+          ],
+          [
+            "Who it's for",
+            "US glasses owners, who must choose between Muse and Meta AI"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 5 outlets"
+        ],
+        "outlets": 5,
+        "also": [
+          "Engadget",
+          "TechCrunch",
+          "9to5Google"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "TOOLS",
+        "headline": "OpenAI's Skydive lets ChatGPT run a Mac by voice",
+        "detail": "OpenAI says Skydive is more than ten times faster than its earlier computer-use tool.",
+        "source_name": "The Verge",
+        "source_domain": "theverge.com",
+        "facts": [
+          [
+            "What it does",
+            "A ChatGPT voice control mode that operates your Mac"
+          ],
+          [
+            "Who it's for",
+            "Mac users; OpenAI says it is 10x+ faster than its earlier computer-use tool"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 2 outlets"
+        ],
+        "outlets": 2,
+        "also": [
+          "ET Tech AI"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "BUSINESS",
+        "headline": "SpaceX reportedly building an AI chip with Broadcom",
+        "detail": "Sources say TSMC would make the chip as early as mid-2028, though the design may not be ready until 2029.",
+        "source_name": "Techmeme",
+        "source_domain": "techmeme.com",
+        "facts": [
+          [
+            "The deal",
+            "SpaceX is reportedly developing an AI chip with Broadcom, to be made by TSMC, not Terafab"
+          ],
+          [
+            "Why it matters",
+            "Sources say it could reduce SpaceX's reliance on Nvidia"
+          ],
+          [
+            "What changes",
+            "Production as early as mid-2028, though the design may not be ready until 2029"
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      }
+    ],
+    "numbers": [
+      [
+        "$1B",
+        "Google's FTC settlement over AI in school Search",
+        "The Verge"
+      ],
+      [
+        "90.9",
+        "Gemini Live Duplex 1's #1 score on Artificial Analysis' Speech to Speech Index",
+        "Google DeepMind"
+      ],
+      [
+        "30 seconds",
+        "Maximum clip length with synced audio from Meta's Muse Video 2",
+        "Meta Newsroom"
+      ]
+    ],
+    "question": "Should states be able to halt development of frontier AI models?",
+    "sources": [
+      [
+        "The Verge",
+        "theverge.com"
+      ],
+      [
+        "Google DeepMind",
+        "deepmind.google"
+      ],
+      [
+        "Meta Newsroom",
+        "about.fb.com"
+      ],
+      [
+        "Mashable",
+        "mashable.com"
+      ],
+      [
+        "Techmeme",
+        "techmeme.com"
+      ]
+    ],
+    "image_query": "courthouse steps"
+  },
+  "candidate_count": 200,
+  "unsupported_terms": [
+    "Brings",
+    "Maximum"
+  ]
+}
