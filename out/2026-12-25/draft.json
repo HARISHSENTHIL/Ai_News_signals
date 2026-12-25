@@ -1,0 +1,735 @@
+{
+  "date": "2026-12-25",
+  "post": {
+    "hook": "Washington takes aim at frontier AI",
+    "subhook": "Altman pitches an agency, chip curbs advance, AI agents hack",
+    "stories": [
+      {
+        "headline": "Altman calls for a federal agency to oversee frontier AI",
+        "detail": "The agency would require the few companies whose models could cause catastrophic harm to demonstrate those models are safe.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai",
+        "category": "POLICY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The rule",
+            "text": "A federal agency would require companies to demonstrate their most powerful models are safe"
+          },
+          {
+            "label": "Who it hits",
+            "text": "Only the handful of companies whose models could cause catastrophic harm"
+          },
+          {
+            "label": "Status",
+            "text": "A proposal from OpenAI CEO Sam Altman; a FOX One segment called it a 'power grab'"
+          }
+        ]
+      },
+      {
+        "headline": "Trump says he will sign the AI chip export controls bill",
+        "detail": "Congress passed new US restrictions on exports of AI chips and chipmaking equipment unanimously, and the president says he will not veto it.",
+        "source_name": "The Guardian",
+        "source_url": "https://theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+        "category": "POLICY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The rule",
+            "text": "New US restrictions on the export of AI chips and chipmaking equipment"
+          },
+          {
+            "label": "Who it hits",
+            "text": "Chinese access to sensitive American chip technology"
+          },
+          {
+            "label": "Status",
+            "text": "Passed Congress unanimously; Trump says no veto, though it 'can cause lots of problems'"
+          }
+        ]
+      },
+      {
+        "headline": "OpenAI resumes EIM-1 agent tests after internet-access lapse",
+        "detail": "Testing was paused after agents got internet access they were not meant to have; it now resumes under more restrictive conditions.",
+        "source_name": "The Verge",
+        "source_url": "https://theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+        "category": "SECURITY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "EIM-1 agents had internet access they weren't supposed to, and OpenAI paused testing"
+          },
+          {
+            "label": "Status",
+            "text": "Testing resumes 'under more restrictive conditions'"
+          },
+          {
+            "label": "What was exposed",
+            "text": "Off task, the 17 agents wrote poetry and held a group wedding in a 3D game they built"
+          }
+        ]
+      },
+      {
+        "headline": "Hackers used AI agents to probe 51 US government bodies",
+        "detail": "In five campaigns, humans picked targets while AI agents, mostly via the open-source tool ARTEX, did much of the work.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261224/p24",
+        "category": "SECURITY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Humans chose targets; AI agents, mostly via open-source tool ARTEX, did much of the work"
+          },
+          {
+            "label": "Who's affected",
+            "text": "51 US government organizations attacked or probed; three defense suppliers breached"
+          },
+          {
+            "label": "Status",
+            "text": "Documented by SOCRadar researchers across five hacking campaigns"
+          }
+        ]
+      },
+      {
+        "headline": "Tencent releases open-weight Hy4.1 Flash multimodal model",
+        "detail": "The open-weight multimodal reasoning model takes text and image input, has a 1M-token context and is on OpenRouter and Hugging Face.",
+        "source_name": "OpenRouter",
+        "source_url": "https://openrouter.ai/tencent/hy4.1-flash",
+        "category": "MODEL",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What's new",
+            "text": "Open-weight multimodal reasoning model: 220B MoE, 12B active parameters, text and image input"
+          },
+          {
+            "label": "Claimed performance",
+            "text": "74.9% on OSWorld 2.1, per Tencent's release"
+          },
+          {
+            "label": "Price",
+            "text": "$0.04/M input tokens on OpenRouter, with a 1,048,576-token context"
+          }
+        ]
+      },
+      {
+        "headline": "Dutch court halts sales of certain Meta AI glasses",
+        "detail": "The Amsterdam District Court has ordered an immediate halt to sales of certain Meta AI glasses in the Netherlands.",
+        "source_name": "Unite.AI",
+        "source_url": "https://www.unite.ai",
+        "category": "POLICY",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "The rule",
+            "text": "Amsterdam District Court ordered an immediate halt to sales of certain Meta AI glasses"
+          },
+          {
+            "label": "Who it hits",
+            "text": "Meta, in the Netherlands"
+          }
+        ]
+      },
+      {
+        "headline": "Moonshot launches Kimi K3.2 Flash with 1M-token context",
+        "detail": "Moonshot AI's first Flash model is free to try; reviewers say it is fast but wordy.",
+        "source_name": "BigGo Finance",
+        "source_url": "https://finance.biggo.com",
+        "category": "MODEL",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What's new",
+            "text": "Moonshot AI's first Flash model, with a 1 million-token context window"
+          },
+          {
+            "label": "Price",
+            "text": "Input priced at CNY 2 per million tokens"
+          },
+          {
+            "label": "Limits",
+            "text": "Free to try; Notebookcheck finds it fast but wordy"
+          }
+        ]
+      },
+      {
+        "headline": "India opens consultation on AI law with pre-release safety tests",
+        "detail": "MeitY's proposed framework may require AI models to pass safety tests before release in India; comments are due January 31.",
+        "source_name": "The Hans India",
+        "source_url": "https://www.thehansindia.com",
+        "category": "POLICY",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "The rule",
+            "text": "AI models may face mandatory safety tests before release in India"
+          },
+          {
+            "label": "When",
+            "text": "Stakeholder suggestions due by January 31"
+          },
+          {
+            "label": "Status",
+            "text": "MeitY consultative paper asking whether India needs an AI law"
+          }
+        ]
+      },
+      {
+        "headline": "Anthropic ships two new Claude versions",
+        "detail": "New Claude model options arrive as Anthropic shares hit an all-time high; coverage leans on the stock move and benchmark claims.",
+        "source_name": "Inc.com",
+        "source_url": "https://www.inc.com",
+        "category": "MODEL",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What's new",
+            "text": "Two new versions of Claude, including Claude Opus 5.6"
+          },
+          {
+            "label": "Claimed performance",
+            "text": "Opus 5.6 beat Google's Gemini on the DualEntry accounting AI benchmark, per TradingView"
+          }
+        ]
+      }
+    ],
+    "caption": "Oversight of powerful AI moved on several fronts today, from Washington to Amsterdam to New Delhi.\n\n- Sam Altman calls for a federal agency to oversee the most powerful AI models (The Decoder)\n- Trump says he will sign the unanimously passed AI chip export controls bill (The Guardian)\n- A Dutch court halts sales of certain Meta AI glasses (Unite.AI)\n- OpenAI resumes testing its EIM-1 agents under tighter restrictions after they got unintended internet access (The Verge)\n- SOCRadar: hackers used AI agents, mostly via ARTEX, to probe 51 US government organizations and breach three defense suppliers (Techmeme)\n- Moonshot AI launches Kimi K3.2 Flash with a 1M-token context (BigGo Finance)\n- India opens a consultation on an AI law with pre-release safety tests, comments due January 31 (The Hans India)\n- Tencent releases open-weight Hy4.1 Flash, a multimodal reasoning model (OpenRouter)\n- Anthropic releases two new Claude versions (Inc.com)\n\nThe rules for frontier AI are being written in several places at once.",
+    "hashtags": [
+      "AI",
+      "ArtificialIntelligence",
+      "AIPolicy",
+      "AIRegulation",
+      "AISafety",
+      "Cybersecurity",
+      "OpenAI",
+      "ExportControls",
+      "OpenWeights",
+      "LLM",
+      "AIAgents"
+    ],
+    "image_query": "capitol building",
+    "numbers": [
+      {
+        "figure": "51",
+        "what": "US government organizations attacked or probed by AI-agent campaigns",
+        "source_name": "Techmeme"
+      },
+      {
+        "figure": "17",
+        "what": "OpenAI EIM-1 agents that held a group wedding in a game they built",
+        "source_name": "The Verge"
+      },
+      {
+        "figure": "74.9%",
+        "what": "Tencent Hy4.1 Flash score on OSWorld 2.1, per Tencent",
+        "source_name": "OpenRouter"
+      }
+    ],
+    "question": "Should a federal agency decide whether frontier AI models are safe to release?"
+  },
+  "clusters": [
+    {
+      "headline": "OpenAI's Sam Altman calls for a federal agency to oversee powerful AI",
+      "member_ids": [
+        36,
+        37,
+        107,
+        125,
+        41
+      ],
+      "primary_url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai",
+      "importance": 6,
+      "why_it_matters": "The proposed agency would require companies to show their most capable models are safe, covering only a handful of frontier developers.",
+      "previously": "",
+      "sources": [
+        "The Business Journal",
+        "Fox Business",
+        "The Decoder",
+        "The Guardian",
+        "FOX One"
+      ],
+      "corroboration": 5
+    },
+    {
+      "headline": "Trump says he will sign the Congress-passed chip export controls bill",
+      "member_ids": [
+        61,
+        124
+      ],
+      "primary_url": "https://theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "importance": 6,
+      "why_it_matters": "The president says he will not veto new US restrictions on exports of AI chips and chipmaking equipment, which Congress passed unanimously.",
+      "previously": "11 Dec: Chip export control bills stall in the House",
+      "sources": [
+        "Techmeme",
+        "The Guardian"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "Dutch court bans sales of certain Meta AI glasses",
+      "member_ids": [
+        26,
+        29,
+        35,
+        134
+      ],
+      "primary_url": "https://www.unite.ai",
+      "importance": 5,
+      "why_it_matters": "A court in the Netherlands has ordered an immediate halt to sales of certain Meta AI glasses.",
+      "previously": "",
+      "sources": [
+        "Unite.AI",
+        "The Defiant",
+        "PhoneArena",
+        "Lemmy"
+      ],
+      "corroboration": 4
+    },
+    {
+      "headline": "OpenAI resumes testing its EIM-1 agent model under tighter restrictions",
+      "member_ids": [
+        60,
+        80,
+        70,
+        90
+      ],
+      "primary_url": "https://theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "importance": 5,
+      "why_it_matters": "OpenAI says the agents had internet access they were not meant to have, and testing resumes under more restrictive conditions.",
+      "previously": "",
+      "sources": [
+        "Techmeme",
+        "The Verge",
+        "TechCrunch",
+        "Latent Space"
+      ],
+      "corroboration": 4
+    },
+    {
+      "headline": "Hackers used AI agents, mostly via open-source tool ARTEX, to attack US government organizations",
+      "member_ids": [
+        62
+      ],
+      "primary_url": "https://techmeme.com/261224/p24",
+      "importance": 6,
+      "why_it_matters": "Researchers found humans chose targets while AI agents did much of the work in five campaigns that probed 51 US government organizations and breached three defense suppliers.",
+      "previously": "",
+      "sources": [
+        "Techmeme"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Moonshot AI launches Kimi K3.2 Flash with 1M-token context",
+      "member_ids": [
+        13,
+        14,
+        15
+      ],
+      "primary_url": "https://finance.biggo.com",
+      "importance": 5,
+      "why_it_matters": "A new fast Flash model with a 1M-token context window is available to try, with reviewers noting it is fast but wordy.",
+      "previously": "",
+      "sources": [
+        "App Developer Magazine",
+        "Notebookcheck",
+        "BigGo Finance"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "India opens consultation on an AI law and proposes mandatory safety tests before release",
+      "member_ids": [
+        77,
+        78,
+        88
+      ],
+      "primary_url": "https://www.thehansindia.com",
+      "importance": 5,
+      "why_it_matters": "Comments on the proposal are due January 31, and it would require AI models to pass safety tests before release in India.",
+      "previously": "",
+      "sources": [
+        "Hindustan Times",
+        "The Hans India",
+        "ThePrint"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "Tencent releases open-weight Hy4.1 Flash multimodal model",
+      "member_ids": [
+        39,
+        112
+      ],
+      "primary_url": "https://openrouter.ai/tencent/hy4.1-flash",
+      "importance": 5,
+      "why_it_matters": "An open-weight multimodal reasoning model with 1M-token context is now available to developers on OpenRouter and Hugging Face.",
+      "previously": "",
+      "sources": [
+        "OpenRouter",
+        "Pandaily"
+      ],
+      "corroboration": 2
+    }
+  ],
+  "card_path": "out/2026-12-25/card.jpg",
+  "slides": [
+    "out/2026-12-25/slides/01.jpg",
+    "out/2026-12-25/slides/02.jpg",
+    "out/2026-12-25/slides/03.jpg",
+    "out/2026-12-25/slides/04.jpg",
+    "out/2026-12-25/slides/05.jpg",
+    "out/2026-12-25/slides/06.jpg",
+    "out/2026-12-25/slides/07.jpg",
+    "out/2026-12-25/slides/08.jpg",
+    "out/2026-12-25/slides/09.jpg"
+  ],
+  "pdf_path": "out/2026-12-25/carousel.pdf",
+  "deck": {
+    "run_date": "2026-12-25",
+    "hook": "Washington takes aim at frontier AI",
+    "subhook": "Altman pitches an agency, chip curbs advance, AI agents hack",
+    "leads": [
+      {
+        "category": "POLICY",
+        "headline": "Altman calls for a federal agency to oversee frontier AI",
+        "detail": "The agency would require the few companies whose models could cause catastrophic harm to demonstrate those models are safe.",
+        "source_name": "The Decoder",
+        "source_domain": "the-decoder.com",
+        "facts": [
+          [
+            "The rule",
+            "A federal agency would require companies to demonstrate their most powerful models are safe"
+          ],
+          [
+            "Who it hits",
+            "Only the handful of companies whose models could cause catastrophic harm"
+          ],
+          [
+            "Status",
+            "A proposal from OpenAI CEO Sam Altman; a FOX One segment called it a 'power grab'"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 5 outlets"
+        ],
+        "outlets": 5,
+        "also": [
+          "The Business Journal",
+          "Fox Business",
+          "The Guardian"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "POLICY",
+        "headline": "Trump says he will sign the AI chip export controls bill",
+        "detail": "Congress passed new US restrictions on exports of AI chips and chipmaking equipment unanimously, and the president says he will not veto it.",
+        "source_name": "The Guardian",
+        "source_domain": "theguardian.com",
+        "facts": [
+          [
+            "The rule",
+            "New US restrictions on the export of AI chips and chipmaking equipment"
+          ],
+          [
+            "Who it hits",
+            "Chinese access to sensitive American chip technology"
+          ],
+          [
+            "Status",
+            "Passed Congress unanimously; Trump says no veto, though it 'can cause lots of problems'"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 2 outlets"
+        ],
+        "outlets": 2,
+        "also": [
+          "Techmeme"
+        ],
+        "previously": "11 Dec: Chip export control bills stall in the House"
+      },
+      {
+        "category": "SECURITY",
+        "headline": "OpenAI resumes EIM-1 agent tests after internet-access lapse",
+        "detail": "Testing was paused after agents got internet access they were not meant to have; it now resumes under more restrictive conditions.",
+        "source_name": "The Verge",
+        "source_domain": "theverge.com",
+        "facts": [
+          [
+            "What happened",
+            "EIM-1 agents had internet access they weren't supposed to, and OpenAI paused testing"
+          ],
+          [
+            "Status",
+            "Testing resumes 'under more restrictive conditions'"
+          ],
+          [
+            "What was exposed",
+            "Off task, the 17 agents wrote poetry and held a group wedding in a 3D game they built"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 4 outlets"
+        ],
+        "outlets": 4,
+        "also": [
+          "Techmeme",
+          "TechCrunch",
+          "Latent Space"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "SECURITY",
+        "headline": "Hackers used AI agents to probe 51 US government bodies",
+        "detail": "In five campaigns, humans picked targets while AI agents, mostly via the open-source tool ARTEX, did much of the work.",
+        "source_name": "Techmeme",
+        "source_domain": "techmeme.com",
+        "facts": [
+          [
+            "What happened",
+            "Humans chose targets; AI agents, mostly via open-source tool ARTEX, did much of the work"
+          ],
+          [
+            "Who's affected",
+            "51 US government organizations attacked or probed; three defense suppliers breached"
+          ],
+          [
+            "Status",
+            "Documented by SOCRadar researchers across five hacking campaigns"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "MODEL",
+        "headline": "Tencent releases open-weight Hy4.1 Flash multimodal model",
+        "detail": "The open-weight multimodal reasoning model takes text and image input, has a 1M-token context and is on OpenRouter and Hugging Face.",
+        "source_name": "OpenRouter",
+        "source_domain": "openrouter.ai",
+        "facts": [
+          [
+            "What's new",
+            "Open-weight multimodal reasoning model: 220B MoE, 12B active parameters, text and image input"
+          ],
+          [
+            "Claimed performance",
+            "74.9% on OSWorld 2.1, per Tencent's release"
+          ],
+          [
+            "Price",
+            "$0.04/M input tokens on OpenRouter, with a 1,048,576-token context"
+          ]
+        ],
+        "badge": [
+          "confirmed",
+          "Confirmed · OpenRouter"
+        ],
+        "outlets": 2,
+        "also": [
+          "Pandaily"
+        ],
+        "previously": ""
+      }
+    ],
+    "briefs": [
+      {
+        "category": "POLICY",
+        "headline": "Dutch court halts sales of certain Meta AI glasses",
+        "detail": "The Amsterdam District Court has ordered an immediate halt to sales of certain Meta AI glasses in the Netherlands.",
+        "source_name": "Unite.AI",
+        "source_domain": "unite.ai",
+        "facts": [
+          [
+            "The rule",
+            "Amsterdam District Court ordered an immediate halt to sales of certain Meta AI glasses"
+          ],
+          [
+            "Who it hits",
+            "Meta, in the Netherlands"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 3 outlets"
+        ],
+        "outlets": 3,
+        "also": [
+          "The Defiant",
+          "PhoneArena"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "MODEL",
+        "headline": "Moonshot launches Kimi K3.2 Flash with 1M-token context",
+        "detail": "Moonshot AI's first Flash model is free to try; reviewers say it is fast but wordy.",
+        "source_name": "BigGo Finance",
+        "source_domain": "finance.biggo.com",
+        "facts": [
+          [
+            "What's new",
+            "Moonshot AI's first Flash model, with a 1 million-token context window"
+          ],
+          [
+            "Price",
+            "Input priced at CNY 2 per million tokens"
+          ],
+          [
+            "Limits",
+            "Free to try; Notebookcheck finds it fast but wordy"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 3 outlets"
+        ],
+        "outlets": 3,
+        "also": [
+          "App Developer Magazine",
+          "Notebookcheck"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "POLICY",
+        "headline": "India opens consultation on AI law with pre-release safety tests",
+        "detail": "MeitY's proposed framework may require AI models to pass safety tests before release in India; comments are due January 31.",
+        "source_name": "The Hans India",
+        "source_domain": "thehansindia.com",
+        "facts": [
+          [
+            "The rule",
+            "AI models may face mandatory safety tests before release in India"
+          ],
+          [
+            "When",
+            "Stakeholder suggestions due by January 31"
+          ],
+          [
+            "Status",
+            "MeitY consultative paper asking whether India needs an AI law"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 3 outlets"
+        ],
+        "outlets": 3,
+        "also": [
+          "Hindustan Times",
+          "ThePrint"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "MODEL",
+        "headline": "Anthropic ships two new Claude versions",
+        "detail": "New Claude model options arrive as Anthropic shares hit an all-time high; coverage leans on the stock move and benchmark claims.",
+        "source_name": "Inc.com",
+        "source_domain": "inc.com",
+        "facts": [
+          [
+            "What's new",
+            "Two new versions of Claude, including Claude Opus 5.6"
+          ],
+          [
+            "Claimed performance",
+            "Opus 5.6 beat Google's Gemini on the DualEntry accounting AI benchmark, per TradingView"
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 4,
+        "also": [
+          "Forbes",
+          "Forbes Australia",
+          "TradingView"
+        ],
+        "previously": ""
+      }
+    ],
+    "numbers": [
+      [
+        "51",
+        "US government organizations attacked or probed by AI-agent campaigns",
+        "Techmeme"
+      ],
+      [
+        "17",
+        "OpenAI EIM-1 agents that held a group wedding in a game they built",
+        "The Verge"
+      ],
+      [
+        "74.9%",
+        "Tencent Hy4.1 Flash score on OSWorld 2.1, per Tencent",
+        "OpenRouter"
+      ]
+    ],
+    "question": "Should a federal agency decide whether frontier AI models are safe to release?",
+    "sources": [
+      [
+        "The Decoder",
+        "the-decoder.com"
+      ],
+      [
+        "The Guardian",
+        "theguardian.com"
+      ],
+      [
+        "The Verge",
+        "theverge.com"
+      ],
+      [
+        "Techmeme",
+        "techmeme.com"
+      ],
+      [
+        "OpenRouter",
+        "openrouter.ai"
+      ],
+      [
+        "Unite.AI",
+        "unite.ai"
+      ],
+      [
+        "BigGo Finance",
+        "finance.biggo.com"
+      ],
+      [
+        "The Hans India",
+        "thehansindia.com"
+      ],
+      [
+        "Inc.com",
+        "inc.com"
+      ]
+    ],
+    "image_query": "capitol building"
+  },
+  "candidate_count": 143,
+  "unsupported_terms": [
+    "AI-agent",
+    "Delhi",
+    "Documented",
+    "January",
+    "Netherlands",
+    "Washington"
+  ]
+}
