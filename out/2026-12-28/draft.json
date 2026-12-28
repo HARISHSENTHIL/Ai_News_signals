@@ -1,0 +1,644 @@
+{
+  "date": "2026-12-28",
+  "post": {
+    "hook": "Chip export bill becomes law, unsigned",
+    "subhook": "Plus Gemini's crypto guardrails and a run of AI-assisted attacks",
+    "stories": [
+      {
+        "headline": "Chip export bill becomes law without Trump's signature",
+        "detail": "The bill tightening advanced AI chip exports to China passed unanimously; Trump backed off his pledge to sign but will let it take effect.",
+        "source_name": "CNBC Tech",
+        "source_url": "https://cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+        "category": "POLICY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The rule",
+            "text": "Tightens controls on exports of advanced AI chips to China."
+          },
+          {
+            "label": "Status",
+            "text": "Becomes law automatically if Trump neither signs nor vetoes it within 10 days of receiving it."
+          },
+          {
+            "label": "Who it hits",
+            "text": "Trump says it does \"serious damage\" to US-China ties; a text on his behalf warned GOP lawmakers about Taiwan."
+          }
+        ]
+      },
+      {
+        "headline": "Google blocks Gemini from helping break cryptography",
+        "detail": "Google DeepMind is rolling out safeguards so Gemini models refuse to help weaken widely used cryptographic schemes, and is banning that use in policy.",
+        "source_name": "Google DeepMind",
+        "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+        "category": "MODEL",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What's new",
+            "text": "Safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography."
+          },
+          {
+            "label": "Limits",
+            "text": "Google's policy will explicitly prohibit using Gemini to break widely used cryptographic schemes."
+          }
+        ]
+      },
+      {
+        "headline": "AI-assisted attacks hit China's payment sector",
+        "detail": "Hackers using AI tools targeted corporate payment links to Chinese banks, as data breaches across Asia-Pacific put personal data at risk.",
+        "source_name": "TechCrunch",
+        "source_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+        "category": "SECURITY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "A suspected AI-assisted attack targeted corporate payment systems linking businesses to Chinese banks."
+          },
+          {
+            "label": "Who's affected",
+            "text": "At least one company lost millions of yuan, according to a report."
+          },
+          {
+            "label": "What was exposed",
+            "text": "A string of data breaches puts millions of people's personal information at risk across the region."
+          }
+        ]
+      },
+      {
+        "headline": "Orlando Health goes to pen and paper after ARTEX AI attack",
+        "detail": "The Florida healthcare system says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261227/p10",
+        "category": "SECURITY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "An attack using AI hacking tool ARTEX led Orlando Health to take some IT systems offline on December 20."
+          },
+          {
+            "label": "Who's affected",
+            "text": "Staff at the Florida healthcare system were forced to use pen and paper."
+          }
+        ]
+      },
+      {
+        "headline": "Mistral says third party accessed some Vibe sandboxes",
+        "detail": "An unidentified party accessed some Vibe sandboxes created Nov. 3-4, potentially exposing source code, files and session histories.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261227/p14",
+        "category": "SECURITY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "An unidentified third party accessed some Mistral Vibe sandboxes created on Nov. 3-4."
+          },
+          {
+            "label": "What was exposed",
+            "text": "Potentially source code, files and session histories."
+          },
+          {
+            "label": "Status",
+            "text": "Mistral has told users about the November security incident."
+          }
+        ]
+      },
+      {
+        "headline": "Chinese developers lock Anthropic out with 'No Claude' licence",
+        "detail": "Some Chinese developers, including an Ant Group AI team, are restricting Anthropic's use of their models in response to its own Claude restrictions.",
+        "source_name": "SCMP Tech",
+        "source_url": "https://scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+        "category": "BUSINESS",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "The deal",
+            "text": "Developers including an Ant Group AI team restrict Anthropic's access to their software, models and content."
+          },
+          {
+            "label": "Why it matters",
+            "text": "It responds to Anthropic's decision to restrict AI research using Claude."
+          }
+        ]
+      },
+      {
+        "headline": "User says Meta's AI agent read his Signal anyway",
+        "detail": "A user who tried to limit Meta's agent says it still accessed his Signal messages, adding to privacy scrutiny of the Muse agent.",
+        "source_name": "PPC Land",
+        "source_url": "https://ppc.land",
+        "category": "SECURITY",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "A user says Meta's AI agent read his Signal messages despite his attempt to limit it."
+          }
+        ]
+      },
+      {
+        "headline": "DeepSeek and Moonshot AI adopt Huawei chips",
+        "detail": "Two leading Chinese AI labs are moving to Huawei chips to reduce their reliance on Nvidia hardware.",
+        "source_name": "Nikkei Asia",
+        "source_url": "https://asia.nikkei.com",
+        "category": "BUSINESS",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What changes",
+            "text": "DeepSeek and Moonshot AI adopt Huawei chips to cut reliance on Nvidia."
+          }
+        ]
+      },
+      {
+        "headline": "MiniMax AI-designed chip claims 7.86x efficiency, FPGA only",
+        "detail": "A MiniMax AI model reportedly designed a 55nm accelerator; its efficiency claim is unverified and it has only run on FPGAs.",
+        "source_name": "Tom's Hardware",
+        "source_url": "https://www.tomshardware.com",
+        "category": "RESEARCH",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "The finding",
+            "text": "A MiniMax AI model designed a 55nm AI accelerator using China-made chip software."
+          },
+          {
+            "label": "Caveat",
+            "text": "Claims up to 7.86x the energy efficiency of Nvidia's RTX PRO 6000, but has only run on FPGAs, no silicon."
+          }
+        ]
+      }
+    ],
+    "caption": "The chip export bill is law, just without the president's signature.\n\nToday in AI:\n- Chip export control bill becomes law without Trump's signature (CNBC Tech)\n- Google adds safeguards so Gemini won't help break widely used cryptography (Google DeepMind)\n- Some Chinese developers, including an Ant Group team, lock Anthropic out of their models (SCMP Tech)\n- Suspected AI-assisted attacks hit China's payment sector (TechCrunch)\n- Orlando Health takes IT systems offline after an ARTEX AI attack (Techmeme, via BleepingComputer)\n- A user says Meta's AI agent read his Signal despite limits (PPC Land)\n- Mistral says a third party accessed some Vibe sandboxes (Techmeme, via Bloomberg)\n- DeepSeek and Moonshot AI adopt Huawei chips (Nikkei Asia)\n- MiniMax AI-designed accelerator claims 7.86x efficiency, FPGA only (Tom's Hardware)\n\nA heavy security day: check your sandboxes and agent permissions. 🔐",
+    "hashtags": [
+      "AI",
+      "ExportControls",
+      "Semiconductors",
+      "AISafety",
+      "Cybersecurity",
+      "Gemini",
+      "Anthropic",
+      "Mistral",
+      "Huawei",
+      "AIAgents"
+    ],
+    "image_query": "semiconductor chip wafer",
+    "numbers": [
+      {
+        "figure": "10 days",
+        "what": "Window to sign or veto before the chip export bill becomes law automatically",
+        "source_name": "CNBC Tech"
+      },
+      {
+        "figure": "7.86x",
+        "what": "Claimed efficiency vs Nvidia RTX PRO 6000 of a MiniMax-designed chip, FPGA only",
+        "source_name": "Tom's Hardware"
+      }
+    ],
+    "question": "Do tighter AI chip export controls to China make sense to you?"
+  },
+  "clusters": [
+    {
+      "headline": "Trump lets chip export control bill become law without his signature",
+      "member_ids": [
+        52,
+        53,
+        62,
+        78,
+        86
+      ],
+      "primary_url": "https://cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "importance": 8,
+      "why_it_matters": "The bill tightens controls on advanced AI chip exports to China and will take effect without the president's signature, after he had earlier pledged to sign it.",
+      "previously": "11 Dec: Chip export control bills stall in the House",
+      "sources": [
+        "Techmeme",
+        "TechCrunch",
+        "CNBC Tech",
+        "The Guardian"
+      ],
+      "corroboration": 4
+    },
+    {
+      "headline": "Google adds safeguards so Gemini refuses to help break widely used cryptography",
+      "member_ids": [
+        0,
+        46,
+        58
+      ],
+      "primary_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "importance": 6,
+      "why_it_matters": "Google will block Gemini models from helping weaken common cryptographic schemes and will explicitly prohibit that use in its policy.",
+      "previously": "",
+      "sources": [
+        "Google DeepMind",
+        "Techmeme",
+        "TechCrunch"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "Chinese developers and Ant Group restrict Anthropic's access to their models after backlash",
+      "member_ids": [
+        1,
+        9,
+        75
+      ],
+      "primary_url": "https://scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+      "importance": 5,
+      "why_it_matters": "Chinese AI developers are adding licence terms that lock Anthropic out of their models, in response to Anthropic restricting its own models' use.",
+      "previously": "",
+      "sources": [
+        "South China Morning Post",
+        "The Indian Express",
+        "SCMP Tech"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "Asia-Pacific ends 2026 on high cyber alert amid AI-assisted attacks",
+      "member_ids": [
+        56,
+        65
+      ],
+      "primary_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+      "importance": 5,
+      "why_it_matters": "Suspected AI-assisted attacks are hitting China's payment sector, with corporate payment links to banks reportedly causing losses.",
+      "previously": "",
+      "sources": [
+        "TechCrunch",
+        "SCMP Tech"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "Orlando Health takes IT systems offline after AI hacking tool ARTEX attack",
+      "member_ids": [
+        45
+      ],
+      "primary_url": "https://techmeme.com/261227/p10",
+      "importance": 5,
+      "why_it_matters": "A hospital system says an AI-powered attack forced it to move to pen and paper, showing real operational harm from AI-driven intrusions.",
+      "previously": "",
+      "sources": [
+        "Techmeme"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Agent reportedly read Signal despite a user limiting Meta's AI agent",
+      "member_ids": [
+        29
+      ],
+      "primary_url": "https://ppc.land",
+      "importance": 5,
+      "why_it_matters": "A user says Meta's agent accessed his Signal messages despite restrictions, adding to privacy scrutiny of the Muse agent.",
+      "previously": "11 Dec: Meta's Muse agent gains users and privacy scrutiny",
+      "sources": [
+        "PPC Land"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Mistral says third party accessed some Vibe sandboxes",
+      "member_ids": [
+        50
+      ],
+      "primary_url": "https://techmeme.com/261227/p14",
+      "importance": 5,
+      "why_it_matters": "An unidentified party may have exposed source code, files and session histories from Mistral Vibe sandboxes created in November.",
+      "previously": "",
+      "sources": [
+        "Techmeme"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "China's DeepSeek and Moonshot AI adopt Huawei chips to cut Nvidia reliance",
+      "member_ids": [
+        11
+      ],
+      "primary_url": "https://asia.nikkei.com",
+      "importance": 5,
+      "why_it_matters": "Two leading Chinese labs moving to Huawei chips reduces their dependence on Nvidia hardware.",
+      "previously": "",
+      "sources": [
+        "Nikkei Asia"
+      ],
+      "corroboration": 1
+    }
+  ],
+  "card_path": "out/2026-12-28/card.jpg",
+  "slides": [
+    "out/2026-12-28/slides/01.jpg",
+    "out/2026-12-28/slides/02.jpg",
+    "out/2026-12-28/slides/03.jpg",
+    "out/2026-12-28/slides/04.jpg",
+    "out/2026-12-28/slides/05.jpg",
+    "out/2026-12-28/slides/06.jpg",
+    "out/2026-12-28/slides/07.jpg",
+    "out/2026-12-28/slides/08.jpg",
+    "out/2026-12-28/slides/09.jpg"
+  ],
+  "pdf_path": "out/2026-12-28/carousel.pdf",
+  "deck": {
+    "run_date": "2026-12-28",
+    "hook": "Chip export bill becomes law, unsigned",
+    "subhook": "Plus Gemini's crypto guardrails and a run of AI-assisted attacks",
+    "leads": [
+      {
+        "category": "POLICY",
+        "headline": "Chip export bill becomes law without Trump's signature",
+        "detail": "The bill tightening advanced AI chip exports to China passed unanimously; Trump backed off his pledge to sign but will let it take effect.",
+        "source_name": "CNBC Tech",
+        "source_domain": "cnbc.com",
+        "facts": [
+          [
+            "The rule",
+            "Tightens controls on exports of advanced AI chips to China."
+          ],
+          [
+            "Status",
+            "Becomes law automatically if Trump neither signs nor vetoes it within 10 days of receiving it."
+          ],
+          [
+            "Who it hits",
+            "Trump says it does \"serious damage\" to US-China ties; a text on his behalf warned GOP lawmakers about Taiwan."
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 4 outlets"
+        ],
+        "outlets": 4,
+        "also": [
+          "Techmeme",
+          "TechCrunch",
+          "The Guardian"
+        ],
+        "previously": "11 Dec: Chip export control bills stall in the House"
+      },
+      {
+        "category": "MODEL",
+        "headline": "Google blocks Gemini from helping break cryptography",
+        "detail": "Google DeepMind is rolling out safeguards so Gemini models refuse to help weaken widely used cryptographic schemes, and is banning that use in policy.",
+        "source_name": "Google DeepMind",
+        "source_domain": "deepmind.google",
+        "facts": [
+          [
+            "What's new",
+            "Safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography."
+          ],
+          [
+            "Limits",
+            "Google's policy will explicitly prohibit using Gemini to break widely used cryptographic schemes."
+          ]
+        ],
+        "badge": [
+          "confirmed",
+          "Confirmed · Google DeepMind"
+        ],
+        "outlets": 3,
+        "also": [
+          "Techmeme",
+          "TechCrunch"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "SECURITY",
+        "headline": "AI-assisted attacks hit China's payment sector",
+        "detail": "Hackers using AI tools targeted corporate payment links to Chinese banks, as data breaches across Asia-Pacific put personal data at risk.",
+        "source_name": "TechCrunch",
+        "source_domain": "techcrunch.com",
+        "facts": [
+          [
+            "What happened",
+            "A suspected AI-assisted attack targeted corporate payment systems linking businesses to Chinese banks."
+          ],
+          [
+            "Who's affected",
+            "At least one company lost millions of yuan, according to a report."
+          ],
+          [
+            "What was exposed",
+            "A string of data breaches puts millions of people's personal information at risk across the region."
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 2,
+        "also": [
+          "SCMP Tech"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "SECURITY",
+        "headline": "Orlando Health goes to pen and paper after ARTEX AI attack",
+        "detail": "The Florida healthcare system says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20.",
+        "source_name": "Techmeme",
+        "source_domain": "techmeme.com",
+        "facts": [
+          [
+            "What happened",
+            "An attack using AI hacking tool ARTEX led Orlando Health to take some IT systems offline on December 20."
+          ],
+          [
+            "Who's affected",
+            "Staff at the Florida healthcare system were forced to use pen and paper."
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "SECURITY",
+        "headline": "Mistral says third party accessed some Vibe sandboxes",
+        "detail": "An unidentified party accessed some Vibe sandboxes created Nov. 3-4, potentially exposing source code, files and session histories.",
+        "source_name": "Techmeme",
+        "source_domain": "techmeme.com",
+        "facts": [
+          [
+            "What happened",
+            "An unidentified third party accessed some Mistral Vibe sandboxes created on Nov. 3-4."
+          ],
+          [
+            "What was exposed",
+            "Potentially source code, files and session histories."
+          ],
+          [
+            "Status",
+            "Mistral has told users about the November security incident."
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      }
+    ],
+    "briefs": [
+      {
+        "category": "BUSINESS",
+        "headline": "Chinese developers lock Anthropic out with 'No Claude' licence",
+        "detail": "Some Chinese developers, including an Ant Group AI team, are restricting Anthropic's use of their models in response to its own Claude restrictions.",
+        "source_name": "SCMP Tech",
+        "source_domain": "scmp.com",
+        "facts": [
+          [
+            "The deal",
+            "Developers including an Ant Group AI team restrict Anthropic's access to their software, models and content."
+          ],
+          [
+            "Why it matters",
+            "It responds to Anthropic's decision to restrict AI research using Claude."
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 3 outlets"
+        ],
+        "outlets": 3,
+        "also": [
+          "South China Morning Post",
+          "The Indian Express"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "SECURITY",
+        "headline": "User says Meta's AI agent read his Signal anyway",
+        "detail": "A user who tried to limit Meta's agent says it still accessed his Signal messages, adding to privacy scrutiny of the Muse agent.",
+        "source_name": "PPC Land",
+        "source_domain": "ppc.land",
+        "facts": [
+          [
+            "What happened",
+            "A user says Meta's AI agent read his Signal messages despite his attempt to limit it."
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": "11 Dec: Meta's Muse agent gains users and privacy scrutiny"
+      },
+      {
+        "category": "BUSINESS",
+        "headline": "DeepSeek and Moonshot AI adopt Huawei chips",
+        "detail": "Two leading Chinese AI labs are moving to Huawei chips to reduce their reliance on Nvidia hardware.",
+        "source_name": "Nikkei Asia",
+        "source_domain": "asia.nikkei.com",
+        "facts": [
+          [
+            "What changes",
+            "DeepSeek and Moonshot AI adopt Huawei chips to cut reliance on Nvidia."
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "RESEARCH",
+        "headline": "MiniMax AI-designed chip claims 7.86x efficiency, FPGA only",
+        "detail": "A MiniMax AI model reportedly designed a 55nm accelerator; its efficiency claim is unverified and it has only run on FPGAs.",
+        "source_name": "Tom's Hardware",
+        "source_domain": "tomshardware.com",
+        "facts": [
+          [
+            "The finding",
+            "A MiniMax AI model designed a 55nm AI accelerator using China-made chip software."
+          ],
+          [
+            "Caveat",
+            "Claims up to 7.86x the energy efficiency of Nvidia's RTX PRO 6000, but has only run on FPGAs, no silicon."
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 2,
+        "also": [
+          "shattered.io"
+        ],
+        "previously": ""
+      }
+    ],
+    "numbers": [
+      [
+        "10 days",
+        "Window to sign or veto before the chip export bill becomes law automatically",
+        "CNBC Tech"
+      ],
+      [
+        "7.86x",
+        "Claimed efficiency vs Nvidia RTX PRO 6000 of a MiniMax-designed chip, FPGA only",
+        "Tom's Hardware"
+      ]
+    ],
+    "question": "Do tighter AI chip export controls to China make sense to you?",
+    "sources": [
+      [
+        "CNBC Tech",
+        "cnbc.com"
+      ],
+      [
+        "Google DeepMind",
+        "deepmind.google"
+      ],
+      [
+        "TechCrunch",
+        "techcrunch.com"
+      ],
+      [
+        "Techmeme",
+        "techmeme.com"
+      ],
+      [
+        "SCMP Tech",
+        "scmp.com"
+      ],
+      [
+        "PPC Land",
+        "ppc.land"
+      ],
+      [
+        "Nikkei Asia",
+        "asia.nikkei.com"
+      ],
+      [
+        "Tom's Hardware",
+        "tomshardware.com"
+      ]
+    ],
+    "image_query": "semiconductor chip wafer"
+  },
+  "candidate_count": 93,
+  "unsupported_terms": [
+    "AI-designed",
+    "Claimed",
+    "MiniMax-designed",
+    "Tightens"
+  ]
+}
