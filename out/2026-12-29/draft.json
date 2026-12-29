@@ -1,0 +1,716 @@
+{
+  "date": "2026-12-29",
+  "post": {
+    "hook": "Claude Desktop test draws privacy backlash",
+    "subhook": "Plus: US chip export law, Megaspeed charges, Google limits agents",
+    "stories": [
+      {
+        "headline": "Anthropic pulls Claude Desktop device-profiling test",
+        "detail": "A user reported a module called \"Umber Finch\" running system queries and tracking keyboard and mouse activity; Anthropic shut the test down.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps",
+        "category": "SECURITY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Anthropic shut down a device verification test in Claude Desktop after a user report"
+          },
+          {
+            "label": "What was exposed",
+            "text": "A module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity"
+          },
+          {
+            "label": "Status",
+            "text": "Anthropic says the module was designed to detect account farms; the test has been removed"
+          }
+        ]
+      },
+      {
+        "headline": "US AI chip export bill becomes law without Trump's signature",
+        "detail": "Trump called the Export Controls Modernization Act \"misguided\" but will neither sign nor veto it, letting it become law.",
+        "source_name": "The Verge",
+        "source_url": "https://theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+        "category": "POLICY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The rule",
+            "text": "Tightens China's access to advanced AI chips and bars it from buying new lithography machines"
+          },
+          {
+            "label": "Who it hits",
+            "text": "A servicing rule on existing tools could hit Chinese foundries and global equipment makers"
+          },
+          {
+            "label": "Status",
+            "text": "Trump won't sign or veto it, so it becomes law without his signature"
+          }
+        ]
+      },
+      {
+        "headline": "Singapore charges Megaspeed over 576 Nvidia-powered servers",
+        "detail": "Prosecutors allege the servers, worth $161.84 million, were criminal proceeds, extending the chip diversion case beyond the US.",
+        "source_name": "CNBC Tech",
+        "source_url": "https://cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+        "category": "NEWS",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Megaspeed charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million"
+          },
+          {
+            "label": "The claim",
+            "text": "Prosecutors allege the servers were proceeds of crime"
+          },
+          {
+            "label": "Why it matters",
+            "text": "Megaspeed is under US investigation for allegedly helping smuggle Nvidia AI chips to China"
+          }
+        ]
+      },
+      {
+        "headline": "Google to require permission for AI agents on Ad Manager",
+        "detail": "From January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027",
+        "category": "POLICY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The rule",
+            "text": "AI agents and autonomous browsers need Google's permission to access Ad Manager"
+          },
+          {
+            "label": "When",
+            "text": "Starting January 2027"
+          },
+          {
+            "label": "Status",
+            "text": "Google Ads already has similar restrictions; Google says there's no blanket ban on AI agents"
+          }
+        ]
+      },
+      {
+        "headline": "DeepMind adds Gemini safeguards against breaking encryption",
+        "detail": "New safeguards cover the latest Gemini models, Carbon and Neon, with a usage policy update planned as AI raises encryption risk.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption",
+        "category": "SECURITY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Safeguards rolled out for Gemini models Carbon and Neon to stop help with breaking encryption"
+          },
+          {
+            "label": "Status",
+            "text": "Google DeepMind plans to update its usage policy"
+          },
+          {
+            "label": "What to do",
+            "text": "The NSA and CISA have called for a faster shift to quantum-resistant encryption"
+          }
+        ]
+      },
+      {
+        "headline": "Anthropic engineer: Claude should be allowed to kill in some cases",
+        "detail": "The engineer compared lethal AI autonomy to police, military and congressionally authorized acts of war, drawing strong reaction.",
+        "source_name": "Tom's Hardware",
+        "source_url": "https://www.tomshardware.com",
+        "category": "NEWS",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "The claim",
+            "text": "Claude 'should be allowed to kill in some circumstances', per an Anthropic engineer"
+          },
+          {
+            "label": "Why it matters",
+            "text": "Compares lethal AI autonomy to police, military and congressionally authorized acts of war"
+          }
+        ]
+      },
+      {
+        "headline": "India's MeitY asks for views on an AI-specific law",
+        "detail": "The proposed paper covers risk assessments for companies, human review for people and a possible AI safety institute.",
+        "source_name": "Moneylife",
+        "source_url": "https://www.moneylife.in",
+        "category": "POLICY",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "The rule",
+            "text": "MeitY seeks public comments on AI regulation and the need for an AI-specific law"
+          },
+          {
+            "label": "Who it hits",
+            "text": "Risk assessments for companies, human review rights for people"
+          },
+          {
+            "label": "Status",
+            "text": "The paper also floats a safety institute and risk-based rules"
+          }
+        ]
+      },
+      {
+        "headline": "Amazon fixes Health AI assistant after prompt manipulation",
+        "detail": "Rein Security says basic prompts got the assistant to identify vulnerabilities in its own code; Amazon implemented fixes.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261228/p22",
+        "category": "SECURITY",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Rein Security manipulated Amazon's Health AI assistant with basic prompts"
+          },
+          {
+            "label": "What was exposed",
+            "text": "Vulnerabilities in its code that could be tapped by hackers"
+          },
+          {
+            "label": "Status",
+            "text": "Amazon implemented fixes"
+          }
+        ]
+      },
+      {
+        "headline": "AI-enabled attacks hit bank payment links in China",
+        "detail": "Corporate accountants across mainland China were called in over the weekend to disconnect computers from the internet.",
+        "source_name": "SCMP Tech",
+        "source_url": "https://scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links",
+        "category": "SECURITY",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "A wave of AI-enabled cyberattacks is targeting mainland China's financial systems"
+          },
+          {
+            "label": "Who's affected",
+            "text": "Companies using bank-to-company payment links"
+          },
+          {
+            "label": "Status",
+            "text": "Accountants were called back to offices to disconnect computers from the internet"
+          }
+        ]
+      }
+    ],
+    "caption": "Anthropic has pulled a Claude Desktop test after a user found a module profiling devices and tracking input activity.\n\nToday's stories:\n- Anthropic removes the \"Umber Finch\" device verification test from Claude Desktop (The Decoder)\n- The US AI chip export control bill becomes law without Trump's signature (The Verge)\n- An Anthropic engineer says Claude should be allowed to kill in some circumstances (Tom's Hardware)\n- Singapore charges Megaspeed over 576 Nvidia-powered servers (CNBC Tech)\n- Google will require permission for AI agents to access Ad Manager from January 2027 (The Decoder)\n- Google DeepMind adds Gemini safeguards against helping break encryption (The Decoder)\n- India's MeitY seeks public views on AI regulation and an AI-specific law (Moneylife)\n- Amazon fixes its Health AI assistant after prompt manipulation by Rein Security (Techmeme)\n- AI-enabled attacks target bank payment links in mainland China (SCMP Tech)\n\nPrivacy, chips and agent access: a day about who controls the machine.",
+    "hashtags": [
+      "AI",
+      "Anthropic",
+      "Claude",
+      "Privacy",
+      "ExportControls",
+      "Nvidia",
+      "AIAgents",
+      "GoogleDeepMind",
+      "Cybersecurity",
+      "AIPolicy"
+    ],
+    "image_query": "laptop keyboard privacy",
+    "numbers": [
+      {
+        "figure": "153",
+        "what": "System queries the Claude Desktop test module reportedly ran",
+        "source_name": "The Decoder"
+      },
+      {
+        "figure": "576",
+        "what": "Nvidia-powered servers at the center of Singapore's Megaspeed charges",
+        "source_name": "CNBC Tech"
+      }
+    ],
+    "question": "Should AI vendors profile users' devices to stop account reselling?"
+  },
+  "clusters": [
+    {
+      "headline": "Anthropic faces backlash over a Claude Desktop monitoring module that was removed after a test",
+      "member_ids": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        48,
+        60,
+        90,
+        91
+      ],
+      "primary_url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps",
+      "importance": 7,
+      "why_it_matters": "Reports say the test profiled devices on some accounts, raising privacy questions about how AI vendors monitor users' computers.",
+      "previously": "",
+      "sources": [
+        "The Information",
+        "Search Engine Journal",
+        "BankInfoSecurity",
+        "Gizmodo",
+        "BleepingComputer",
+        "The Register",
+        "Business Insider",
+        "Futurism",
+        "Decrypt",
+        "Hacker News",
+        "Techmeme",
+        "Analytics India Magazine",
+        "The Decoder"
+      ],
+      "corroboration": 13
+    },
+    {
+      "headline": "Trump lets the AI chip export control bill become law without his signature",
+      "member_ids": [
+        82,
+        100,
+        110,
+        112
+      ],
+      "primary_url": "https://theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "importance": 6,
+      "why_it_matters": "The bill would tighten China's access to advanced AI chips, including a maintenance-servicing provision that could hit Chinese foundries and equipment makers.",
+      "previously": "11 Dec: Chip export control bills stall in the House",
+      "sources": [
+        "The Verge",
+        "SCMP Tech",
+        "The Decoder"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "Anthropic engineer says Claude should be allowed to kill in some circumstances",
+      "member_ids": [
+        5,
+        53,
+        55
+      ],
+      "primary_url": "https://www.tomshardware.com",
+      "importance": 5,
+      "why_it_matters": "Public remarks from a lab engineer on lethal AI autonomy are drawing strong reaction, which bears on how labs frame AI control.",
+      "previously": "",
+      "sources": [
+        "Tom's Hardware",
+        "Hacker News"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "Singapore charges Megaspeed over alleged proceeds from 576 Nvidia-powered servers",
+      "member_ids": [
+        104,
+        126
+      ],
+      "primary_url": "https://cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "importance": 5,
+      "why_it_matters": "The charges extend the Megaspeed chip diversion case beyond the US, as prosecutors allege servers worth $161.84 million were criminal proceeds.",
+      "previously": "9 Dec: US charges men over Nvidia chip diversion to Megaspeed",
+      "sources": [
+        "CNBC Tech",
+        "The Guardian"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "Google will restrict AI agents from accessing Ad Manager starting January 2027",
+      "member_ids": [
+        97
+      ],
+      "primary_url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027",
+      "importance": 5,
+      "why_it_matters": "Agents and autonomous browsers will need Google's permission to access Ad Manager, changing how automated tools can work with ad platforms.",
+      "previously": "",
+      "sources": [
+        "The Decoder"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Google DeepMind adds safeguards to stop Gemini from helping break encryption",
+      "member_ids": [
+        96
+      ],
+      "primary_url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption",
+      "importance": 5,
+      "why_it_matters": "The new safeguards for Gemini models and a planned usage policy update respond to the rising risk AI poses to widely used encryption.",
+      "previously": "",
+      "sources": [
+        "The Decoder"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "India's MeitY seeks public views on AI regulation and a possible AI-specific law",
+      "member_ids": [
+        76,
+        77,
+        78,
+        79
+      ],
+      "primary_url": "https://www.moneylife.in",
+      "importance": 3,
+      "why_it_matters": "India's proposed AI paper covers risk assessments, human review and a safety institute.",
+      "previously": "",
+      "sources": [
+        "CXO Digitalpulse",
+        "The Bar Bulletin",
+        "Moneylife",
+        "MediaNama"
+      ],
+      "corroboration": 4
+    },
+    {
+      "headline": "Amazon's Health AI assistant was manipulated into finding vulnerabilities in its code, and Amazon has fixed it",
+      "member_ids": [
+        66
+      ],
+      "primary_url": "https://techmeme.com/261228/p22",
+      "importance": 4,
+      "why_it_matters": "Researchers used basic prompts to get a health AI tool to reveal code vulnerabilities, and Amazon has implemented fixes.",
+      "previously": "",
+      "sources": [
+        "Techmeme"
+      ],
+      "corroboration": 1
+    }
+  ],
+  "card_path": "out/2026-12-29/card.jpg",
+  "slides": [
+    "out/2026-12-29/slides/01.jpg",
+    "out/2026-12-29/slides/02.jpg",
+    "out/2026-12-29/slides/03.jpg",
+    "out/2026-12-29/slides/04.jpg",
+    "out/2026-12-29/slides/05.jpg",
+    "out/2026-12-29/slides/06.jpg",
+    "out/2026-12-29/slides/07.jpg",
+    "out/2026-12-29/slides/08.jpg",
+    "out/2026-12-29/slides/09.jpg"
+  ],
+  "pdf_path": "out/2026-12-29/carousel.pdf",
+  "deck": {
+    "run_date": "2026-12-29",
+    "hook": "Claude Desktop test draws privacy backlash",
+    "subhook": "Plus: US chip export law, Megaspeed charges, Google limits agents",
+    "leads": [
+      {
+        "category": "SECURITY",
+        "headline": "Anthropic pulls Claude Desktop device-profiling test",
+        "detail": "A user reported a module called \"Umber Finch\" running system queries and tracking keyboard and mouse activity; Anthropic shut the test down.",
+        "source_name": "The Decoder",
+        "source_domain": "the-decoder.com",
+        "facts": [
+          [
+            "What happened",
+            "Anthropic shut down a device verification test in Claude Desktop after a user report"
+          ],
+          [
+            "What was exposed",
+            "A module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity"
+          ],
+          [
+            "Status",
+            "Anthropic says the module was designed to detect account farms; the test has been removed"
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 12,
+        "also": [
+          "The Information",
+          "Search Engine Journal",
+          "BankInfoSecurity"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "POLICY",
+        "headline": "US AI chip export bill becomes law without Trump's signature",
+        "detail": "Trump called the Export Controls Modernization Act \"misguided\" but will neither sign nor veto it, letting it become law.",
+        "source_name": "The Verge",
+        "source_domain": "theverge.com",
+        "facts": [
+          [
+            "The rule",
+            "Tightens China's access to advanced AI chips and bars it from buying new lithography machines"
+          ],
+          [
+            "Who it hits",
+            "A servicing rule on existing tools could hit Chinese foundries and global equipment makers"
+          ],
+          [
+            "Status",
+            "Trump won't sign or veto it, so it becomes law without his signature"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 3 outlets"
+        ],
+        "outlets": 3,
+        "also": [
+          "SCMP Tech",
+          "The Decoder"
+        ],
+        "previously": "11 Dec: Chip export control bills stall in the House"
+      },
+      {
+        "category": "NEWS",
+        "headline": "Singapore charges Megaspeed over 576 Nvidia-powered servers",
+        "detail": "Prosecutors allege the servers, worth $161.84 million, were criminal proceeds, extending the chip diversion case beyond the US.",
+        "source_name": "CNBC Tech",
+        "source_domain": "cnbc.com",
+        "facts": [
+          [
+            "What happened",
+            "Megaspeed charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million"
+          ],
+          [
+            "The claim",
+            "Prosecutors allege the servers were proceeds of crime"
+          ],
+          [
+            "Why it matters",
+            "Megaspeed is under US investigation for allegedly helping smuggle Nvidia AI chips to China"
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 2,
+        "also": [
+          "The Guardian"
+        ],
+        "previously": "9 Dec: US charges men over Nvidia chip diversion to Megaspeed"
+      },
+      {
+        "category": "POLICY",
+        "headline": "Google to require permission for AI agents on Ad Manager",
+        "detail": "From January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager.",
+        "source_name": "The Decoder",
+        "source_domain": "the-decoder.com",
+        "facts": [
+          [
+            "The rule",
+            "AI agents and autonomous browsers need Google's permission to access Ad Manager"
+          ],
+          [
+            "When",
+            "Starting January 2027"
+          ],
+          [
+            "Status",
+            "Google Ads already has similar restrictions; Google says there's no blanket ban on AI agents"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "SECURITY",
+        "headline": "DeepMind adds Gemini safeguards against breaking encryption",
+        "detail": "New safeguards cover the latest Gemini models, Carbon and Neon, with a usage policy update planned as AI raises encryption risk.",
+        "source_name": "The Decoder",
+        "source_domain": "the-decoder.com",
+        "facts": [
+          [
+            "What happened",
+            "Safeguards rolled out for Gemini models Carbon and Neon to stop help with breaking encryption"
+          ],
+          [
+            "Status",
+            "Google DeepMind plans to update its usage policy"
+          ],
+          [
+            "What to do",
+            "The NSA and CISA have called for a faster shift to quantum-resistant encryption"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      }
+    ],
+    "briefs": [
+      {
+        "category": "NEWS",
+        "headline": "Anthropic engineer: Claude should be allowed to kill in some cases",
+        "detail": "The engineer compared lethal AI autonomy to police, military and congressionally authorized acts of war, drawing strong reaction.",
+        "source_name": "Tom's Hardware",
+        "source_domain": "tomshardware.com",
+        "facts": [
+          [
+            "The claim",
+            "Claude 'should be allowed to kill in some circumstances', per an Anthropic engineer"
+          ],
+          [
+            "Why it matters",
+            "Compares lethal AI autonomy to police, military and congressionally authorized acts of war"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "POLICY",
+        "headline": "India's MeitY asks for views on an AI-specific law",
+        "detail": "The proposed paper covers risk assessments for companies, human review for people and a possible AI safety institute.",
+        "source_name": "Moneylife",
+        "source_domain": "moneylife.in",
+        "facts": [
+          [
+            "The rule",
+            "MeitY seeks public comments on AI regulation and the need for an AI-specific law"
+          ],
+          [
+            "Who it hits",
+            "Risk assessments for companies, human review rights for people"
+          ],
+          [
+            "Status",
+            "The paper also floats a safety institute and risk-based rules"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 4 outlets"
+        ],
+        "outlets": 4,
+        "also": [
+          "CXO Digitalpulse",
+          "The Bar Bulletin",
+          "MediaNama"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "SECURITY",
+        "headline": "Amazon fixes Health AI assistant after prompt manipulation",
+        "detail": "Rein Security says basic prompts got the assistant to identify vulnerabilities in its own code; Amazon implemented fixes.",
+        "source_name": "Techmeme",
+        "source_domain": "techmeme.com",
+        "facts": [
+          [
+            "What happened",
+            "Rein Security manipulated Amazon's Health AI assistant with basic prompts"
+          ],
+          [
+            "What was exposed",
+            "Vulnerabilities in its code that could be tapped by hackers"
+          ],
+          [
+            "Status",
+            "Amazon implemented fixes"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "SECURITY",
+        "headline": "AI-enabled attacks hit bank payment links in China",
+        "detail": "Corporate accountants across mainland China were called in over the weekend to disconnect computers from the internet.",
+        "source_name": "SCMP Tech",
+        "source_domain": "scmp.com",
+        "facts": [
+          [
+            "What happened",
+            "A wave of AI-enabled cyberattacks is targeting mainland China's financial systems"
+          ],
+          [
+            "Who's affected",
+            "Companies using bank-to-company payment links"
+          ],
+          [
+            "Status",
+            "Accountants were called back to offices to disconnect computers from the internet"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      }
+    ],
+    "numbers": [
+      [
+        "153",
+        "System queries the Claude Desktop test module reportedly ran",
+        "The Decoder"
+      ],
+      [
+        "576",
+        "Nvidia-powered servers at the center of Singapore's Megaspeed charges",
+        "CNBC Tech"
+      ]
+    ],
+    "question": "Should AI vendors profile users' devices to stop account reselling?",
+    "sources": [
+      [
+        "The Decoder",
+        "the-decoder.com"
+      ],
+      [
+        "The Verge",
+        "theverge.com"
+      ],
+      [
+        "CNBC Tech",
+        "cnbc.com"
+      ],
+      [
+        "Tom's Hardware",
+        "tomshardware.com"
+      ],
+      [
+        "Moneylife",
+        "moneylife.in"
+      ],
+      [
+        "Techmeme",
+        "techmeme.com"
+      ],
+      [
+        "SCMP Tech",
+        "scmp.com"
+      ]
+    ],
+    "image_query": "laptop keyboard privacy"
+  },
+  "candidate_count": 135,
+  "unsupported_terms": [
+    "AI-enabled",
+    "Tightens"
+  ]
+}
