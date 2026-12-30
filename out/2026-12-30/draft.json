@@ -1,0 +1,754 @@
+{
+  "date": "2026-12-30",
+  "post": {
+    "hook": "Two AI labs, two security failures",
+    "subhook": "Anthropic pulls hidden tracking code; hacker takes Gemini 4 code",
+    "stories": [
+      {
+        "headline": "Anthropic pulls hidden Claude Desktop tracking test, apologizes",
+        "detail": "After a backlash, Anthropic removed the 'Umber Finch' fraud-prevention test module and says it is deleting the data it collected.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it",
+        "category": "SECURITY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Code quietly added to Claude Desktop to test a fraud prevention measure, called 'Umber Finch'"
+          },
+          {
+            "label": "Who's affected",
+            "text": "Fewer than 10 percent of personal accounts, according to Anthropic"
+          },
+          {
+            "label": "Status",
+            "text": "Module removed, similar Android and iOS code disabled, collected data being deleted"
+          }
+        ]
+      },
+      {
+        "headline": "Hacker steals Gemini 4 Hydrogen and Carbon model code",
+        "detail": "Google says an attacker used an employee credential to break into a testing environment and take code from two Gemini 4 models.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models",
+        "category": "SECURITY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Attacker exploited an employee credential to enter a testing environment on December 24 and 25, 2026"
+          },
+          {
+            "label": "What was exposed",
+            "text": "Code from Gemini 4 Hydrogen and Gemini 4 Carbon; Google found no signs of user data access"
+          },
+          {
+            "label": "Status",
+            "text": "Google is working with the FBI; a source says the models would be hard to recreate from the copies"
+          }
+        ]
+      },
+      {
+        "headline": "Musk, Zuckerberg, Altman, Amodei called to testify on AI",
+        "detail": "Incoming House Energy and Commerce Chair Frank Pallone announced frontier AI CEOs will testify before his committee in February.",
+        "source_name": "CNBC Tech",
+        "source_url": "https://cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+        "category": "POLICY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "Who it hits",
+            "text": "Elon Musk, Mark Zuckerberg, Sam Altman and Dario Amodei"
+          },
+          {
+            "label": "When",
+            "text": "February, before the House Energy and Commerce Committee"
+          },
+          {
+            "label": "Status",
+            "text": "Announced by incoming chair Frank Pallone, D-N.J., as Congress weighs AI regulation"
+          }
+        ]
+      },
+      {
+        "headline": "US export bill aimed at China's open-weight AI set to become law",
+        "detail": "The Export Controls Modernisation Act targets China's open-weight models and chip sales, and will become law without Trump's signature.",
+        "source_name": "SCMP Tech",
+        "source_url": "https://scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise",
+        "category": "POLICY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The rule",
+            "text": "Export Controls Modernisation Act of 2026 targets China's open-weight AI models and chip sales"
+          },
+          {
+            "label": "Status",
+            "text": "Senate passed it by unanimous consent, House 331-0; becomes law without Trump's signature"
+          },
+          {
+            "label": "Who it hits",
+            "text": "Analysts say it could widen the US-China AI gap by up to nine months"
+          }
+        ]
+      },
+      {
+        "headline": "Reports detail how Megaspeed moved Nvidia chips to China",
+        "detail": "NYT documents describe how Alice Huang turned Megaspeed into a conduit for AI chips to China, while smugglers told The Information about their schemes.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261229/p25",
+        "category": "NEWS",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "NYT sources and documents detail how Megaspeed became a conduit for AI chips to China"
+          },
+          {
+            "label": "The claim",
+            "text": "One seller pitched setting fire to a South Korean data center and reporting the chips destroyed"
+          },
+          {
+            "label": "Why it matters",
+            "text": "Megaspeed became Nvidia's biggest customer in Southeast Asia, per the NYT"
+          }
+        ]
+      },
+      {
+        "headline": "AI attacks repeatedly breached MiniMax's own network in tests",
+        "detail": "The Chinese lab's internal security tests saw AI-driven attacks get deep into its network, and it is now overhauling its defences.",
+        "source_name": "CASRAI",
+        "source_url": "https://casrai.org",
+        "category": "SECURITY",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "AI attacks broke into MiniMax's own network again and again during its security tests"
+          },
+          {
+            "label": "Status",
+            "text": "MiniMax is overhauling its cybersecurity and now selling the defence"
+          }
+        ]
+      },
+      {
+        "headline": "Meta AI chief Alexandr Wang apologizes for private remarks",
+        "detail": "Remarks Wang made at a private retreat, reported by the NYT, drew apologies and contrast with Meta's public AI messaging.",
+        "source_name": "TechCrunch",
+        "source_url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+        "category": "NEWS",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Wang's comments about humans and AI at a private retreat were reported and he apologized"
+          },
+          {
+            "label": "Why it matters",
+            "text": "The remarks contrast with the sunny story Meta tells publicly about AI"
+          }
+        ]
+      },
+      {
+        "headline": "PlayStation policy now allows AI training on personal data",
+        "detail": "Sony may have trained AI on data collected from PlayStation accounts for months before telling users last week, with no opt-out.",
+        "source_name": "The Verge",
+        "source_url": "https://theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+        "category": "POLICY",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "The rule",
+            "text": "Sony's updated policy covers AI training on personal data collected from PlayStation accounts"
+          },
+          {
+            "label": "Who it hits",
+            "text": "PlayStation account holders; the change offers no opt-out"
+          },
+          {
+            "label": "When",
+            "text": "Users were notified last week, but training may have run for months"
+          }
+        ]
+      },
+      {
+        "headline": "Microsoft: self-recruiting coding agent teams pass more tests",
+        "detail": "With SMAT, any agent can recruit a teammate when it spots a gap; flexible teams beat fixed ones on tests and cost.",
+        "source_name": "Microsoft Source",
+        "source_url": "https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop",
+        "category": "RESEARCH",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "The finding",
+            "text": "Using GPT-6.2 Sol, flexible teams passed 73 percent of tests vs 64 percent for fixed teams"
+          },
+          {
+            "label": "Why it matters",
+            "text": "Flexible teams cost just over 40 percent less, relevant to anyone building coding agents"
+          }
+        ]
+      }
+    ],
+    "caption": "Two of the biggest AI labs had security stories today, and neither was a good look.\n\nLeads:\n- Anthropic removed a hidden 'Umber Finch' fraud-prevention test from Claude Desktop, apologized and is deleting the data (The Decoder)\n- A hacker used an employee credential to steal code for Gemini 4 Hydrogen and Carbon from a Google testing environment (The Decoder)\n- Musk, Zuckerberg, Altman and Amodei are set to testify before the House Energy and Commerce Committee in February (CNBC Tech)\n- The Export Controls Modernisation Act, aimed at China's open-weight AI models and chip sales, will become law without Trump's signature (SCMP Tech)\n- New reporting details how Megaspeed moved Nvidia AI chips into China (Techmeme)\n\nBriefs:\n- AI attacks repeatedly breached MiniMax's own network in security tests (CASRAI)\n- Meta AI chief Alexandr Wang apologized for private remarks about humans and AI (TechCrunch)\n- Sony's PlayStation policy now covers AI training on personal data, with no opt-out (The Verge)\n- Microsoft found coding agent teams that recruit their own teammates pass more tests at lower cost (Microsoft Source)\n\nTrust is turning into the main AI story of the week. 🔒",
+    "hashtags": [
+      "AI",
+      "ArtificialIntelligence",
+      "Cybersecurity",
+      "Privacy",
+      "Anthropic",
+      "Gemini",
+      "AIPolicy",
+      "ExportControls",
+      "Nvidia",
+      "AIAgents"
+    ],
+    "image_query": "laptop privacy lock",
+    "numbers": [
+      {
+        "figure": "331-0",
+        "what": "House vote passing the Export Controls Modernisation Act",
+        "source_name": "SCMP Tech"
+      },
+      {
+        "figure": "73 percent",
+        "what": "Tests passed by Microsoft's flexible coding agent teams, vs 64 percent fixed",
+        "source_name": "Microsoft Source"
+      }
+    ],
+    "question": "Should AI apps ever run fraud-prevention tests on users without telling them?"
+  },
+  "clusters": [
+    {
+      "headline": "Anthropic removes Claude Desktop 'Umber Finch' device-scanning test after privacy backlash and apologizes",
+      "member_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        56,
+        58,
+        60,
+        64,
+        91,
+        98,
+        124,
+        136
+      ],
+      "primary_url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it",
+      "importance": 8,
+      "why_it_matters": "Anthropic says the hidden code affected fewer than 10 percent of personal accounts and is deleting the collected data, which matters to any Claude Desktop user's privacy.",
+      "previously": "",
+      "sources": [
+        "The Hacker News",
+        "Yahoo Finance",
+        "USA Today",
+        "Financial Times",
+        "CNBC",
+        "The Verge",
+        "Business Insider",
+        "CyberSecurityNews",
+        "Axios",
+        "Forbes",
+        "Hacker News",
+        "Techmeme",
+        "Latent Space",
+        "The Decoder",
+        "The Guardian",
+        "Lemmy"
+      ],
+      "corroboration": 16
+    },
+    {
+      "headline": "Hacker stole source code for Google's Gemini 4 Hydrogen and Carbon models from a testing environment",
+      "member_ids": [
+        69,
+        109,
+        110,
+        111,
+        127,
+        141
+      ],
+      "primary_url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models",
+      "importance": 8,
+      "why_it_matters": "Google says an attacker used an employee credential to steal model code, and reports describe it as a first disclosed theft of AI technology from a major firm; Google says no user data was accessed.",
+      "previously": "",
+      "sources": [
+        "Techmeme",
+        "CNBC Tech",
+        "SCMP Tech",
+        "The Decoder",
+        "The Guardian",
+        "Lemmy"
+      ],
+      "corroboration": 6
+    },
+    {
+      "headline": "Musk, Zuckerberg, Altman and Amodei to testify before House committee in February on AI",
+      "member_ids": [
+        35,
+        38,
+        46,
+        112,
+        128
+      ],
+      "primary_url": "https://cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+      "importance": 5,
+      "why_it_matters": "Frontier AI CEOs are scheduled to testify, which signals the start of a push to regulate AI in the new Congress.",
+      "previously": "",
+      "sources": [
+        "SiliconANGLE",
+        "Tesla North",
+        "Barron's",
+        "CNBC Tech",
+        "The Guardian"
+      ],
+      "corroboration": 5
+    },
+    {
+      "headline": "Export Controls Modernisation Act clears Congress and will become law without Trump's signature",
+      "member_ids": [
+        15,
+        97,
+        121,
+        123
+      ],
+      "primary_url": "https://scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise",
+      "importance": 6,
+      "why_it_matters": "The bill targets China's open-weight AI models and chip sales, and analysts say it could widen the US-China AI gap, affecting chip access for labs and cloud providers.",
+      "previously": "11 Dec: Chip export control bills stall in the House",
+      "sources": [
+        "NewsBreak: Local News & Alerts",
+        "SCMP Tech"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "AI attacks got deep into MiniMax's network during the company's own security tests",
+      "member_ids": [
+        13,
+        14,
+        23
+      ],
+      "primary_url": "https://casrai.org",
+      "importance": 5,
+      "why_it_matters": "Repeated AI-driven intrusions into a lab's own network are a concrete warning about agentic attack capability, and MiniMax is now overhauling its defences.",
+      "previously": "",
+      "sources": [
+        "CASRAI",
+        "The Next Web",
+        "South China Morning Post"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "Meta AI chief Alexandr Wang's candid private remarks about humans and AI draw apologies and scrutiny",
+      "member_ids": [
+        33,
+        36,
+        40,
+        41,
+        42,
+        43,
+        44,
+        66,
+        83
+      ],
+      "primary_url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+      "importance": 4,
+      "why_it_matters": "Leaked remarks contrast with Meta's public AI messaging, but the story is mainly about executive comments rather than a product or capability change.",
+      "previously": "",
+      "sources": [
+        "The New York Times",
+        "KOKI FOX 23",
+        "Yahoo",
+        "Engadget",
+        "Fox Business",
+        "Inc.com",
+        "The Verge",
+        "Techmeme",
+        "TechCrunch"
+      ],
+      "corroboration": 9
+    },
+    {
+      "headline": "Smugglers and NYT investigation detail how Megaspeed moved Nvidia AI chips to China",
+      "member_ids": [
+        74,
+        75
+      ],
+      "primary_url": "https://techmeme.com/261229/p25",
+      "importance": 5,
+      "why_it_matters": "Detailed documents show the routes used to get restricted Nvidia chips into China, following the recent charges against Megaspeed-linked men.",
+      "previously": "9 Dec: US charges men over Nvidia chip diversion to Megaspeed",
+      "sources": [
+        "Techmeme"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Sony updates PlayStation privacy policy to train AI on personal data",
+      "member_ids": [
+        50,
+        85
+      ],
+      "primary_url": "https://theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "importance": 4,
+      "why_it_matters": "Sony may have used personal data from PlayStation accounts for AI training for months, and the policy change gives users no opt-out.",
+      "previously": "",
+      "sources": [
+        "Hacker News",
+        "The Verge"
+      ],
+      "corroboration": 2
+    }
+  ],
+  "card_path": "out/2026-12-30/card.jpg",
+  "slides": [
+    "out/2026-12-30/slides/01.jpg",
+    "out/2026-12-30/slides/02.jpg",
+    "out/2026-12-30/slides/03.jpg",
+    "out/2026-12-30/slides/04.jpg",
+    "out/2026-12-30/slides/05.jpg",
+    "out/2026-12-30/slides/06.jpg",
+    "out/2026-12-30/slides/07.jpg",
+    "out/2026-12-30/slides/08.jpg",
+    "out/2026-12-30/slides/09.jpg"
+  ],
+  "pdf_path": "out/2026-12-30/carousel.pdf",
+  "deck": {
+    "run_date": "2026-12-30",
+    "hook": "Two AI labs, two security failures",
+    "subhook": "Anthropic pulls hidden tracking code; hacker takes Gemini 4 code",
+    "leads": [
+      {
+        "category": "SECURITY",
+        "headline": "Anthropic pulls hidden Claude Desktop tracking test, apologizes",
+        "detail": "After a backlash, Anthropic removed the 'Umber Finch' fraud-prevention test module and says it is deleting the data it collected.",
+        "source_name": "The Decoder",
+        "source_domain": "the-decoder.com",
+        "facts": [
+          [
+            "What happened",
+            "Code quietly added to Claude Desktop to test a fraud prevention measure, called 'Umber Finch'"
+          ],
+          [
+            "Who's affected",
+            "Fewer than 10 percent of personal accounts, according to Anthropic"
+          ],
+          [
+            "Status",
+            "Module removed, similar Android and iOS code disabled, collected data being deleted"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 14 outlets"
+        ],
+        "outlets": 14,
+        "also": [
+          "The Hacker News",
+          "Yahoo Finance",
+          "USA Today"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "SECURITY",
+        "headline": "Hacker steals Gemini 4 Hydrogen and Carbon model code",
+        "detail": "Google says an attacker used an employee credential to break into a testing environment and take code from two Gemini 4 models.",
+        "source_name": "The Decoder",
+        "source_domain": "the-decoder.com",
+        "facts": [
+          [
+            "What happened",
+            "Attacker exploited an employee credential to enter a testing environment on December 24 and 25, 2026"
+          ],
+          [
+            "What was exposed",
+            "Code from Gemini 4 Hydrogen and Gemini 4 Carbon; Google found no signs of user data access"
+          ],
+          [
+            "Status",
+            "Google is working with the FBI; a source says the models would be hard to recreate from the copies"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 5 outlets"
+        ],
+        "outlets": 5,
+        "also": [
+          "Techmeme",
+          "CNBC Tech",
+          "SCMP Tech"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "POLICY",
+        "headline": "Musk, Zuckerberg, Altman, Amodei called to testify on AI",
+        "detail": "Incoming House Energy and Commerce Chair Frank Pallone announced frontier AI CEOs will testify before his committee in February.",
+        "source_name": "CNBC Tech",
+        "source_domain": "cnbc.com",
+        "facts": [
+          [
+            "Who it hits",
+            "Elon Musk, Mark Zuckerberg, Sam Altman and Dario Amodei"
+          ],
+          [
+            "When",
+            "February, before the House Energy and Commerce Committee"
+          ],
+          [
+            "Status",
+            "Announced by incoming chair Frank Pallone, D-N.J., as Congress weighs AI regulation"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 5 outlets"
+        ],
+        "outlets": 5,
+        "also": [
+          "SiliconANGLE",
+          "Tesla North",
+          "Barron's"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "POLICY",
+        "headline": "US export bill aimed at China's open-weight AI set to become law",
+        "detail": "The Export Controls Modernisation Act targets China's open-weight models and chip sales, and will become law without Trump's signature.",
+        "source_name": "SCMP Tech",
+        "source_domain": "scmp.com",
+        "facts": [
+          [
+            "The rule",
+            "Export Controls Modernisation Act of 2026 targets China's open-weight AI models and chip sales"
+          ],
+          [
+            "Status",
+            "Senate passed it by unanimous consent, House 331-0; becomes law without Trump's signature"
+          ],
+          [
+            "Who it hits",
+            "Analysts say it could widen the US-China AI gap by up to nine months"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 2 outlets"
+        ],
+        "outlets": 2,
+        "also": [
+          "NewsBreak: Local News & Alerts"
+        ],
+        "previously": "11 Dec: Chip export control bills stall in the House"
+      },
+      {
+        "category": "NEWS",
+        "headline": "Reports detail how Megaspeed moved Nvidia chips to China",
+        "detail": "NYT documents describe how Alice Huang turned Megaspeed into a conduit for AI chips to China, while smugglers told The Information about their schemes.",
+        "source_name": "Techmeme",
+        "source_domain": "techmeme.com",
+        "facts": [
+          [
+            "What happened",
+            "NYT sources and documents detail how Megaspeed became a conduit for AI chips to China"
+          ],
+          [
+            "The claim",
+            "One seller pitched setting fire to a South Korean data center and reporting the chips destroyed"
+          ],
+          [
+            "Why it matters",
+            "Megaspeed became Nvidia's biggest customer in Southeast Asia, per the NYT"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": "9 Dec: US charges men over Nvidia chip diversion to Megaspeed"
+      }
+    ],
+    "briefs": [
+      {
+        "category": "SECURITY",
+        "headline": "AI attacks repeatedly breached MiniMax's own network in tests",
+        "detail": "The Chinese lab's internal security tests saw AI-driven attacks get deep into its network, and it is now overhauling its defences.",
+        "source_name": "CASRAI",
+        "source_domain": "casrai.org",
+        "facts": [
+          [
+            "What happened",
+            "AI attacks broke into MiniMax's own network again and again during its security tests"
+          ],
+          [
+            "Status",
+            "MiniMax is overhauling its cybersecurity and now selling the defence"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 3 outlets"
+        ],
+        "outlets": 3,
+        "also": [
+          "The Next Web",
+          "South China Morning Post"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "NEWS",
+        "headline": "Meta AI chief Alexandr Wang apologizes for private remarks",
+        "detail": "Remarks Wang made at a private retreat, reported by the NYT, drew apologies and contrast with Meta's public AI messaging.",
+        "source_name": "TechCrunch",
+        "source_domain": "techcrunch.com",
+        "facts": [
+          [
+            "What happened",
+            "Wang's comments about humans and AI at a private retreat were reported and he apologized"
+          ],
+          [
+            "Why it matters",
+            "The remarks contrast with the sunny story Meta tells publicly about AI"
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 9,
+        "also": [
+          "The New York Times",
+          "KOKI FOX 23",
+          "Yahoo"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "POLICY",
+        "headline": "PlayStation policy now allows AI training on personal data",
+        "detail": "Sony may have trained AI on data collected from PlayStation accounts for months before telling users last week, with no opt-out.",
+        "source_name": "The Verge",
+        "source_domain": "theverge.com",
+        "facts": [
+          [
+            "The rule",
+            "Sony's updated policy covers AI training on personal data collected from PlayStation accounts"
+          ],
+          [
+            "Who it hits",
+            "PlayStation account holders; the change offers no opt-out"
+          ],
+          [
+            "When",
+            "Users were notified last week, but training may have run for months"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "RESEARCH",
+        "headline": "Microsoft: self-recruiting coding agent teams pass more tests",
+        "detail": "With SMAT, any agent can recruit a teammate when it spots a gap; flexible teams beat fixed ones on tests and cost.",
+        "source_name": "Microsoft Source",
+        "source_domain": "commandline.microsoft.com",
+        "facts": [
+          [
+            "The finding",
+            "Using GPT-6.2 Sol, flexible teams passed 73 percent of tests vs 64 percent for fixed teams"
+          ],
+          [
+            "Why it matters",
+            "Flexible teams cost just over 40 percent less, relevant to anyone building coding agents"
+          ]
+        ],
+        "badge": [
+          "confirmed",
+          "Confirmed · Microsoft Source"
+        ],
+        "outlets": 2,
+        "also": [
+          "The Decoder"
+        ],
+        "previously": ""
+      }
+    ],
+    "numbers": [
+      [
+        "331-0",
+        "House vote passing the Export Controls Modernisation Act",
+        "SCMP Tech"
+      ],
+      [
+        "73 percent",
+        "Tests passed by Microsoft's flexible coding agent teams, vs 64 percent fixed",
+        "Microsoft Source"
+      ]
+    ],
+    "question": "Should AI apps ever run fraud-prevention tests on users without telling them?",
+    "sources": [
+      [
+        "The Decoder",
+        "the-decoder.com"
+      ],
+      [
+        "CNBC Tech",
+        "cnbc.com"
+      ],
+      [
+        "SCMP Tech",
+        "scmp.com"
+      ],
+      [
+        "Techmeme",
+        "techmeme.com"
+      ],
+      [
+        "CASRAI",
+        "casrai.org"
+      ],
+      [
+        "TechCrunch",
+        "techcrunch.com"
+      ],
+      [
+        "The Verge",
+        "theverge.com"
+      ],
+      [
+        "Microsoft Source",
+        "commandline.microsoft.com"
+      ]
+    ],
+    "image_query": "laptop privacy lock"
+  },
+  "candidate_count": 149,
+  "unsupported_terms": [
+    "AI-driven",
+    "Briefs",
+    "Dario",
+    "Leads",
+    "US-China"
+  ]
+}
