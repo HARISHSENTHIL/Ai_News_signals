@@ -1,0 +1,700 @@
+{
+  "date": "2026-12-31",
+  "post": {
+    "hook": "AI labs' security and trust under strain",
+    "subhook": "Grok training claims, a Gemini code breach, NSA crypto warnings",
+    "stories": [
+      {
+        "headline": "Report: SpaceX used Claude to train Grok for over a year",
+        "detail": "NYT sources say SpaceX engineers covertly used Anthropic's models to train Grok, then cut access after Anthropic complained.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261230/p26",
+        "category": "NEWS",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Sources say SpaceX engineers covertly used Anthropic's models to train Grok for over a year."
+          },
+          {
+            "label": "Status",
+            "text": "After Anthropic complained, SpaceX shut off access for its employees and Tesla's."
+          },
+          {
+            "label": "The claim",
+            "text": "Musk's response: \"They did not cut us off, I cut them off.\""
+          }
+        ]
+      },
+      {
+        "headline": "Gemini 4 code stolen; Alphabet silent on model weights",
+        "detail": "Alphabet calls the theft of Gemini 4 code material in an SEC filing but has not said whether model weights were taken.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too",
+        "category": "SECURITY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "An attacker used a flaw involving an employee's credentials to enter a testing environment Dec 24-25, 2026."
+          },
+          {
+            "label": "What was exposed",
+            "text": "Code from Gemini 4 Hydrogen and Gemini 4 Carbon; Google found no sign user data was accessed."
+          },
+          {
+            "label": "Status",
+            "text": "The FBI is reportedly investigating; Alphabet disclosed it via the SEC but hasn't addressed weights."
+          }
+        ]
+      },
+      {
+        "headline": "Anthropic pulls hidden device-scanning module from Claude Desktop",
+        "detail": "The undisclosed \"Umber Finch\" module silently gathered information about some users' devices before backlash forced its removal.",
+        "source_name": "The Verge",
+        "source_url": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "category": "SECURITY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "An undisclosed \"Umber Finch\" module, found by developer WildVariable, silently gathered device info."
+          },
+          {
+            "label": "Status",
+            "text": "Anthropic removed the module after backlash that described it as \"spyware.\""
+          },
+          {
+            "label": "What to do",
+            "text": "Update your Claude Desktop install to get the version without the module."
+          }
+        ]
+      },
+      {
+        "headline": "Anthropic keeps Opus 5.6 prompts 30 days, even under ZDR",
+        "detail": "Anthropic says it needs the data to guard against targeted jailbreaks, state-sponsored espionage and data extortion.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6",
+        "category": "POLICY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The rule",
+            "text": "Claude Opus 5.6 prompts and responses are now kept for 30 days by default."
+          },
+          {
+            "label": "Who it hits",
+            "text": "Companies with Zero Data Retention (ZDR) agreements."
+          }
+        ]
+      },
+      {
+        "headline": "NSA flags crypto algorithms vulnerable to AI-assisted discovery",
+        "detail": "The NSA named algorithms including P-256-based ones and Ed25519, and urged a faster shift to post-quantum standards.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261230/p32",
+        "category": "SECURITY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "The NSA publicly named algorithms it sees as vulnerable to AI-assisted discoveries, incl. Ed25519."
+          },
+          {
+            "label": "Who's affected",
+            "text": "DSA, deprecated Diffie-Hellman groups and pairing-based cryptography are called the most vulnerable."
+          },
+          {
+            "label": "What to do",
+            "text": "US agencies urge immediate mitigation and a faster move to post-quantum (PQC) standards."
+          }
+        ]
+      },
+      {
+        "headline": "Meta AI chief Alexandr Wang apologizes for private remarks",
+        "detail": "In a recording obtained by the NYT, Wang called humans \"stupid\" and used a slur at a private event with startup founders.",
+        "source_name": "The Verge",
+        "source_url": "https://theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+        "category": "NEWS",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Wang told startup founders AI would \"obviously\" outrun human capabilities and predicted humans won't work."
+          },
+          {
+            "label": "Status",
+            "text": "Wang has apologized for calling humans \"stupid\" and using a slur."
+          },
+          {
+            "label": "Why it matters",
+            "text": "His private remarks clash with Meta's public message on jobs."
+          }
+        ]
+      },
+      {
+        "headline": "Alibaba's Qwen-Image-3.5 targets consistent long edit chains",
+        "detail": "The new image generation and editing model is designed to preserve visual consistency across 100+ rounds of edits.",
+        "source_name": "Analytics India Magazine",
+        "source_url": "https://analyticsindiamag.com/ai-news/qwens-new-image-model-takes-on-the-challenge-of-consistent-ai-editing",
+        "category": "MODEL",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What's new",
+            "text": "An image generation and editing model built to keep visual consistency across 100+ rounds of edits."
+          }
+        ]
+      },
+      {
+        "headline": "Anthropic says it foiled break-in attempts like Google's",
+        "detail": "Per a Reuters source, Anthropic detected attempts similar to those Google disclosed and has no indication anything was stolen.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261230/p29",
+        "category": "SECURITY",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Anthropic detected and foiled break-in attempts similar to those disclosed by Google."
+          },
+          {
+            "label": "Status",
+            "text": "Anthropic has no indication that anything was stolen."
+          }
+        ]
+      },
+      {
+        "headline": "Grok 5 beta opens to select users",
+        "detail": "Musk has opened a Grok 5 beta to a limited set of users; the report does not say how many.",
+        "source_name": "BASENOR",
+        "source_url": "https://www.basenor.com",
+        "category": "MODEL",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "Who can use it",
+            "text": "Select users in a limited beta; the report does not say how many."
+          }
+        ]
+      }
+    ],
+    "caption": "A heavy day for trust and security at the big AI labs.\n\n1. The NYT reports SpaceX covertly used Anthropic's Claude models to train Grok for over a year, then shut off access after Anthropic complained (Techmeme, via The New York Times)\n2. Alphabet calls the theft of Gemini 4 code material but hasn't said whether model weights were taken; the FBI is reportedly investigating (The Decoder)\n3. Anthropic removed an undisclosed \"Umber Finch\" module from Claude Desktop that silently gathered device info (The Verge)\n4. Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for Zero Data Retention customers (The Decoder)\n5. The NSA named cryptographic algorithms it sees as vulnerable to AI-assisted discovery, including Ed25519 and P-256-based ones, and urged a faster move to post-quantum standards (Techmeme, via Reuters)\n6. Meta AI chief Alexandr Wang apologized for calling humans \"stupid\" and using a slur at a private event (The Verge)\n7. Alibaba launched Qwen-Image-3.5, built to keep images consistent across 100+ rounds of edits (Analytics India Magazine)\n8. Anthropic says it foiled break-in attempts similar to Google's, with no sign anything was stolen (Techmeme, via Reuters)\n9. Grok 5 beta opens to select users (BASENOR)\n\nIf you run Claude Desktop or rely on ZDR, today is a good day to check your setup. 🔐",
+    "hashtags": [
+      "AI",
+      "ArtificialIntelligence",
+      "Anthropic",
+      "Claude",
+      "Grok",
+      "Gemini",
+      "Cybersecurity",
+      "PostQuantum",
+      "DataPrivacy",
+      "MachineLearning"
+    ],
+    "image_query": "rocket launch",
+    "numbers": [
+      {
+        "figure": "30",
+        "what": "Days Anthropic keeps Opus 5.6 prompts by default, even under ZDR",
+        "source_name": "The Decoder"
+      },
+      {
+        "figure": "100+",
+        "what": "Rounds of edits Qwen-Image-3.5 is designed to stay consistent across",
+        "source_name": "Analytics India Magazine"
+      }
+    ],
+    "question": "Should AI labs be able to stop rivals from training on their model outputs?"
+  },
+  "clusters": [
+    {
+      "headline": "NYT reports SpaceX covertly used Anthropic's Claude models to train Grok, then shut off access after Anthropic complained",
+      "member_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        35,
+        36,
+        37,
+        40,
+        52,
+        88,
+        124
+      ],
+      "primary_url": "https://techmeme.com/261230/p26",
+      "importance": 8,
+      "why_it_matters": "Reported use of a rival lab's model outputs to train a major chatbot raises terms-of-service and access-control questions for AI labs.",
+      "previously": "9 Dec: New York Times sues SpaceXAI over Grok training",
+      "sources": [
+        "Forbes",
+        "The New York Times",
+        "The Next Web",
+        "Reuters",
+        "Barron's",
+        "Semafor",
+        "Electrek",
+        "Engadget",
+        "Virginia Business",
+        "Yahoo Finance",
+        "Hacker News",
+        "Techmeme",
+        "The Decoder",
+        "Lemmy"
+      ],
+      "corroboration": 14
+    },
+    {
+      "headline": "Alphabet calls the Gemini 4 code theft material but does not say whether model weights were stolen",
+      "member_ids": [
+        50,
+        62,
+        79,
+        91
+      ],
+      "primary_url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too",
+      "importance": 7,
+      "why_it_matters": "A breach of code from unreleased Gemini 4 models is under FBI investigation and Google has filed an SEC disclosure, so the open question is whether model weights were taken.",
+      "previously": "",
+      "sources": [
+        "Simon Willison",
+        "The Verge",
+        "The Decoder",
+        "CNBC Tech"
+      ],
+      "corroboration": 4
+    },
+    {
+      "headline": "Anthropic removes a hidden Claude Desktop module that scanned users' devices, after privacy backlash",
+      "member_ids": [
+        0,
+        8,
+        59,
+        112,
+        120
+      ],
+      "primary_url": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "importance": 5,
+      "why_it_matters": "Users of Claude Desktop had their device information gathered without disclosure until the module was removed, which may change how people judge the app's privacy.",
+      "previously": "",
+      "sources": [
+        "CNBC",
+        "AppleInsider",
+        "The Verge",
+        "Lobsters",
+        "Lemmy"
+      ],
+      "corroboration": 5
+    },
+    {
+      "headline": "Meta AI chief Alexandr Wang apologizes for remarks calling humans stupid and using a slur at a private event",
+      "member_ids": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        68,
+        102,
+        129
+      ],
+      "primary_url": "https://theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "importance": 5,
+      "why_it_matters": "Remarks by a senior Meta AI leader about replacing workers draw attention to how the company's AI leadership talks about jobs.",
+      "previously": "",
+      "sources": [
+        "WeRSM",
+        "The Guardian",
+        "PBS",
+        "MacRumors",
+        "NBC News",
+        "WSJ",
+        "Fortune",
+        "The Verge",
+        "The Decoder",
+        "Lemmy"
+      ],
+      "corroboration": 10
+    },
+    {
+      "headline": "Alibaba launches Qwen-Image-3.5 for consistent image edits across hundreds of rounds",
+      "member_ids": [
+        10,
+        11,
+        12,
+        13,
+        18,
+        105
+      ],
+      "primary_url": "https://analyticsindiamag.com/ai-news/qwens-new-image-model-takes-on-the-challenge-of-consistent-ai-editing",
+      "importance": 5,
+      "why_it_matters": "A new image model that keeps details through long edit chains could matter for creative tools that rely on iterative editing.",
+      "previously": "",
+      "sources": [
+        "The Defiant",
+        "The Decoder",
+        "The Next Web",
+        "Unite.AI",
+        "Fello AI",
+        "Analytics India Magazine"
+      ],
+      "corroboration": 6
+    },
+    {
+      "headline": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6, keeping prompts for 30 days",
+      "member_ids": [
+        81
+      ],
+      "primary_url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6",
+      "importance": 6,
+      "why_it_matters": "Enterprise customers with ZDR agreements now have prompts and responses kept for 30 days by default, which changes their data handling.",
+      "previously": "",
+      "sources": [
+        "The Decoder"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "NSA names cryptographic algorithms vulnerable to AI-assisted discovery and urges faster move to post-quantum standards",
+      "member_ids": [
+        54,
+        56
+      ],
+      "primary_url": "https://techmeme.com/261230/p32",
+      "importance": 6,
+      "why_it_matters": "US agencies say AI-assisted findings make several widely used algorithms, including Ed25519 and P-256, vulnerable and call for immediate mitigation.",
+      "previously": "",
+      "sources": [
+        "Techmeme"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Anthropic says it detected and foiled attempts to break into its systems similar to those Google disclosed",
+      "member_ids": [
+        51
+      ],
+      "primary_url": "https://techmeme.com/261230/p29",
+      "importance": 4,
+      "why_it_matters": "Anthropic reports similar intrusion attempts with no indication of theft, suggesting a wider campaign against AI labs.",
+      "previously": "",
+      "sources": [
+        "Techmeme"
+      ],
+      "corroboration": 1
+    }
+  ],
+  "card_path": "out/2026-12-31/card.jpg",
+  "slides": [
+    "out/2026-12-31/slides/01.jpg",
+    "out/2026-12-31/slides/02.jpg",
+    "out/2026-12-31/slides/03.jpg",
+    "out/2026-12-31/slides/04.jpg",
+    "out/2026-12-31/slides/05.jpg",
+    "out/2026-12-31/slides/06.jpg",
+    "out/2026-12-31/slides/07.jpg",
+    "out/2026-12-31/slides/08.jpg",
+    "out/2026-12-31/slides/09.jpg"
+  ],
+  "pdf_path": "out/2026-12-31/carousel.pdf",
+  "deck": {
+    "run_date": "2026-12-31",
+    "hook": "AI labs' security and trust under strain",
+    "subhook": "Grok training claims, a Gemini code breach, NSA crypto warnings",
+    "leads": [
+      {
+        "category": "NEWS",
+        "headline": "Report: SpaceX used Claude to train Grok for over a year",
+        "detail": "NYT sources say SpaceX engineers covertly used Anthropic's models to train Grok, then cut access after Anthropic complained.",
+        "source_name": "Techmeme",
+        "source_domain": "techmeme.com",
+        "facts": [
+          [
+            "What happened",
+            "Sources say SpaceX engineers covertly used Anthropic's models to train Grok for over a year."
+          ],
+          [
+            "Status",
+            "After Anthropic complained, SpaceX shut off access for its employees and Tesla's."
+          ],
+          [
+            "The claim",
+            "Musk's response: \"They did not cut us off, I cut them off.\""
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 12,
+        "also": [
+          "Forbes",
+          "The New York Times",
+          "The Next Web"
+        ],
+        "previously": "9 Dec: New York Times sues SpaceXAI over Grok training"
+      },
+      {
+        "category": "SECURITY",
+        "headline": "Gemini 4 code stolen; Alphabet silent on model weights",
+        "detail": "Alphabet calls the theft of Gemini 4 code material in an SEC filing but has not said whether model weights were taken.",
+        "source_name": "The Decoder",
+        "source_domain": "the-decoder.com",
+        "facts": [
+          [
+            "What happened",
+            "An attacker used a flaw involving an employee's credentials to enter a testing environment Dec 24-25, 2026."
+          ],
+          [
+            "What was exposed",
+            "Code from Gemini 4 Hydrogen and Gemini 4 Carbon; Google found no sign user data was accessed."
+          ],
+          [
+            "Status",
+            "The FBI is reportedly investigating; Alphabet disclosed it via the SEC but hasn't addressed weights."
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 4 outlets"
+        ],
+        "outlets": 4,
+        "also": [
+          "Simon Willison",
+          "The Verge",
+          "CNBC Tech"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "SECURITY",
+        "headline": "Anthropic pulls hidden device-scanning module from Claude Desktop",
+        "detail": "The undisclosed \"Umber Finch\" module silently gathered information about some users' devices before backlash forced its removal.",
+        "source_name": "The Verge",
+        "source_domain": "theverge.com",
+        "facts": [
+          [
+            "What happened",
+            "An undisclosed \"Umber Finch\" module, found by developer WildVariable, silently gathered device info."
+          ],
+          [
+            "Status",
+            "Anthropic removed the module after backlash that described it as \"spyware.\""
+          ],
+          [
+            "What to do",
+            "Update your Claude Desktop install to get the version without the module."
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 3 outlets"
+        ],
+        "outlets": 3,
+        "also": [
+          "CNBC",
+          "AppleInsider"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "POLICY",
+        "headline": "Anthropic keeps Opus 5.6 prompts 30 days, even under ZDR",
+        "detail": "Anthropic says it needs the data to guard against targeted jailbreaks, state-sponsored espionage and data extortion.",
+        "source_name": "The Decoder",
+        "source_domain": "the-decoder.com",
+        "facts": [
+          [
+            "The rule",
+            "Claude Opus 5.6 prompts and responses are now kept for 30 days by default."
+          ],
+          [
+            "Who it hits",
+            "Companies with Zero Data Retention (ZDR) agreements."
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "SECURITY",
+        "headline": "NSA flags crypto algorithms vulnerable to AI-assisted discovery",
+        "detail": "The NSA named algorithms including P-256-based ones and Ed25519, and urged a faster shift to post-quantum standards.",
+        "source_name": "Techmeme",
+        "source_domain": "techmeme.com",
+        "facts": [
+          [
+            "What happened",
+            "The NSA publicly named algorithms it sees as vulnerable to AI-assisted discoveries, incl. Ed25519."
+          ],
+          [
+            "Who's affected",
+            "DSA, deprecated Diffie-Hellman groups and pairing-based cryptography are called the most vulnerable."
+          ],
+          [
+            "What to do",
+            "US agencies urge immediate mitigation and a faster move to post-quantum (PQC) standards."
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      }
+    ],
+    "briefs": [
+      {
+        "category": "NEWS",
+        "headline": "Meta AI chief Alexandr Wang apologizes for private remarks",
+        "detail": "In a recording obtained by the NYT, Wang called humans \"stupid\" and used a slur at a private event with startup founders.",
+        "source_name": "The Verge",
+        "source_domain": "theverge.com",
+        "facts": [
+          [
+            "What happened",
+            "Wang told startup founders AI would \"obviously\" outrun human capabilities and predicted humans won't work."
+          ],
+          [
+            "Status",
+            "Wang has apologized for calling humans \"stupid\" and using a slur."
+          ],
+          [
+            "Why it matters",
+            "His private remarks clash with Meta's public message on jobs."
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 9,
+        "also": [
+          "WeRSM",
+          "The Guardian",
+          "PBS"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "MODEL",
+        "headline": "Alibaba's Qwen-Image-3.5 targets consistent long edit chains",
+        "detail": "The new image generation and editing model is designed to preserve visual consistency across 100+ rounds of edits.",
+        "source_name": "Analytics India Magazine",
+        "source_domain": "analyticsindiamag.com",
+        "facts": [
+          [
+            "What's new",
+            "An image generation and editing model built to keep visual consistency across 100+ rounds of edits."
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 6,
+        "also": [
+          "The Defiant",
+          "The Decoder",
+          "The Next Web"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "SECURITY",
+        "headline": "Anthropic says it foiled break-in attempts like Google's",
+        "detail": "Per a Reuters source, Anthropic detected attempts similar to those Google disclosed and has no indication anything was stolen.",
+        "source_name": "Techmeme",
+        "source_domain": "techmeme.com",
+        "facts": [
+          [
+            "What happened",
+            "Anthropic detected and foiled break-in attempts similar to those disclosed by Google."
+          ],
+          [
+            "Status",
+            "Anthropic has no indication that anything was stolen."
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "MODEL",
+        "headline": "Grok 5 beta opens to select users",
+        "detail": "Musk has opened a Grok 5 beta to a limited set of users; the report does not say how many.",
+        "source_name": "BASENOR",
+        "source_domain": "basenor.com",
+        "facts": [
+          [
+            "Who can use it",
+            "Select users in a limited beta; the report does not say how many."
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      }
+    ],
+    "numbers": [
+      [
+        "30",
+        "Days Anthropic keeps Opus 5.6 prompts by default, even under ZDR",
+        "The Decoder"
+      ],
+      [
+        "100+",
+        "Rounds of edits Qwen-Image-3.5 is designed to stay consistent across",
+        "Analytics India Magazine"
+      ]
+    ],
+    "question": "Should AI labs be able to stop rivals from training on their model outputs?",
+    "sources": [
+      [
+        "Techmeme",
+        "techmeme.com"
+      ],
+      [
+        "The Decoder",
+        "the-decoder.com"
+      ],
+      [
+        "The Verge",
+        "theverge.com"
+      ],
+      [
+        "Analytics India Magazine",
+        "analyticsindiamag.com"
+      ],
+      [
+        "BASENOR",
+        "basenor.com"
+      ]
+    ],
+    "image_query": "rocket launch"
+  },
+  "candidate_count": 136,
+  "unsupported_terms": []
+}
