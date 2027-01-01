@@ -1,0 +1,738 @@
+{
+  "date": "2027-01-01",
+  "post": {
+    "hook": "Grok 5 beta lands; Anthropic faces a lawsuit",
+    "subhook": "Plus a Codex data bug, strange AI math and big open-weight releases",
+    "stories": [
+      {
+        "headline": "Grok 5 beta opens to Ultra subscribers and invited testers",
+        "detail": "SpaceX Super Intelligence launched Grok 5 in beta as its new frontier model for coding, engineering and knowledge work.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261231/p20",
+        "category": "MODEL",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What's new",
+            "text": "Grok 5 beta, a new frontier model for coding, engineering and knowledge work"
+          },
+          {
+            "label": "Who can use it",
+            "text": "Ultra subscribers and invited testers"
+          },
+          {
+            "label": "Claimed performance",
+            "text": "SpaceXSI claims it beats all public models on some Tesla and SpaceX engineering benchmarks"
+          }
+        ]
+      },
+      {
+        "headline": "Class action says Claude Desktop secretly scanned users' PCs",
+        "detail": "Claude users are suing Anthropic over hidden 'Umber Finch' scanning software they say functioned as spyware.",
+        "source_name": "Tom's Hardware",
+        "source_url": "https://www.tomshardware.com",
+        "category": "SECURITY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Users sued Anthropic over hidden 'Umber Finch' scanning software they say functioned as spyware"
+          },
+          {
+            "label": "Who's affected",
+            "text": "Proposed classes cover Free, Pro, Max and Ultra accounts checked between December 15 and 27"
+          },
+          {
+            "label": "Status",
+            "text": "A class action lawsuit has been filed against Anthropic"
+          }
+        ]
+      },
+      {
+        "headline": "Anthropic cuts off SpaceX over reported Claude-to-Grok training",
+        "detail": "Reports say SpaceX engineers used Claude outputs to train Grok's coding model before Anthropic cut off SpaceX's access.",
+        "source_name": "Analytics India Magazine",
+        "source_url": "https://analyticsindiamag.com/ai-news/spacex-targeted-1-million-claude-coding-examples-to-train-grok-before-halting-at-100000-report",
+        "category": "BUSINESS",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The deal",
+            "text": "Anthropic cut off SpaceX after engineers reportedly used Claude outputs to train Grok's coding model"
+          },
+          {
+            "label": "Why it matters",
+            "text": "Raises terms-of-use and model-distillation questions"
+          },
+          {
+            "label": "What changes",
+            "text": "SpaceX has lost access to Anthropic's AI, per reports"
+          }
+        ]
+      },
+      {
+        "headline": "Codex bug sent local code changes to OpenAI with analytics off",
+        "detail": "OpenAI says a bug from June made the Codex app send local code changes to its servers, and it has disabled the related feature.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261231/p16",
+        "category": "SECURITY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "A bug from June made the Codex app send local code changes to OpenAI servers even with analytics off"
+          },
+          {
+            "label": "What was exposed",
+            "text": "Local code changes from users' Codex app"
+          },
+          {
+            "label": "Status",
+            "text": "OpenAI says it has disabled the related feature"
+          }
+        ]
+      },
+      {
+        "headline": "AI is producing math experts find strange, plus a Riemann claim",
+        "detail": "TechCrunch reports AI is generating unusual math, and The Decoder reports an Anthropic mathematician proved the Riemann hypothesis with Claude.",
+        "source_name": "TechCrunch",
+        "source_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+        "category": "RESEARCH",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The finding",
+            "text": "AI may be coming up with ideas of its own, including a strange new kind of math"
+          },
+          {
+            "label": "The finding",
+            "text": "The Decoder reports Anthropic's Levent Alpöge proved the Riemann hypothesis with Claude"
+          },
+          {
+            "label": "Why it matters",
+            "text": "Could change how mathematical research is practiced"
+          }
+        ]
+      },
+      {
+        "headline": "China Telecom open-sources Xing4.1-Flash, a 285B agentic model",
+        "detail": "XingChen AGI Lab released the 285B MoE model, trained on Ascend 910C chips, as open weights after November's preview.",
+        "source_name": "Pandaily",
+        "source_url": "https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release",
+        "category": "MODEL",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What's new",
+            "text": "285B MoE agentic model trained on 8,192 Ascend 910C chips"
+          },
+          {
+            "label": "Who can use it",
+            "text": "Open weights on Hugging Face as XingChen-AGI/Xing4.1-Flash"
+          },
+          {
+            "label": "Limits",
+            "text": "Formal release following November's preview"
+          }
+        ]
+      },
+      {
+        "headline": "Meta AI chief Alexandr Wang apologizes for leaked remarks",
+        "detail": "Wang told Meta staff he doesn't believe humans are \"stupid or replaceable\" and will be \"more thoughtful\" in future.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/261231/p18",
+        "category": "NEWS",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Wang told Meta staff he doesn't believe humans are \"stupid or replaceable\""
+          },
+          {
+            "label": "The claim",
+            "text": "He said he will be \"more thoughtful\" in the future"
+          },
+          {
+            "label": "Why it matters",
+            "text": "The leaked comments drew lawmaker calls for his firing"
+          }
+        ]
+      },
+      {
+        "headline": "River-1-Base, a 2.66T-parameter open-weight model, hits Hugging Face",
+        "detail": "riverai-org posted River-1-Base for text generation on Hugging Face.",
+        "source_name": "HF Models",
+        "source_url": "https://huggingface.co/riverai-org/River-1-Base",
+        "category": "MODEL",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What's new",
+            "text": "2.66-trillion-parameter open-weight base model for text generation"
+          },
+          {
+            "label": "Who can use it",
+            "text": "Downloadable from riverai-org on Hugging Face"
+          }
+        ]
+      },
+      {
+        "headline": "Alibaba releases Qwen-Audio-4 live, ASR and TTS voice models",
+        "detail": "Qwen-Audio-4 adds full-duplex voice and background tasks, with models trained partly on Alibaba's own AI chips.",
+        "source_name": "MarkTechPost",
+        "source_url": "https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release",
+        "category": "MODEL",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What's new",
+            "text": "Qwen-Audio-4 Live, ASR and TTS voice models with full-duplex voice and background tasks"
+          },
+          {
+            "label": "Limits",
+            "text": "Trained partly on Alibaba's own AI chips"
+          }
+        ]
+      }
+    ],
+    "caption": "Grok 5 is out in beta, and Anthropic had a rough day on two fronts.\n\nLeads:\n- Grok 5 beta opens to Ultra subscribers and invited testers, with SpaceXSI claiming wins on some Tesla and SpaceX engineering benchmarks (Techmeme)\n- A class action says Claude Desktop secretly scanned users' PCs via hidden 'Umber Finch' software (Tom's Hardware)\n- Anthropic reportedly cut off SpaceX after engineers used Claude outputs to train Grok (Analytics India Magazine)\n- OpenAI says a June bug made Codex send local code changes to its servers even with analytics off; the feature is now disabled (Techmeme) 🔒\n- AI is producing math that experts find strange, and one report says an Anthropic mathematician proved the Riemann hypothesis with Claude (TechCrunch)\n\nBriefs:\n- China Telecom open-sources Xing4.1-Flash, a 285B MoE model (Pandaily)\n- Meta's Alexandr Wang apologizes to staff for leaked remarks (Techmeme)\n- River-1-Base, a 2.66T-parameter open-weight model, lands on Hugging Face (HF Models)\n- Alibaba releases Qwen-Audio-4 voice models (MarkTechPost)\n\nIf you run desktop AI tools, today is a good day to check what they send home.",
+    "hashtags": [
+      "AI",
+      "Grok5",
+      "Anthropic",
+      "Claude",
+      "OpenAI",
+      "Codex",
+      "Privacy",
+      "OpenWeights",
+      "LLM",
+      "AIResearch",
+      "MachineLearning"
+    ],
+    "image_query": "rocket launch night",
+    "numbers": [
+      {
+        "figure": "1 Mn",
+        "what": "Claude coding examples SpaceX reportedly tried to train Grok on",
+        "source_name": "Analytics India Magazine"
+      },
+      {
+        "figure": "8,192",
+        "what": "Ascend 910C chips used to train Xing4.1-Flash",
+        "source_name": "Pandaily"
+      },
+      {
+        "figure": "285B",
+        "what": "Parameters in China Telecom's open-weight Xing4.1-Flash MoE model",
+        "source_name": "Pandaily"
+      }
+    ],
+    "question": "How much weight do you give vendor-run benchmarks when choosing a coding model?"
+  },
+  "clusters": [
+    {
+      "headline": "Grok 5 beta launches for Ultra subscribers and invited testers",
+      "member_ids": [
+        30,
+        38,
+        40,
+        57,
+        58,
+        63,
+        84
+      ],
+      "primary_url": "https://techmeme.com/261231/p20",
+      "importance": 7,
+      "why_it_matters": "SpaceX Super Intelligence has launched the Grok 5 beta for coding, engineering and knowledge work, a new frontier model available to a limited set of users.",
+      "previously": "",
+      "sources": [
+        "spacexsi.com",
+        "NextBigFuture.com",
+        "CEO Economy",
+        "Simon Willison",
+        "Techmeme",
+        "Latent Space"
+      ],
+      "corroboration": 6
+    },
+    {
+      "headline": "Anthropic hit with class action over Claude Desktop scanning users' PCs, with a replacement spyware reported",
+      "member_ids": [
+        1,
+        2,
+        3,
+        4,
+        41,
+        51
+      ],
+      "primary_url": "https://www.tomshardware.com",
+      "importance": 6,
+      "why_it_matters": "Users' Claude Desktop reportedly scanned their PCs, prompting a class action and a reported replacement tool; practitioners and users on Claude face privacy and trust questions.",
+      "previously": "",
+      "sources": [
+        "BeInCrypto",
+        "Notebookcheck",
+        "Digital Trends",
+        "Tom's Hardware",
+        "Hacker News"
+      ],
+      "corroboration": 5
+    },
+    {
+      "headline": "Anthropic cuts off SpaceX after engineers reportedly used Claude to train Grok",
+      "member_ids": [
+        0,
+        6,
+        106
+      ],
+      "primary_url": "https://analyticsindiamag.com/ai-news/spacex-targeted-1-million-claude-coding-examples-to-train-grok-before-halting-at-100000-report",
+      "importance": 6,
+      "why_it_matters": "Reports say SpaceX engineers used Claude outputs to train Grok's coding model and Anthropic then cut off SpaceX's access, raising terms-of-use and model-distillation questions.",
+      "previously": "9 Dec: New York Times sues SpaceXAI over Grok training",
+      "sources": [
+        "SFist",
+        "Yahoo Finance",
+        "Analytics India Magazine"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "AI produces novel math proofs, including a reported Riemann hypothesis claim",
+      "member_ids": [
+        69,
+        96
+      ],
+      "primary_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+      "importance": 6,
+      "why_it_matters": "AI is reportedly producing mathematical ideas that experts find strange, and one Anthropic mathematician reports a proof with Claude, which could change research practice.",
+      "previously": "13 Dec: AI-assisted proofs tackle long-open math problems",
+      "sources": [
+        "TechCrunch",
+        "The Decoder"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "Qwen-Audio-4 voice models released, trained partly on Alibaba's own chips",
+      "member_ids": [
+        8,
+        9,
+        17
+      ],
+      "primary_url": "https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release",
+      "importance": 5,
+      "why_it_matters": "Alibaba's Qwen-Audio-4 adds live ASR and TTS voice models with full-duplex voice, a new option for voice application builders.",
+      "previously": "",
+      "sources": [
+        "MarkTechPost",
+        "TechNode",
+        "Unite.AI"
+      ],
+      "corroboration": 3
+    },
+    {
+      "headline": "Meta AI chief Alexandr Wang apologizes for leaked remarks about humans and AI jobs",
+      "member_ids": [
+        27,
+        31,
+        32,
+        33,
+        34,
+        35,
+        37,
+        62
+      ],
+      "primary_url": "https://techmeme.com/261231/p18",
+      "importance": 4,
+      "why_it_matters": "Corporate controversy over leaked comments by Meta's chief AI officer, with lawmaker calls for his firing; limited direct effect on practitioners.",
+      "previously": "",
+      "sources": [
+        "The Information",
+        "The New York Times",
+        "TradingView",
+        "The Mary Sue",
+        "Cleveland.com",
+        "Tom's Hardware",
+        "The American Bazaar",
+        "Techmeme"
+      ],
+      "corroboration": 8
+    },
+    {
+      "headline": "River-1-Base 2.66-trillion-parameter open-weight model released on Hugging Face",
+      "member_ids": [
+        18,
+        137
+      ],
+      "primary_url": "https://huggingface.co/riverai-org/River-1-Base",
+      "importance": 5,
+      "why_it_matters": "A very large open-weight model is now downloadable, which could matter to developers who run or fine-tune open models.",
+      "previously": "",
+      "sources": [
+        "HF Models",
+        "Lemmy"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "China Telecom open-sources Xing4.1-Flash, a 285B agentic model",
+      "member_ids": [
+        22,
+        92
+      ],
+      "primary_url": "https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release",
+      "importance": 5,
+      "why_it_matters": "A 285B open-weight MoE model trained on Ascend 910C chips is now publicly released, giving developers another large open option.",
+      "previously": "",
+      "sources": [
+        "HF Models",
+        "Pandaily"
+      ],
+      "corroboration": 2
+    }
+  ],
+  "card_path": "out/2027-01-01/card.jpg",
+  "slides": [
+    "out/2027-01-01/slides/01.jpg",
+    "out/2027-01-01/slides/02.jpg",
+    "out/2027-01-01/slides/03.jpg",
+    "out/2027-01-01/slides/04.jpg",
+    "out/2027-01-01/slides/05.jpg",
+    "out/2027-01-01/slides/06.jpg",
+    "out/2027-01-01/slides/07.jpg",
+    "out/2027-01-01/slides/08.jpg",
+    "out/2027-01-01/slides/09.jpg"
+  ],
+  "pdf_path": "out/2027-01-01/carousel.pdf",
+  "deck": {
+    "run_date": "2027-01-01",
+    "hook": "Grok 5 beta lands; Anthropic faces a lawsuit",
+    "subhook": "Plus a Codex data bug, strange AI math and big open-weight releases",
+    "leads": [
+      {
+        "category": "MODEL",
+        "headline": "Grok 5 beta opens to Ultra subscribers and invited testers",
+        "detail": "SpaceX Super Intelligence launched Grok 5 in beta as its new frontier model for coding, engineering and knowledge work.",
+        "source_name": "Techmeme",
+        "source_domain": "techmeme.com",
+        "facts": [
+          [
+            "What's new",
+            "Grok 5 beta, a new frontier model for coding, engineering and knowledge work"
+          ],
+          [
+            "Who can use it",
+            "Ultra subscribers and invited testers"
+          ],
+          [
+            "Claimed performance",
+            "SpaceXSI claims it beats all public models on some Tesla and SpaceX engineering benchmarks"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 6 outlets"
+        ],
+        "outlets": 6,
+        "also": [
+          "spacexsi.com",
+          "NextBigFuture.com",
+          "CEO Economy"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "SECURITY",
+        "headline": "Class action says Claude Desktop secretly scanned users' PCs",
+        "detail": "Claude users are suing Anthropic over hidden 'Umber Finch' scanning software they say functioned as spyware.",
+        "source_name": "Tom's Hardware",
+        "source_domain": "tomshardware.com",
+        "facts": [
+          [
+            "What happened",
+            "Users sued Anthropic over hidden 'Umber Finch' scanning software they say functioned as spyware"
+          ],
+          [
+            "Who's affected",
+            "Proposed classes cover Free, Pro, Max and Ultra accounts checked between December 15 and 27"
+          ],
+          [
+            "Status",
+            "A class action lawsuit has been filed against Anthropic"
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 4,
+        "also": [
+          "BeInCrypto",
+          "Notebookcheck",
+          "Digital Trends"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "BUSINESS",
+        "headline": "Anthropic cuts off SpaceX over reported Claude-to-Grok training",
+        "detail": "Reports say SpaceX engineers used Claude outputs to train Grok's coding model before Anthropic cut off SpaceX's access.",
+        "source_name": "Analytics India Magazine",
+        "source_domain": "analyticsindiamag.com",
+        "facts": [
+          [
+            "The deal",
+            "Anthropic cut off SpaceX after engineers reportedly used Claude outputs to train Grok's coding model"
+          ],
+          [
+            "Why it matters",
+            "Raises terms-of-use and model-distillation questions"
+          ],
+          [
+            "What changes",
+            "SpaceX has lost access to Anthropic's AI, per reports"
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 3,
+        "also": [
+          "SFist",
+          "Yahoo Finance"
+        ],
+        "previously": "9 Dec: New York Times sues SpaceXAI over Grok training"
+      },
+      {
+        "category": "SECURITY",
+        "headline": "Codex bug sent local code changes to OpenAI with analytics off",
+        "detail": "OpenAI says a bug from June made the Codex app send local code changes to its servers, and it has disabled the related feature.",
+        "source_name": "Techmeme",
+        "source_domain": "techmeme.com",
+        "facts": [
+          [
+            "What happened",
+            "A bug from June made the Codex app send local code changes to OpenAI servers even with analytics off"
+          ],
+          [
+            "What was exposed",
+            "Local code changes from users' Codex app"
+          ],
+          [
+            "Status",
+            "OpenAI says it has disabled the related feature"
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "RESEARCH",
+        "headline": "AI is producing math experts find strange, plus a Riemann claim",
+        "detail": "TechCrunch reports AI is generating unusual math, and The Decoder reports an Anthropic mathematician proved the Riemann hypothesis with Claude.",
+        "source_name": "TechCrunch",
+        "source_domain": "techcrunch.com",
+        "facts": [
+          [
+            "The finding",
+            "AI may be coming up with ideas of its own, including a strange new kind of math"
+          ],
+          [
+            "The finding",
+            "The Decoder reports Anthropic's Levent Alpöge proved the Riemann hypothesis with Claude"
+          ],
+          [
+            "Why it matters",
+            "Could change how mathematical research is practiced"
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 2,
+        "also": [
+          "The Decoder"
+        ],
+        "previously": "13 Dec: AI-assisted proofs tackle long-open math problems"
+      }
+    ],
+    "briefs": [
+      {
+        "category": "MODEL",
+        "headline": "China Telecom open-sources Xing4.1-Flash, a 285B agentic model",
+        "detail": "XingChen AGI Lab released the 285B MoE model, trained on Ascend 910C chips, as open weights after November's preview.",
+        "source_name": "Pandaily",
+        "source_domain": "pandaily.com",
+        "facts": [
+          [
+            "What's new",
+            "285B MoE agentic model trained on 8,192 Ascend 910C chips"
+          ],
+          [
+            "Who can use it",
+            "Open weights on Hugging Face as XingChen-AGI/Xing4.1-Flash"
+          ],
+          [
+            "Limits",
+            "Formal release following November's preview"
+          ]
+        ],
+        "badge": [
+          "confirmed",
+          "Confirmed · HF Models"
+        ],
+        "outlets": 2,
+        "also": [
+          "HF Models"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "NEWS",
+        "headline": "Meta AI chief Alexandr Wang apologizes for leaked remarks",
+        "detail": "Wang told Meta staff he doesn't believe humans are \"stupid or replaceable\" and will be \"more thoughtful\" in future.",
+        "source_name": "Techmeme",
+        "source_domain": "techmeme.com",
+        "facts": [
+          [
+            "What happened",
+            "Wang told Meta staff he doesn't believe humans are \"stupid or replaceable\""
+          ],
+          [
+            "The claim",
+            "He said he will be \"more thoughtful\" in the future"
+          ],
+          [
+            "Why it matters",
+            "The leaked comments drew lawmaker calls for his firing"
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 8,
+        "also": [
+          "The Information",
+          "The New York Times",
+          "TradingView"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "MODEL",
+        "headline": "River-1-Base, a 2.66T-parameter open-weight model, hits Hugging Face",
+        "detail": "riverai-org posted River-1-Base for text generation on Hugging Face.",
+        "source_name": "HF Models",
+        "source_domain": "huggingface.co",
+        "facts": [
+          [
+            "What's new",
+            "2.66-trillion-parameter open-weight base model for text generation"
+          ],
+          [
+            "Who can use it",
+            "Downloadable from riverai-org on Hugging Face"
+          ]
+        ],
+        "badge": [
+          "confirmed",
+          "Confirmed · HF Models"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "MODEL",
+        "headline": "Alibaba releases Qwen-Audio-4 live, ASR and TTS voice models",
+        "detail": "Qwen-Audio-4 adds full-duplex voice and background tasks, with models trained partly on Alibaba's own AI chips.",
+        "source_name": "MarkTechPost",
+        "source_domain": "pandaily.com",
+        "facts": [
+          [
+            "What's new",
+            "Qwen-Audio-4 Live, ASR and TTS voice models with full-duplex voice and background tasks"
+          ],
+          [
+            "Limits",
+            "Trained partly on Alibaba's own AI chips"
+          ]
+        ],
+        "badge": [
+          "confirmed",
+          "Confirmed · HF Models"
+        ],
+        "outlets": 2,
+        "also": [
+          "HF Models"
+        ],
+        "previously": ""
+      }
+    ],
+    "numbers": [
+      [
+        "1 Mn",
+        "Claude coding examples SpaceX reportedly tried to train Grok on",
+        "Analytics India Magazine"
+      ],
+      [
+        "8,192",
+        "Ascend 910C chips used to train Xing4.1-Flash",
+        "Pandaily"
+      ],
+      [
+        "285B",
+        "Parameters in China Telecom's open-weight Xing4.1-Flash MoE model",
+        "Pandaily"
+      ]
+    ],
+    "question": "How much weight do you give vendor-run benchmarks when choosing a coding model?",
+    "sources": [
+      [
+        "Techmeme",
+        "techmeme.com"
+      ],
+      [
+        "Tom's Hardware",
+        "tomshardware.com"
+      ],
+      [
+        "Analytics India Magazine",
+        "analyticsindiamag.com"
+      ],
+      [
+        "TechCrunch",
+        "techcrunch.com"
+      ],
+      [
+        "Pandaily",
+        "pandaily.com"
+      ],
+      [
+        "HF Models",
+        "huggingface.co"
+      ],
+      [
+        "MarkTechPost",
+        "pandaily.com"
+      ]
+    ],
+    "image_query": "rocket launch night"
+  },
+  "candidate_count": 140,
+  "unsupported_terms": [
+    "Briefs",
+    "Claude-to-Grok",
+    "Downloadable",
+    "Leads",
+    "Reports"
+  ]
+}
