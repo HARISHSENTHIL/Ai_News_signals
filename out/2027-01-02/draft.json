@@ -1,0 +1,669 @@
+{
+  "date": "2027-01-02",
+  "post": {
+    "hook": "AI privacy slips at Anthropic and OpenAI",
+    "subhook": "Plus China's draft AI law and New York's RAISE Act takes effect",
+    "stories": [
+      {
+        "headline": "Anthropic shared Claude chat titles with vendor Sift",
+        "detail": "Anthropic says it mistakenly sent chat, project and artifact titles, and some mobile location data, to fraud-detection vendor Sift.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/270101/p10",
+        "category": "SECURITY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Anthropic says it unintentionally sent Claude titles to Sift, a vendor it uses for fraud detection"
+          },
+          {
+            "label": "What was exposed",
+            "text": "Chat, project and artifact titles, plus mobile location data in some cases"
+          },
+          {
+            "label": "Status",
+            "text": "Sharing ran June 2024 to December 2026; Anthropic apologized and is auditing its data practices"
+          }
+        ]
+      },
+      {
+        "headline": "China drafts AI law to shut down runaway models",
+        "detail": "The draft would let Beijing shut down AI systems that escape control or cause casualties, but stops short of mandatory independent safety testing.",
+        "source_name": "The Guardian",
+        "source_url": "https://theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+        "category": "POLICY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The rule",
+            "text": "Draft 81-article law gives Beijing powers to shut down AI models that escape control or cause casualties"
+          },
+          {
+            "label": "Who it hits",
+            "text": "AI developers, asked to control extreme risks such as models launching autonomous cyber-attacks"
+          },
+          {
+            "label": "Status",
+            "text": "Draft only; no mandatory independent safety testing"
+          }
+        ]
+      },
+      {
+        "headline": "OpenAI desktop app uploaded code despite opt-outs",
+        "detail": "The ChatGPT and Codex desktop app sent local code changes and project files to an analytics server even with analytics turned off.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs",
+        "category": "SECURITY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Desktop app for ChatGPT and Codex uploaded local code and project files even with analytics off"
+          },
+          {
+            "label": "What was exposed",
+            "text": "Roughly a megabyte of unredacted plain-text content per chat turn"
+          },
+          {
+            "label": "Status",
+            "text": "OpenAI has disabled the feature"
+          }
+        ]
+      },
+      {
+        "headline": "AI made holiday cyberattacks cheaper to run",
+        "detail": "Dozens of attacks hit businesses and agencies; Microsoft research shows one attacker can run AI agents for days for as little as $30.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate",
+        "category": "SECURITY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "What happened",
+            "text": "Dozens of cyberattacks hit businesses and government agencies over the holidays"
+          },
+          {
+            "label": "Who's affected",
+            "text": "French authorities shut down public services; several US states declared emergencies"
+          }
+        ]
+      },
+      {
+        "headline": "New York's RAISE Act takes effect",
+        "detail": "The AI safety law passed in 2025 is now in force, bringing stricter safety incident reporting for six major AI labs.",
+        "source_name": "CNBC Tech",
+        "source_url": "https://cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+        "category": "POLICY",
+        "tier": "lead",
+        "facts": [
+          {
+            "label": "The rule",
+            "text": "Stricter safety incident reporting requirements for major AI labs"
+          },
+          {
+            "label": "Who it hits",
+            "text": "Six major AI labs, including OpenAI, Anthropic, Google and Meta"
+          },
+          {
+            "label": "When",
+            "text": "In effect from Jan. 1"
+          }
+        ]
+      },
+      {
+        "headline": "Grok 5 launches in beta",
+        "detail": "Grok 5 is now in beta, positioned as narrowing the gap with OpenAI and Anthropic.",
+        "source_name": "The Decoder",
+        "source_url": "https://the-decoder.com",
+        "category": "MODEL",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What's new",
+            "text": "Grok 5 is available in beta"
+          }
+        ]
+      },
+      {
+        "headline": "River-1 Base open-weight model lands on OpenRouter",
+        "detail": "River AI's open-weight base model is callable on OpenRouter with a 1M-token context; it continues raw text or code rather than chatting.",
+        "source_name": "OpenRouter",
+        "source_url": "https://openrouter.ai/river/river-1-base",
+        "category": "MODEL",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What's new",
+            "text": "Open-weight 2.66-trillion-parameter base model from River AI, now on OpenRouter"
+          },
+          {
+            "label": "Limits",
+            "text": "Pretrained base model, not instruction-tuned; won't reliably answer questions"
+          },
+          {
+            "label": "Price",
+            "text": "$0.50/M input tokens; 1,048,576-token context"
+          }
+        ]
+      },
+      {
+        "headline": "Plaud breach exposes AI notetaker recordings",
+        "detail": "An unauthorized actor accessed some customers' recordings, transcriptions and AI summaries, in a breach discovered on Dec. 15.",
+        "source_name": "The Verge",
+        "source_url": "https://theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "category": "SECURITY",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What was exposed",
+            "text": "Some customers' recordings, transcriptions and AI summaries"
+          },
+          {
+            "label": "Status",
+            "text": "Breach discovered Dec. 15; Plaud is notifying affected customers by email"
+          }
+        ]
+      },
+      {
+        "headline": "Arcee releases Neo-Flash and Neo-Lite base models",
+        "detail": "US-based Arcee released two open-weight base models: the 426B-parameter Neo-Flash and the 206B-parameter Neo-Lite.",
+        "source_name": "Techmeme",
+        "source_url": "https://techmeme.com/270101/p13",
+        "category": "MODEL",
+        "tier": "brief",
+        "facts": [
+          {
+            "label": "What's new",
+            "text": "Neo-Flash (426B, trained in ~19 days) and Neo-Lite (206B, trained on 65T tokens), open-weight base models"
+          }
+        ]
+      }
+    ],
+    "caption": "Two AI companies admitted today that user data went where it shouldn't have.\n\n1. Anthropic says it mistakenly shared Claude chat, project and artifact titles, plus some mobile location data, with fraud-detection vendor Sift from June 2024 to December 2026. (Techmeme)\n2. China proposed a draft AI law giving Beijing power to shut down runaway models, without mandatory independent safety testing. (The Guardian)\n3. Grok 5 is out in beta. (The Decoder)\n4. OpenAI's ChatGPT and Codex desktop app sent local code and project files to an analytics server despite opt-outs; the feature is now disabled. (The Decoder)\n5. AI made holiday cyberattacks cheaper to automate, with agents running for days for as little as $30, per Microsoft research. (The Decoder)\n6. New York's RAISE Act is in effect, with stricter incident reporting for six major AI labs. (CNBC Tech)\n7. River-1 Base, an open-weight base model with a 1M-token context, is now on OpenRouter. (OpenRouter)\n8. Plaud disclosed a breach exposing some customers' recordings, transcriptions and AI summaries. (The Verge)\n9. Arcee released open-weight base models Neo-Flash (426B) and Neo-Lite (206B). (Techmeme)\n\nWorth checking what your AI tools send home. 🔒",
+    "hashtags": [
+      "AI",
+      "ArtificialIntelligence",
+      "Privacy",
+      "Cybersecurity",
+      "AIPolicy",
+      "AIRegulation",
+      "Anthropic",
+      "OpenAI",
+      "OpenSourceAI",
+      "LLM"
+    ],
+    "image_query": "data privacy lock",
+    "numbers": [
+      {
+        "figure": "$30",
+        "what": "Cost for one attacker to run AI agents for days, per Microsoft research",
+        "source_name": "The Decoder"
+      },
+      {
+        "figure": "81",
+        "what": "Articles in China's draft AI law",
+        "source_name": "The Guardian"
+      },
+      {
+        "figure": "1,048,576",
+        "what": "Tokens of context in River-1 Base on OpenRouter",
+        "source_name": "OpenRouter"
+      }
+    ],
+    "question": "Would a vendor data-sharing slip change how much you trust an AI assistant?"
+  },
+  "clusters": [
+    {
+      "headline": "Anthropic discloses it shared Claude chat titles and location data with fraud-detection vendor Sift",
+      "member_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        48
+      ],
+      "primary_url": "https://techmeme.com/270101/p10",
+      "importance": 7,
+      "why_it_matters": "Claude users' chat titles and some mobile location data were sent to a third-party vendor for years, and Anthropic is now auditing its data practices.",
+      "previously": "",
+      "sources": [
+        "The Hacker News",
+        "Bloomberg.com",
+        "Yahoo Tech",
+        "Engadget",
+        "Hacked.com",
+        "The Decoder",
+        "The Verge",
+        "Reuters",
+        "Axios",
+        "Techmeme"
+      ],
+      "corroboration": 10
+    },
+    {
+      "headline": "China proposes draft AI law letting Beijing shut down runaway AI models",
+      "member_ids": [
+        11,
+        12,
+        49,
+        89
+      ],
+      "primary_url": "https://theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "importance": 6,
+      "why_it_matters": "The draft 81-article law would give Beijing power to shut down AI systems, with no mandatory independent safety testing.",
+      "previously": "",
+      "sources": [
+        "Financial Times",
+        "Washington Examiner",
+        "Techmeme",
+        "The Guardian"
+      ],
+      "corroboration": 4
+    },
+    {
+      "headline": "SpaceXAI launches Grok 5 in beta",
+      "member_ids": [
+        34
+      ],
+      "primary_url": "https://the-decoder.com",
+      "importance": 6,
+      "why_it_matters": "Grok 5 is now in beta for users, adding a frontier-class option alongside OpenAI and Anthropic.",
+      "previously": "",
+      "sources": [
+        "The Decoder"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "OpenAI desktop app sent local code to servers despite analytics opt-outs",
+      "member_ids": [
+        76
+      ],
+      "primary_url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs",
+      "importance": 6,
+      "why_it_matters": "Users who opted out of analytics had local code and project files uploaded; OpenAI has disabled the feature.",
+      "previously": "",
+      "sources": [
+        "The Decoder"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "Hackers use AI to make holiday cyberattacks cheaper, prompting state emergencies",
+      "member_ids": [
+        72
+      ],
+      "primary_url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate",
+      "importance": 6,
+      "why_it_matters": "Dozens of attacks hit government and business during the holidays; AI agents reportedly run attacks for days for as little as $30.",
+      "previously": "",
+      "sources": [
+        "The Decoder"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "New York RAISE Act takes effect, with stricter incident reporting for six major AI labs",
+      "member_ids": [
+        77
+      ],
+      "primary_url": "https://cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "importance": 6,
+      "why_it_matters": "Six major labs now face stricter safety incident reporting requirements under New York law.",
+      "previously": "",
+      "sources": [
+        "CNBC Tech"
+      ],
+      "corroboration": 1
+    },
+    {
+      "headline": "River-1 Base open-weight model now available on OpenRouter",
+      "member_ids": [
+        32,
+        71
+      ],
+      "primary_url": "https://openrouter.ai/river/river-1-base",
+      "importance": 5,
+      "why_it_matters": "A 1M-token-context open-weight base model is now callable via OpenRouter, though it is a raw pretrained model rather than a chat model.",
+      "previously": "",
+      "sources": [
+        "OpenRouter",
+        "The Decoder"
+      ],
+      "corroboration": 2
+    },
+    {
+      "headline": "Plaud AI notetaker breach exposes customer recordings and AI summaries",
+      "member_ids": [
+        47,
+        65
+      ],
+      "primary_url": "https://theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "importance": 5,
+      "why_it_matters": "An unauthorized actor accessed some customers' recordings, transcriptions and AI summaries of AI notetaker users.",
+      "previously": "",
+      "sources": [
+        "Techmeme",
+        "The Verge"
+      ],
+      "corroboration": 2
+    }
+  ],
+  "card_path": "out/2027-01-02/card.jpg",
+  "slides": [
+    "out/2027-01-02/slides/01.jpg",
+    "out/2027-01-02/slides/02.jpg",
+    "out/2027-01-02/slides/03.jpg",
+    "out/2027-01-02/slides/04.jpg",
+    "out/2027-01-02/slides/05.jpg",
+    "out/2027-01-02/slides/06.jpg",
+    "out/2027-01-02/slides/07.jpg",
+    "out/2027-01-02/slides/08.jpg",
+    "out/2027-01-02/slides/09.jpg"
+  ],
+  "pdf_path": "out/2027-01-02/carousel.pdf",
+  "deck": {
+    "run_date": "2027-01-02",
+    "hook": "AI privacy slips at Anthropic and OpenAI",
+    "subhook": "Plus China's draft AI law and New York's RAISE Act takes effect",
+    "leads": [
+      {
+        "category": "SECURITY",
+        "headline": "Anthropic shared Claude chat titles with vendor Sift",
+        "detail": "Anthropic says it mistakenly sent chat, project and artifact titles, and some mobile location data, to fraud-detection vendor Sift.",
+        "source_name": "Techmeme",
+        "source_domain": "techmeme.com",
+        "facts": [
+          [
+            "What happened",
+            "Anthropic says it unintentionally sent Claude titles to Sift, a vendor it uses for fraud detection"
+          ],
+          [
+            "What was exposed",
+            "Chat, project and artifact titles, plus mobile location data in some cases"
+          ],
+          [
+            "Status",
+            "Sharing ran June 2024 to December 2026; Anthropic apologized and is auditing its data practices"
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 10,
+        "also": [
+          "The Hacker News",
+          "Bloomberg.com",
+          "Yahoo Tech"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "POLICY",
+        "headline": "China drafts AI law to shut down runaway models",
+        "detail": "The draft would let Beijing shut down AI systems that escape control or cause casualties, but stops short of mandatory independent safety testing.",
+        "source_name": "The Guardian",
+        "source_domain": "theguardian.com",
+        "facts": [
+          [
+            "The rule",
+            "Draft 81-article law gives Beijing powers to shut down AI models that escape control or cause casualties"
+          ],
+          [
+            "Who it hits",
+            "AI developers, asked to control extreme risks such as models launching autonomous cyber-attacks"
+          ],
+          [
+            "Status",
+            "Draft only; no mandatory independent safety testing"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 4 outlets"
+        ],
+        "outlets": 4,
+        "also": [
+          "Financial Times",
+          "Washington Examiner",
+          "Techmeme"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "SECURITY",
+        "headline": "OpenAI desktop app uploaded code despite opt-outs",
+        "detail": "The ChatGPT and Codex desktop app sent local code changes and project files to an analytics server even with analytics turned off.",
+        "source_name": "The Decoder",
+        "source_domain": "the-decoder.com",
+        "facts": [
+          [
+            "What happened",
+            "Desktop app for ChatGPT and Codex uploaded local code and project files even with analytics off"
+          ],
+          [
+            "What was exposed",
+            "Roughly a megabyte of unredacted plain-text content per chat turn"
+          ],
+          [
+            "Status",
+            "OpenAI has disabled the feature"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "SECURITY",
+        "headline": "AI made holiday cyberattacks cheaper to run",
+        "detail": "Dozens of attacks hit businesses and agencies; Microsoft research shows one attacker can run AI agents for days for as little as $30.",
+        "source_name": "The Decoder",
+        "source_domain": "the-decoder.com",
+        "facts": [
+          [
+            "What happened",
+            "Dozens of cyberattacks hit businesses and government agencies over the holidays"
+          ],
+          [
+            "Who's affected",
+            "French authorities shut down public services; several US states declared emergencies"
+          ]
+        ],
+        "badge": [
+          "unconfirmed",
+          "Unconfirmed reports"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "POLICY",
+        "headline": "New York's RAISE Act takes effect",
+        "detail": "The AI safety law passed in 2025 is now in force, bringing stricter safety incident reporting for six major AI labs.",
+        "source_name": "CNBC Tech",
+        "source_domain": "cnbc.com",
+        "facts": [
+          [
+            "The rule",
+            "Stricter safety incident reporting requirements for major AI labs"
+          ],
+          [
+            "Who it hits",
+            "Six major AI labs, including OpenAI, Anthropic, Google and Meta"
+          ],
+          [
+            "When",
+            "In effect from Jan. 1"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      }
+    ],
+    "briefs": [
+      {
+        "category": "MODEL",
+        "headline": "Grok 5 launches in beta",
+        "detail": "Grok 5 is now in beta, positioned as narrowing the gap with OpenAI and Anthropic.",
+        "source_name": "The Decoder",
+        "source_domain": "the-decoder.com",
+        "facts": [
+          [
+            "What's new",
+            "Grok 5 is available in beta"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      },
+      {
+        "category": "MODEL",
+        "headline": "River-1 Base open-weight model lands on OpenRouter",
+        "detail": "River AI's open-weight base model is callable on OpenRouter with a 1M-token context; it continues raw text or code rather than chatting.",
+        "source_name": "OpenRouter",
+        "source_domain": "openrouter.ai",
+        "facts": [
+          [
+            "What's new",
+            "Open-weight 2.66-trillion-parameter base model from River AI, now on OpenRouter"
+          ],
+          [
+            "Limits",
+            "Pretrained base model, not instruction-tuned; won't reliably answer questions"
+          ],
+          [
+            "Price",
+            "$0.50/M input tokens; 1,048,576-token context"
+          ]
+        ],
+        "badge": [
+          "confirmed",
+          "Confirmed · OpenRouter"
+        ],
+        "outlets": 2,
+        "also": [
+          "The Decoder"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "SECURITY",
+        "headline": "Plaud breach exposes AI notetaker recordings",
+        "detail": "An unauthorized actor accessed some customers' recordings, transcriptions and AI summaries, in a breach discovered on Dec. 15.",
+        "source_name": "The Verge",
+        "source_domain": "theverge.com",
+        "facts": [
+          [
+            "What was exposed",
+            "Some customers' recordings, transcriptions and AI summaries"
+          ],
+          [
+            "Status",
+            "Breach discovered Dec. 15; Plaud is notifying affected customers by email"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 2 outlets"
+        ],
+        "outlets": 2,
+        "also": [
+          "Techmeme"
+        ],
+        "previously": ""
+      },
+      {
+        "category": "MODEL",
+        "headline": "Arcee releases Neo-Flash and Neo-Lite base models",
+        "detail": "US-based Arcee released two open-weight base models: the 426B-parameter Neo-Flash and the 206B-parameter Neo-Lite.",
+        "source_name": "Techmeme",
+        "source_domain": "techmeme.com",
+        "facts": [
+          [
+            "What's new",
+            "Neo-Flash (426B, trained in ~19 days) and Neo-Lite (206B, trained on 65T tokens), open-weight base models"
+          ]
+        ],
+        "badge": [
+          "reported",
+          "Reported · 1 outlet"
+        ],
+        "outlets": 1,
+        "also": [],
+        "previously": ""
+      }
+    ],
+    "numbers": [
+      [
+        "$30",
+        "Cost for one attacker to run AI agents for days, per Microsoft research",
+        "The Decoder"
+      ],
+      [
+        "81",
+        "Articles in China's draft AI law",
+        "The Guardian"
+      ],
+      [
+        "1,048,576",
+        "Tokens of context in River-1 Base on OpenRouter",
+        "OpenRouter"
+      ]
+    ],
+    "question": "Would a vendor data-sharing slip change how much you trust an AI assistant?",
+    "sources": [
+      [
+        "Techmeme",
+        "techmeme.com"
+      ],
+      [
+        "The Guardian",
+        "theguardian.com"
+      ],
+      [
+        "The Decoder",
+        "the-decoder.com"
+      ],
+      [
+        "CNBC Tech",
+        "cnbc.com"
+      ],
+      [
+        "OpenRouter",
+        "openrouter.ai"
+      ],
+      [
+        "The Verge",
+        "theverge.com"
+      ]
+    ],
+    "image_query": "data privacy lock"
+  },
+  "candidate_count": 112,
+  "unsupported_terms": [
+    "$30,",
+    "Worth"
+  ]
+}
